@@ -379,9 +379,6 @@ const App = {
   db: null,
   activeModuleCode: "RW_Module1",
   questions: [],
-  practiceFilterDifficulty: "ALL", // "ALL", "Medium", "Hard"
-  practiceShuffleMode: false,      // true / false
-  practiceQuestionLimit: 0,        // 0 = all, 10 = micro-drill, 27 = module
   currentIndex: 0,
   currentQuestion: null,
   selectedChoice: null,
@@ -2197,33 +2194,12 @@ function setupModuleQuestions() {
   if (!App.db) return;
 
   const mod = App.activeModuleCode;
-  let pool = [];
   if (mod === "ALL") {
-    pool = [...(App.db.questions || [])];
+    App.questions = App.db.questions;
   } else {
-    pool = (App.db.questions || []).filter(q => q.module_code === mod);
+    App.questions = App.db.questions.filter(q => q.module_code === mod);
   }
 
-  // 1. Difficulty filter (All / Medium / Hard)
-  if (App.practiceFilterDifficulty && App.practiceFilterDifficulty !== "ALL") {
-    const diffTarget = App.practiceFilterDifficulty.toLowerCase();
-    const filtered = pool.filter(q => (q.difficulty || "").toLowerCase() === diffTarget);
-    if (filtered.length > 0) {
-      pool = filtered;
-    }
-  }
-
-  // 2. Shuffle mode
-  if (App.practiceShuffleMode) {
-    pool = [...pool].sort(() => Math.random() - 0.5);
-  }
-
-  // 3. Question Count limit (e.g. 10 micro-drill, 27 module standard, 0 = all)
-  if (App.practiceQuestionLimit && App.practiceQuestionLimit > 0 && pool.length > App.practiceQuestionLimit) {
-    pool = pool.slice(0, App.practiceQuestionLimit);
-  }
-
-  App.questions = pool;
   App.currentIndex = 0;
   if (DOM.navTotalLabel) DOM.navTotalLabel.textContent = App.questions.length;
   if (DOM.selectModule) DOM.selectModule.value = mod;
@@ -8909,63 +8885,6 @@ function setupEventListeners() {
   if (DOM.modalMermaid) {
     DOM.modalMermaid.addEventListener("click", (e) => {
       if (e.target === DOM.modalMermaid) closeMermaidModal();
-    });
-  }
-
-  // Smart Practice Customizer Toolbar Listeners
-  const customizerBar = document.getElementById("practice-customizer-bar");
-  if (customizerBar) {
-    // Difficulty chips
-    customizerBar.querySelectorAll(".cust-chip[data-diff]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        customizerBar.querySelectorAll(".cust-chip[data-diff]").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        App.practiceFilterDifficulty = btn.getAttribute("data-diff") || "ALL";
-        setupModuleQuestions();
-        if (typeof showLibraryToast === "function") {
-          showLibraryToast((App.currentLang === "en")
-            ? `Filter difficulty: ${App.practiceFilterDifficulty}`
-            : `Đã lọc độ khó: ${App.practiceFilterDifficulty}`);
-        }
-      });
-    });
-
-    // Shuffle toggle
-    const btnShuffle = document.getElementById("btn-toggle-shuffle");
-    if (btnShuffle) {
-      btnShuffle.addEventListener("click", () => {
-        App.practiceShuffleMode = !App.practiceShuffleMode;
-        btnShuffle.classList.toggle("active", App.practiceShuffleMode);
-        const textSpan = btnShuffle.querySelector(".shuffle-text");
-        const isEn = (App.currentLang === "en");
-        if (textSpan) {
-          textSpan.textContent = isEn
-            ? `Shuffle: ${App.practiceShuffleMode ? "ON 🎲" : "OFF"}`
-            : `Sáo trộn: ${App.practiceShuffleMode ? "BẬT 🎲" : "TẮT"}`;
-        }
-        setupModuleQuestions();
-        if (typeof showLibraryToast === "function") {
-          showLibraryToast(isEn
-            ? `Shuffle mode ${App.practiceShuffleMode ? "enabled 🎲" : "disabled"}`
-            : `Chế độ sáo trộn ${App.practiceShuffleMode ? "đã bật 🎲" : "đã tắt"}`);
-        }
-      });
-    }
-
-    // Question limit chips
-    customizerBar.querySelectorAll(".cust-chip[data-limit]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        customizerBar.querySelectorAll(".cust-chip[data-limit]").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        App.practiceQuestionLimit = parseInt(btn.getAttribute("data-limit") || "0", 10);
-        setupModuleQuestions();
-        const limStr = App.practiceQuestionLimit === 0 ? "All" : `${App.practiceQuestionLimit} Qs`;
-        if (typeof showLibraryToast === "function") {
-          showLibraryToast((App.currentLang === "en")
-            ? `Set size: ${limStr}`
-            : `Bộ câu hỏi: ${App.practiceQuestionLimit === 0 ? "Tất cả" : App.practiceQuestionLimit + " câu"}`);
-        }
-      });
     });
   }
 
