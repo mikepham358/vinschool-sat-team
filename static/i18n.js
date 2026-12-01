@@ -55,7 +55,7 @@ window.I18N_TRANSLATIONS = {
     // Exams Hub & Filters
     exams_hub_tag: "DIGITAL SAT RESOURCE ECOSYSTEM",
     exams_hub_title: "Book Library & Practice Test Bank",
-    exams_hub_desc: "Filter by <strong>📚 In-Depth Prep Books (Books)</strong> or <strong>📝 Real Practice Tests (Tests)</strong>. Your progress and Reflective Error Notebook are saved 100% locally on your personal device.",
+    exams_hub_desc: "Filter by <strong>🏛️ Question Bank (Suite)</strong>, <strong>📚 In-Depth Prep Books (Books)</strong>, or <strong>📝 Real Practice Tests (Tests)</strong>. Your progress and Reflective Error Notebook are saved 100% locally on your personal device.",
     filter_all: "All Sources",
     filter_books: "Prep Books & Guides",
     filter_tests: "Real Timed Tests",
@@ -537,7 +537,7 @@ window.I18N_TRANSLATIONS = {
     // Exams Hub & Filters
     exams_hub_tag: "HỆ SINH THÁI TÀI LIỆU DIGITAL SAT",
     exams_hub_title: "Thư Viện Sách & Kho Đề Thi Luyện Tập",
-    exams_hub_desc: "Em có thể lọc theo <strong>📚 Sách giáo trình chuyên sâu (Books)</strong> hoặc <strong>📝 Đề thi thực chiến (Tests)</strong>. Tiến độ bài làm và Sổ Lỗi Phản Tư của từng nguồn được lưu riêng biệt 100% trên thiết bị.",
+    exams_hub_desc: "Em có thể lọc theo <strong>🏛️ Ngân hàng câu hỏi (Suite Bank)</strong>, <strong>📚 Sách giáo trình chuyên sâu (Books)</strong> hoặc <strong>📝 Đề thi thực chiến (Tests)</strong>. Tiến độ bài làm và Sổ Lỗi Phản Tư của từng nguồn được lưu riêng biệt 100% trên thiết bị.",
     filter_all: "Tất Cả Nguồn",
     filter_books: "Sách & Giáo Trình",
     filter_tests: "Đề Thi Thực Chiến",

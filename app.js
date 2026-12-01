@@ -237,9 +237,10 @@ const TESTS_MANIFEST_DEFAULT = [
   {
     "id": "eqb-central-ideas",
     "code": "eqbcentralideas",
-    "title": "Educator Question Bank: Central Ideas and Details (102 Câu Medium & Hard)",
-    "short_title": "EQB: Central Ideas",
-    "short_title_en": "EQB: Central Ideas",
+    "title": "SAT Suite Question Bank: Central Ideas and Details (102 Câu Medium & Hard)",
+    "title_en": "SAT Suite Question Bank: Central Ideas & Details (102 Qs)",
+    "short_title": "Skill: Central Ideas & Details",
+    "short_title_en": "Skill: Central Ideas & Details",
     "badge": "102 Câu (Med/Hard)",
     "badge_en": "102 Qs (Med/Hard)",
     "date": "2026-EQB",
@@ -249,25 +250,36 @@ const TESTS_MANIFEST_DEFAULT = [
     "pdfViewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/view",
     "poster": "poster.png",
     "total_questions": 102,
-    "time_minutes": 130,
+    "time_minutes": 122,
     "modules_count": 4,
     "structure_mode": "chapters",
     "storageKey": "bluebook_eqb_central_ideas_student_state_v1",
-    "description": "Toàn bộ 102 câu hỏi mức Medium và Hard kỹ năng Central Ideas and Details từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng, bóc tách bẫy tư duy và lời giải chi tiết.",
-    "description_en": "Complete 102 Medium & Hard questions for Central Ideas and Details from College Board Question Bank with 4-tier Socratic hints and trap analysis.",
+    "description": "Toàn bộ 102 câu hỏi tuần tự từ trang 1 - 102 của tài liệu College Board Educator Question Bank (R - Central Ideas and Details.pdf) chia làm 4 Sets luyện tập chuẩn tốc độ SAT RW kèm gợi ý Socratic 4 tầng, bóc tách bẫy tư duy và sơ đồ logic.",
+    "description_en": "Complete 102 sequential questions (pages 1 - 102 of R - Central Ideas and Details.pdf) organized into 4 focused SAT RW pacing sets with 4-tier Socratic hints, trap analysis, and logic mindmaps.",
     "category": "suite_bank",
-    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
-    "category_name_en": "Educator Question Bank",
+    "category_name": "SAT Suite Educator Question Bank",
+    "category_name_en": "SAT Suite Educator Question Bank",
     "category_badge": "🏛️ Suite Bank",
     "category_badge_en": "🏛️ Suite Bank",
-    "category_color": "emerald"
+    "category_color": "emerald",
+    "section": "Reading and Writing",
+    "section_en": "Reading & Writing",
+    "section_vi": "Đọc & Viết",
+    "domain": "Information and Ideas",
+    "domain_en": "Information & Ideas",
+    "domain_vi": "Thông tin & Luận điểm",
+    "skill": "Central Ideas and Details",
+    "skill_en": "Central Ideas & Details",
+    "skill_vi": "Ý chính & Chi tiết",
+    "item_type": "skill"
   },
   {
     "id": "eqb-inferences",
     "code": "eqbinferences",
-    "title": "Educator Question Bank: Inferences (132 Câu Medium & Hard)",
-    "short_title": "EQB: Inferences",
-    "short_title_en": "EQB: Inferences",
+    "title": "SAT Suite Question Bank: Inferences (132 Câu Medium & Hard)",
+    "title_en": "SAT Suite Question Bank: Inferences (132 Qs)",
+    "short_title": "Skill: Inferences",
+    "short_title_en": "Skill: Inferences",
     "badge": "132 Câu (Med/Hard)",
     "badge_en": "132 Qs (Med/Hard)",
     "date": "2026-EQB",
@@ -277,25 +289,36 @@ const TESTS_MANIFEST_DEFAULT = [
     "pdfViewUrl": "https://drive.google.com/file/d/1ovGcRCRZHKDirTBuG195XuW79SkbKLxc/view",
     "poster": "poster.png",
     "total_questions": 132,
-    "time_minutes": 169,
+    "time_minutes": 157,
     "modules_count": 5,
     "structure_mode": "chapters",
     "storageKey": "bluebook_eqb_inferences_student_state_v1",
-    "description": "Toàn bộ 132 câu hỏi mức Medium và Hard kỹ năng Inferences từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng, bóc tách bẫy tư duy và lời giải chi tiết.",
-    "description_en": "Complete 132 Medium & Hard questions for Inferences from College Board Question Bank with 4-tier Socratic hints and trap analysis.",
+    "description": "Toàn bộ 132 câu hỏi tuần tự từ trang 1 - 132 của tài liệu College Board Educator Question Bank (R - Inferences.pdf) chia làm 5 Sets luyện tập chuẩn tốc độ SAT RW kèm gợi ý Socratic 4 tầng, bóc tách bẫy suy luận và sơ đồ logic.",
+    "description_en": "Complete 132 sequential questions (pages 1 - 132 of R - Inferences.pdf) organized into 5 focused SAT RW pacing sets with 4-tier Socratic hints, inference trap analysis, and logic mindmaps.",
     "category": "suite_bank",
-    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
-    "category_name_en": "Educator Question Bank",
+    "category_name": "SAT Suite Educator Question Bank",
+    "category_name_en": "SAT Suite Educator Question Bank",
     "category_badge": "🏛️ Suite Bank",
     "category_badge_en": "🏛️ Suite Bank",
-    "category_color": "purple"
+    "category_color": "purple",
+    "section": "Reading and Writing",
+    "section_en": "Reading & Writing",
+    "section_vi": "Đọc & Viết",
+    "domain": "Information and Ideas",
+    "domain_en": "Information & Ideas",
+    "domain_vi": "Thông tin & Luận điểm",
+    "skill": "Inferences",
+    "skill_en": "Inferences",
+    "skill_vi": "Suy luận logic",
+    "item_type": "skill"
   },
   {
     "id": "eqb-info-ideas",
     "code": "eqbinfoideas",
-    "title": "Educator Question Bank: Information & Ideas Master Bank (234 Câu Medium & Hard)",
-    "short_title": "EQB: Info & Ideas",
-    "short_title_en": "EQB: Info & Ideas",
+    "title": "SAT Suite Question Bank: Information & Ideas Master Bank (234 Câu Medium & Hard)",
+    "title_en": "SAT Suite Question Bank: Information & Ideas Master Bank (234 Qs)",
+    "short_title": "Master: Information & Ideas",
+    "short_title_en": "Master: Information & Ideas",
     "badge": "234 Câu (Med/Hard)",
     "badge_en": "234 Qs (Med/Hard)",
     "date": "2026-EQB",
@@ -305,18 +328,28 @@ const TESTS_MANIFEST_DEFAULT = [
     "pdfViewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/view",
     "poster": "poster.png",
     "total_questions": 234,
-    "time_minutes": 295,
+    "time_minutes": 280,
     "modules_count": 2,
     "structure_mode": "chapters",
     "storageKey": "bluebook_eqb_info_ideas_student_state_v1",
-    "description": "Kho tổng 234 câu hỏi mức Medium và Hard trọn bộ Domain Information and Ideas (102 câu Central Ideas & Details + 132 câu Inferences) từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng.",
-    "description_en": "Master collection of 234 Medium & Hard questions for the Information and Ideas domain (102 Central Ideas & Details + 132 Inferences) with 4-tier Socratic reflection.",
+    "description": "Kho tổng hợp 234 câu hỏi mức Medium và Hard trọn bộ Domain Information and Ideas (102 câu Central Ideas & Details + 132 câu Inferences) tự động đồng bộ 2 tài liệu PDF gốc kèm gợi ý Socratic 4 tầng và sơ đồ tư duy.",
+    "description_en": "Master collection of 234 Medium & Hard questions for the Information and Ideas domain (102 Central Ideas & Details + 132 Inferences) with dynamic dual-PDF viewer sync and 4-tier Socratic reflection.",
     "category": "suite_bank",
-    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
-    "category_name_en": "Educator Question Bank",
+    "category_name": "SAT Suite Educator Question Bank",
+    "category_name_en": "SAT Suite Educator Question Bank",
     "category_badge": "🏛️ Suite Bank",
     "category_badge_en": "🏛️ Suite Bank",
-    "category_color": "teal"
+    "category_color": "teal",
+    "section": "Reading and Writing",
+    "section_en": "Reading & Writing",
+    "section_vi": "Đọc & Viết",
+    "domain": "Information and Ideas",
+    "domain_en": "Information & Ideas",
+    "domain_vi": "Thông tin & Luận điểm",
+    "skill": "All Domain Skills (Central Ideas + Inferences)",
+    "skill_en": "All Domain Skills (Central Ideas + Inferences)",
+    "skill_vi": "Toàn bộ kỹ năng Domain (Ý chính + Suy luận)",
+    "item_type": "domain_master"
   }
 ];
 
@@ -1226,24 +1259,24 @@ function renderModuleCards() {
         : "Em có thể chọn từng chuyên đề từ Chương 1–12, Parts of Speech, Cumulative Reviews hay 5 Practice Sets (tổng 334 câu: 62 ví dụ minh họa + 272 câu thực hành) kèm Answer Key chuẩn sách gốc.";
     } else if (isEqbCentral) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
-        ? "4 FOCUSED MODULES - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)"
-        : "4 MODULES CHUYÊN SÂU - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)";
+        ? "4 SEQUENTIAL SETS - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)"
+        : "4 SETS TUẦN TỰ THEO PDF - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)";
       if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
-        ? "Master 102 Central Ideas & Details Questions (Medium & Hard)"
-        : "Luyện Tập Chuyên Sâu 102 Câu Central Ideas & Details (Medium & Hard)";
+        ? "Master 102 Central Ideas & Details Questions (Pages 1 - 102)"
+        : "Luyện Tập 102 Câu Central Ideas & Details (Trang 1 - 102)";
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Master core thesis identification, structural tracking, and College Board trap avoidance (Too Narrow, Too Broad, True but Irrelevant) with 4-tier Socratic reflection and authentic PDF synchronization."
-        : "Nắm vững nhận diện luận điểm cốt lõi, bóc tách cấu trúc đoạn trích và né tránh 4 bẫy đề thi kinh điển (Too Narrow, Too Broad, True but Irrelevant) kèm giàn giáo phản tư Socratic 4 tầng và đồng bộ PDF gốc.";
+        ? "Sequential practice paired 1-to-1 with R - Central Ideas and Details.pdf across 4 SAT RW pacing sets (27/27/27/21 Qs), complete with 4-tier Socratic hints and logic mindmaps."
+        : "Luyện tập tuần tự từ Trang 1 đến Trang 102 khớp 1-1 với tài liệu R - Central Ideas and Details.pdf qua 4 Sets chuẩn nhịp SAT RW kèm gợi ý Socratic 4 tầng và sơ đồ logic.";
     } else if (isEqbInferences) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
-        ? "5 FOCUSED MODULES - EDUCATOR QUESTION BANK (INFERENCES)"
-        : "5 MODULES CHUYÊN SÂU - EDUCATOR QUESTION BANK (INFERENCES)";
+        ? "5 SEQUENTIAL SETS - EDUCATOR QUESTION BANK (INFERENCES)"
+        : "5 SETS TUẦN TỰ THEO PDF - EDUCATOR QUESTION BANK (INFERENCES)";
       if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
-        ? "Master 132 Inferences Questions (Medium & Hard)"
-        : "Luyện Tập Chuyên Sâu 132 Câu Inferences (Medium & Hard)";
+        ? "Master 132 Inferences Questions (Pages 1 - 132)"
+        : "Luyện Tập 132 Câu Inferences (Trang 1 - 132)";
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Master logical sentence completion, hypothesis testing, and the Smallest Logical Step rule to eliminate Unwarranted Extrapolation traps with 4-tier Socratic feedback."
-        : "Chinh phục kỹ năng suy luận logic gián tiếp, quy tắc bước suy luận nhỏ nhất (Smallest Logical Step) và loại bỏ bẫy Extrapolation với giàn giáo phản tư Socratic 4 tầng.";
+        ? "Sequential practice paired 1-to-1 with R - Inferences.pdf across 5 SAT RW pacing sets (27/27/27/27/24 Qs), complete with 4-tier Socratic hints and logic mindmaps."
+        : "Luyện tập tuần tự từ Trang 1 đến Trang 132 khớp 1-1 với tài liệu R - Inferences.pdf qua 5 Sets chuẩn nhịp SAT RW kèm gợi ý Socratic 4 tầng và sơ đồ logic.";
     } else if (isEqbInfoIdeas) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "2 COMPREHENSIVE SKILLS - INFORMATION & IDEAS MASTER BANK"
@@ -1252,8 +1285,8 @@ function renderModuleCards() {
         ? "Master 234 Information & Ideas Questions (Medium & Hard)"
         : "Kho Tổng Lực 234 Câu Domain Information & Ideas (Medium & Hard)";
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Comprehensive mastery of the Information and Ideas domain: Central Ideas & Details (102 Qs) + Inferences (132 Qs) with customized shuffle practice and Socratic scaffolding."
-        : "Luyện tập toàn diện toàn bộ Domain Information and Ideas: Central Ideas & Details (102 câu) + Inferences (132 câu) kèm chế độ sáo trộn ngẫu nhiên và giàn giáo Socratic.";
+        ? "Comprehensive mastery of the Information and Ideas domain: Central Ideas & Details (102 Qs) + Inferences (132 Qs) with synchronized dual-PDF booklets, Socratic scaffolding, and logic mindmaps."
+        : "Luyện tập toàn diện toàn bộ Domain Information and Ideas: Central Ideas & Details (102 câu) + Inferences (132 câu) tự động đồng bộ 2 tài liệu PDF gốc, giàn giáo Socratic và sơ đồ tư duy.";
     } else {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "27 IN-DEPTH CHAPTERS - THE COLLEGE PANDA"
@@ -1300,8 +1333,8 @@ function renderModuleCards() {
       if (isPrinceton) {
         if (m.code === "RW_Harder") pageLabel = "2 – 12";
         else if (m.code === "Math_Harder") pageLabel = "16 – 22";
-      } else if ((isPrincetonBook || isPrincetonPrep2025) && m.pdf_start_page && m.pdf_end_page) {
-        pageLabel = `${m.pdf_start_page} – ${m.pdf_end_page}`;
+      } else if ((isPrincetonBook || isPrincetonPrep2025 || isEqbCentral || isEqbInferences || isEqbInfoIdeas) && m.pdf_start_page && m.pdf_end_page) {
+        pageLabel = `${m.pdf_start_page} - ${m.pdf_end_page}`;
       }
 
       const stratSnippet = m.strategy ? m.strategy.replace(/^[•\s]+/, "").slice(0, 95) + "..." : (isPanda ? (isEn ? "Core SAT math formulas and problem-solving techniques" : "Công thức và chiến thuật toán SAT then chốt") : (isEricaWriting ? (isEn ? "Key SAT grammar rules and punctuation guidelines" : "Quy tắc ngữ pháp và dấu câu SAT trọng tâm") : (isPrincetonPrep2025 ? (isEn ? "Princeton Review SAT Premium Prep 2025 strategies and lecture walkthroughs" : "Chiến thuật xử lý câu hỏi SAT Premium Prep 2025 & bài giảng Princeton Review") : (isPrincetonBook ? (isEn ? "Princeton Review SAT Advanced strategies and lecture walkthroughs" : "Chiến thuật xử lý câu hỏi SAT Advanced & bài giảng Princeton Review") : (isPrinceton ? (isEn ? "Advanced 1500+ question strategies and trap evasion" : "Chiến thuật xử lý câu hỏi SAT nâng cao 1500+") : (isEn ? "Core reading comprehension strategies" : "Chiến thuật đọc hiểu cốt lõi"))))));
@@ -1868,12 +1901,12 @@ function updateActiveTestUI() {
           : `Toàn bộ 2 Modules Nâng Cao: Tất cả ${totalCount} câu (Harder RW & Math)`;
       } else if (App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas") {
         optAll.textContent = isEn
-          ? `All 4 Modules: All ${totalCount} Central Ideas & Details (56 Medium + 46 Hard)`
-          : `Toàn bộ 4 modules: Tất cả ${totalCount} câu Central Ideas & Details (56 Medium + 46 Hard)`;
+          ? `All 4 Sets: All ${totalCount} Central Ideas & Details (Pages 1 - 102)`
+          : `Toàn bộ 4 Sets: Tất cả ${totalCount} câu Central Ideas & Details (Trang 1 - 102)`;
       } else if (App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences") {
         optAll.textContent = isEn
-          ? `All 5 Modules: All ${totalCount} Inferences (52 Medium + 80 Hard)`
-          : `Toàn bộ 5 modules: Tất cả ${totalCount} câu Inferences (52 Medium + 80 Hard)`;
+          ? `All 5 Sets: All ${totalCount} Inferences (Pages 1 - 132)`
+          : `Toàn bộ 5 Sets: Tất cả ${totalCount} câu Inferences (Trang 1 - 132)`;
       } else if (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas") {
         optAll.textContent = isEn
           ? `Master Domain Bank: All ${totalCount} Questions (102 Central Ideas + 132 Inferences)`
@@ -2343,9 +2376,10 @@ function renderCurrentQuestion() {
   const isEn = (App.currentLang === "en");
 
   // Question Number & Navigation Labels
+  const isEqbActive = (App.activeTestId && App.activeTestId.startsWith("eqb"));
   if (DOM.qNumberLabel) {
-    if ((App.activeTestId === "erica-reading" || App.activeTestId === "ericareading" || App.activeTestId === "erica-writing" || App.activeTestId === "ericawriting" || App.activeTestId === "panda-math" || App.activeTestId === "pandamath" || App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook" || App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025") && q.q_label) {
-      const bookPg = q.book_page || (q.pdf_page ? (App.activeTestId.includes("princeton") ? q.pdf_page : q.pdf_page - 1) : null);
+    if ((App.activeTestId === "erica-reading" || App.activeTestId === "ericareading" || App.activeTestId === "erica-writing" || App.activeTestId === "ericawriting" || App.activeTestId === "panda-math" || App.activeTestId === "pandamath" || App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook" || App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025" || isEqbActive) && q.q_label) {
+      const bookPg = q.book_page || (q.pdf_page ? ((App.activeTestId.includes("princeton") || isEqbActive) ? q.pdf_page : q.pdf_page - 1) : null);
       const bookStr = bookPg ? (isEn ? ` • PDF page ${bookPg}` : ` • PDF trang ${bookPg}`) : "";
       DOM.qNumberLabel.innerHTML = `<strong>${escapeHtml(q.q_label)}</strong> <span style="opacity:0.75; font-weight:normal; margin-left:8px;">(${isEn ? "Item" : "Mục"} ${App.currentIndex + 1}/${App.questions.length}${bookStr})</span>`;
     } else {
@@ -2426,6 +2460,10 @@ function renderCurrentQuestion() {
       DOM.responseInstruction.innerHTML = isEn
         ? '<strong>🎯 THE PRINCETON REVIEW ADVANCED SAT</strong> - Read the question &amp; options on the left PDF viewer, then select A, B, C, or D below:'
         : '<strong>🎯 THE PRINCETON REVIEW ADVANCED SAT</strong> - Đọc đề bài &amp; các lựa chọn trên PDF Viewer bên trái, sau đó chọn đáp án A, B, C, D bên dưới:';
+    } else if (isEqbActive) {
+      DOM.responseInstruction.innerHTML = isEn
+        ? `<strong>🏛️ SAT SUITE QUESTION BANK (${escapeHtml(q.difficulty || "Medium/Hard")})</strong> - Read the passage on the PDF (page ${q.pdf_page || 1}) and select the best answer:`
+        : `<strong>🏛️ NGÂN HÀNG CÂU HỎI COLLEGE BOARD (${escapeHtml(q.difficulty || "Medium/Hard")})</strong> - Đọc đoạn trích trên PDF bên trái (trang ${q.pdf_page || 1}) và chọn đáp án đúng:`;
     } else if (q.category === "example") {
       DOM.responseInstruction.innerHTML = isEn
         ? `<strong>💡 WORKED EXAMPLE</strong>${labelMeta} - Read the example in the PDF booklet on the left and analyze Erica Meltzer's approach:`
@@ -3503,7 +3541,10 @@ function navigatePdf(page, zoom = null) {
   const isPrincetonBook = (App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook");
   const isPrinceton = (App.activeTestId === "princeton-advanced" || App.activeTestId === "princetonadvanced");
   const isNov = (App.activeTestId === "nov-2026" || App.activeTestId === "nov2026");
-  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : (isPrinceton ? 22 : (isNov ? 46 : 44))))));
+  const isEqbCentral = (App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas");
+  const isEqbInferences = (App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences");
+  const isEqbInfoIdeas = (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas");
+  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : (isEqbInferences || isEqbInfoIdeas ? 132 : (isEqbCentral ? 102 : (isPrinceton ? 22 : (isNov ? 46 : 44))))))));
   const p = Math.max(1, Math.min(maxPage, parseInt(page) || 1));
   if (DOM.pdfSyncPageNum) DOM.pdfSyncPageNum.textContent = p;
 }
@@ -9499,7 +9540,7 @@ function detectDefaultAarModule() {
     }
     return "Writing: Standard English";
   }
-  if (testId.includes("erica") || modCode.startsWith("rw_") || modTitle.includes("reading")) {
+  if (testId.includes("erica") || testId.includes("eqb") || modCode.startsWith("rw_") || modCode.startsWith("ci_") || modCode.startsWith("inf_") || modTitle.includes("reading")) {
     if (modTitle.includes("vocabulary") || modTitle.includes("words in context") || modTitle.includes("purpose") || modTitle.includes("structure") || modTitle.includes("rhetoric") || modTitle.includes("tone")) {
       return "Reading: Craft & Structure";
     }
