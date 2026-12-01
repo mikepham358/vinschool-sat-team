@@ -59,6 +59,10 @@ window.I18N_TRANSLATIONS = {
     filter_all: "All Sources",
     filter_books: "Prep Books & Guides",
     filter_tests: "Real Timed Tests",
+    filter_suite: "Question Bank (Suite)",
+    filter_diff_label: "Difficulty",
+    mode_shuffle: "Shuffle: Off",
+    filter_set_size: "Set Size",
 
     // Modules Section
     modules_section_tag: "EXAM STRUCTURE (4 MODULES)",
@@ -540,6 +544,10 @@ window.I18N_TRANSLATIONS = {
     filter_all: "Tất Cả Nguồn",
     filter_books: "Sách & Giáo Trình",
     filter_tests: "Đề Thi Thực Chiến",
+    filter_suite: "Ngân Hàng Suite Bank",
+    filter_diff_label: "Độ khó",
+    mode_shuffle: "Sáo trộn: Tắt",
+    filter_set_size: "Bộ đề",
 
     // Modules Section
     modules_section_tag: "CẤU TRÚC ĐỀ THI (4 MODULES)",

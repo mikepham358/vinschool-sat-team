@@ -276,13 +276,16 @@
           <!-- Category Filter Bar (All / Books / Tests) -->
           <div class="exams-filter-bar" id="exams-filter-bar">
             <button type="button" class="btn-filter-tag active" data-filter="all">
-              <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">8</span>)
+              <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">11</span>)
+            </button>
+            <button type="button" class="btn-filter-tag" data-filter="suite">
+              <span class="filter-icon">🏛️</span> <span data-i18n="filter_suite">Question Bank (Suite)</span> (<span id="filter-count-suite">2</span>)
             </button>
             <button type="button" class="btn-filter-tag" data-filter="books">
               <span class="filter-icon">📚</span> <span data-i18n="filter_books">Prep Books & Guides</span> (<span id="filter-count-books">5</span>)
             </button>
             <button type="button" class="btn-filter-tag" data-filter="tests">
-              <span class="filter-icon">📝</span> <span data-i18n="filter_tests">Real Timed Tests</span> (<span id="filter-count-tests">3</span>)
+              <span class="filter-icon">📝</span> <span data-i18n="filter_tests">Real Timed Tests</span> (<span id="filter-count-tests">4</span>)
             </button>
           </div>
 
@@ -634,6 +637,28 @@
       <div class="question-top-bar" id="question-top-bar">
         <div class="response-instruction" id="response-instruction" data-i18n="response_instruction_default">
           Read the question in the PDF booklet on the left and select the correct answer below:
+        </div>
+      </div>
+
+      <!-- Smart Practice Customizer Toolbar (Difficulty filter, Shuffle, Question Limit) -->
+      <div class="practice-customizer-bar" id="practice-customizer-bar">
+        <div class="customizer-group customizer-difficulty">
+          <span class="customizer-label">🎯 <span data-i18n="filter_diff_label">Độ khó</span>:</span>
+          <button type="button" class="cust-chip active" data-diff="ALL">Tất cả</button>
+          <button type="button" class="cust-chip" data-diff="Medium">Medium</button>
+          <button type="button" class="cust-chip" data-diff="Hard">Hard</button>
+        </div>
+        <div class="customizer-group customizer-shuffle">
+          <button type="button" class="cust-toggle-btn" id="btn-toggle-shuffle" title="Bật/Tắt chế độ sáo trộn ngẫu nhiên">
+            <span class="shuffle-icon">🎲</span>
+            <span class="shuffle-text" data-i18n="mode_shuffle">Sáo trộn: Tắt</span>
+          </button>
+        </div>
+        <div class="customizer-group customizer-limit">
+          <span class="customizer-label">📏 <span data-i18n="filter_set_size">Bộ đề</span>:</span>
+          <button type="button" class="cust-chip active" data-limit="0">Tất cả</button>
+          <button type="button" class="cust-chip" data-limit="10">10 câu</button>
+          <button type="button" class="cust-chip" data-limit="27">27 câu (Module)</button>
         </div>
       </div>
 

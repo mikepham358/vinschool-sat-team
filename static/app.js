@@ -233,6 +233,90 @@ const TESTS_MANIFEST_DEFAULT = [
     "category_name": "Sách giáo trình chuyên sâu (Books)",
     "category_badge": "📚 Sách Prep 2025",
     "category_color": "indigo"
+  },
+  {
+    "id": "eqb-central-ideas",
+    "code": "eqbcentralideas",
+    "title": "Educator Question Bank: Central Ideas and Details (102 Câu Medium & Hard)",
+    "short_title": "EQB: Central Ideas",
+    "short_title_en": "EQB: Central Ideas",
+    "badge": "102 Câu (Med/Hard)",
+    "badge_en": "102 Qs (Med/Hard)",
+    "date": "2026-EQB",
+    "dataFile": "data/eqb_central_ideas.json",
+    "pdfDriveId": "1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW",
+    "pdfPreviewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/preview",
+    "pdfViewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/view",
+    "poster": "poster.png",
+    "total_questions": 102,
+    "time_minutes": 130,
+    "modules_count": 4,
+    "structure_mode": "chapters",
+    "storageKey": "bluebook_eqb_central_ideas_student_state_v1",
+    "description": "Toàn bộ 102 câu hỏi mức Medium và Hard kỹ năng Central Ideas and Details từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng, bóc tách bẫy tư duy và lời giải chi tiết.",
+    "description_en": "Complete 102 Medium & Hard questions for Central Ideas and Details from College Board Question Bank with 4-tier Socratic hints and trap analysis.",
+    "category": "suite_bank",
+    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
+    "category_name_en": "Educator Question Bank",
+    "category_badge": "🏛️ Suite Bank",
+    "category_badge_en": "🏛️ Suite Bank",
+    "category_color": "emerald"
+  },
+  {
+    "id": "eqb-inferences",
+    "code": "eqbinferences",
+    "title": "Educator Question Bank: Inferences (132 Câu Medium & Hard)",
+    "short_title": "EQB: Inferences",
+    "short_title_en": "EQB: Inferences",
+    "badge": "132 Câu (Med/Hard)",
+    "badge_en": "132 Qs (Med/Hard)",
+    "date": "2026-EQB",
+    "dataFile": "data/eqb_inferences.json",
+    "pdfDriveId": "1ovGcRCRZHKDirTBuG195XuW79SkbKLxc",
+    "pdfPreviewUrl": "https://drive.google.com/file/d/1ovGcRCRZHKDirTBuG195XuW79SkbKLxc/preview",
+    "pdfViewUrl": "https://drive.google.com/file/d/1ovGcRCRZHKDirTBuG195XuW79SkbKLxc/view",
+    "poster": "poster.png",
+    "total_questions": 132,
+    "time_minutes": 169,
+    "modules_count": 5,
+    "structure_mode": "chapters",
+    "storageKey": "bluebook_eqb_inferences_student_state_v1",
+    "description": "Toàn bộ 132 câu hỏi mức Medium và Hard kỹ năng Inferences từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng, bóc tách bẫy tư duy và lời giải chi tiết.",
+    "description_en": "Complete 132 Medium & Hard questions for Inferences from College Board Question Bank with 4-tier Socratic hints and trap analysis.",
+    "category": "suite_bank",
+    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
+    "category_name_en": "Educator Question Bank",
+    "category_badge": "🏛️ Suite Bank",
+    "category_badge_en": "🏛️ Suite Bank",
+    "category_color": "purple"
+  },
+  {
+    "id": "eqb-info-ideas",
+    "code": "eqbinfoideas",
+    "title": "Educator Question Bank: Information & Ideas Master Bank (234 Câu Medium & Hard)",
+    "short_title": "EQB: Info & Ideas",
+    "short_title_en": "EQB: Info & Ideas",
+    "badge": "234 Câu (Med/Hard)",
+    "badge_en": "234 Qs (Med/Hard)",
+    "date": "2026-EQB",
+    "dataFile": "data/eqb_information_ideas.json",
+    "pdfDriveId": "1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW",
+    "pdfPreviewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/preview",
+    "pdfViewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/view",
+    "poster": "poster.png",
+    "total_questions": 234,
+    "time_minutes": 295,
+    "modules_count": 2,
+    "structure_mode": "chapters",
+    "storageKey": "bluebook_eqb_info_ideas_student_state_v1",
+    "description": "Kho tổng 234 câu hỏi mức Medium và Hard trọn bộ Domain Information and Ideas (102 câu Central Ideas & Details + 132 câu Inferences) từ College Board Educator Question Bank kèm gợi ý Socratic phân tầng.",
+    "description_en": "Master collection of 234 Medium & Hard questions for the Information and Ideas domain (102 Central Ideas & Details + 132 Inferences) with 4-tier Socratic reflection.",
+    "category": "suite_bank",
+    "category_name": "Ngân hàng câu hỏi (Suite Bank)",
+    "category_name_en": "Educator Question Bank",
+    "category_badge": "🏛️ Suite Bank",
+    "category_badge_en": "🏛️ Suite Bank",
+    "category_color": "teal"
   }
 ];
 
@@ -252,6 +336,9 @@ function detectInitialTestId() {
     const paramTest = urlParams.get("test");
     if (paramTest) {
       const clean = paramTest.toLowerCase().replace(/[^a-z0-9]/g, "");
+      if (clean.includes("central") || clean.includes("centralideas")) return "eqb-central-ideas";
+      if (clean.includes("inference") || clean.includes("inferences")) return "eqb-inferences";
+      if (clean.includes("infoideas") || clean.includes("information")) return "eqb-info-ideas";
       if (clean.includes("princeton2025") || clean.includes("prep2025") || clean.includes("premium2025") || clean.includes("2025")) return "princeton-prep-2025";
       if (clean.includes("princetonbook") || clean.includes("book")) return "princeton-book";
       if (clean.includes("princeton") || clean.includes("advanced") || clean.includes("harder")) return "princeton-advanced";
@@ -264,6 +351,9 @@ function detectInitialTestId() {
       return paramTest;
     }
     const hash = window.location.hash || "";
+    if (hash.includes("central") || hash.includes("centralideas")) return "eqb-central-ideas";
+    if (hash.includes("inference") || hash.includes("inferences")) return "eqb-inferences";
+    if (hash.includes("infoideas") || hash.includes("information")) return "eqb-info-ideas";
     if (hash.includes("princeton2025") || hash.includes("prep2025") || hash.includes("premium2025") || hash.includes("2025")) return "princeton-prep-2025";
     if (hash.includes("princetonbook") || hash.includes("book")) return "princeton-book";
     if (hash.includes("princeton") || hash.includes("advanced") || hash.includes("harder")) return "princeton-advanced";
@@ -289,6 +379,9 @@ const App = {
   db: null,
   activeModuleCode: "RW_Module1",
   questions: [],
+  practiceFilterDifficulty: "ALL", // "ALL", "Medium", "Hard"
+  practiceShuffleMode: false,      // true / false
+  practiceQuestionLimit: 0,        // 0 = all, 10 = micro-drill, 27 = module
   currentIndex: 0,
   currentQuestion: null,
   selectedChoice: null,
@@ -1077,7 +1170,10 @@ function renderModuleCards() {
   const isPrinceton = App.activeTestId === "princeton-advanced" || App.activeTestId === "princetonadvanced";
   const isPrincetonBook = App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook";
   const isPrincetonPrep2025 = App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025";
-  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || (App.db && App.db.modules && App.db.modules.length !== 4);
+  const isEqbCentral = App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas";
+  const isEqbInferences = App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences";
+  const isEqbInfoIdeas = App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas";
+  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || isEqbCentral || isEqbInferences || isEqbInfoIdeas || (App.db && App.db.modules && App.db.modules.length !== 4);
   const isEn = (App.currentLang === "en");
 
   if (isChapterBased) {
@@ -1131,6 +1227,36 @@ function renderModuleCards() {
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
         ? "Practice Chapters 1–12, Parts of Speech, Cumulative Reviews, or 5 Practice Sets (334 total questions: 62 examples + 272 practice items)."
         : "Em có thể chọn từng chuyên đề từ Chương 1–12, Parts of Speech, Cumulative Reviews hay 5 Practice Sets (tổng 334 câu: 62 ví dụ minh họa + 272 câu thực hành) kèm Answer Key chuẩn sách gốc.";
+    } else if (isEqbCentral) {
+      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
+        ? "4 FOCUSED MODULES - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)"
+        : "4 MODULES CHUYÊN SÂU - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)";
+      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
+        ? "Master 102 Central Ideas & Details Questions (Medium & Hard)"
+        : "Luyện Tập Chuyên Sâu 102 Câu Central Ideas & Details (Medium & Hard)";
+      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
+        ? "Master core thesis identification, structural tracking, and College Board trap avoidance (Too Narrow, Too Broad, True but Irrelevant) with 4-tier Socratic reflection and authentic PDF synchronization."
+        : "Nắm vững nhận diện luận điểm cốt lõi, bóc tách cấu trúc đoạn trích và né tránh 4 bẫy đề thi kinh điển (Too Narrow, Too Broad, True but Irrelevant) kèm giàn giáo phản tư Socratic 4 tầng và đồng bộ PDF gốc.";
+    } else if (isEqbInferences) {
+      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
+        ? "5 FOCUSED MODULES - EDUCATOR QUESTION BANK (INFERENCES)"
+        : "5 MODULES CHUYÊN SÂU - EDUCATOR QUESTION BANK (INFERENCES)";
+      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
+        ? "Master 132 Inferences Questions (Medium & Hard)"
+        : "Luyện Tập Chuyên Sâu 132 Câu Inferences (Medium & Hard)";
+      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
+        ? "Master logical sentence completion, hypothesis testing, and the Smallest Logical Step rule to eliminate Unwarranted Extrapolation traps with 4-tier Socratic feedback."
+        : "Chinh phục kỹ năng suy luận logic gián tiếp, quy tắc bước suy luận nhỏ nhất (Smallest Logical Step) và loại bỏ bẫy Extrapolation với giàn giáo phản tư Socratic 4 tầng.";
+    } else if (isEqbInfoIdeas) {
+      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
+        ? "2 COMPREHENSIVE SKILLS - INFORMATION & IDEAS MASTER BANK"
+        : "2 CHUYÊN ĐỀ TOÀN DIỆN - INFORMATION & IDEAS MASTER BANK";
+      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
+        ? "Master 234 Information & Ideas Questions (Medium & Hard)"
+        : "Kho Tổng Lực 234 Câu Domain Information & Ideas (Medium & Hard)";
+      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
+        ? "Comprehensive mastery of the Information and Ideas domain: Central Ideas & Details (102 Qs) + Inferences (132 Qs) with customized shuffle practice and Socratic scaffolding."
+        : "Luyện tập toàn diện toàn bộ Domain Information and Ideas: Central Ideas & Details (102 câu) + Inferences (132 câu) kèm chế độ sáo trộn ngẫu nhiên và giàn giáo Socratic.";
     } else {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "27 IN-DEPTH CHAPTERS - THE COLLEGE PANDA"
@@ -1631,7 +1757,13 @@ function updateActiveTestUI() {
 
   // Hero section titles
   if (DOM.heroMainTitle && DOM.heroTitleGradient) {
-    DOM.heroTitleGradient.textContent = `Real Test ${shortTitle}`;
+    if (test.category === "suite_bank") {
+      DOM.heroTitleGradient.textContent = isEn
+        ? `SAT Suite: ${test.short_title_en || test.short_title}`
+        : `SAT Suite: ${test.short_title}`;
+    } else {
+      DOM.heroTitleGradient.textContent = `Real Test ${shortTitle}`;
+    }
   }
   if (DOM.heroMainDesc && descText) {
     DOM.heroMainDesc.textContent = descText;
@@ -1737,6 +1869,18 @@ function updateActiveTestUI() {
         optAll.textContent = isEn
           ? `All 2 Advanced Modules: All ${totalCount} questions (Harder RW & Math)`
           : `Toàn bộ 2 Modules Nâng Cao: Tất cả ${totalCount} câu (Harder RW & Math)`;
+      } else if (App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas") {
+        optAll.textContent = isEn
+          ? `All 4 Modules: All ${totalCount} Central Ideas & Details (56 Medium + 46 Hard)`
+          : `Toàn bộ 4 modules: Tất cả ${totalCount} câu Central Ideas & Details (56 Medium + 46 Hard)`;
+      } else if (App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences") {
+        optAll.textContent = isEn
+          ? `All 5 Modules: All ${totalCount} Inferences (52 Medium + 80 Hard)`
+          : `Toàn bộ 5 modules: Tất cả ${totalCount} câu Inferences (52 Medium + 80 Hard)`;
+      } else if (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas") {
+        optAll.textContent = isEn
+          ? `Master Domain Bank: All ${totalCount} Questions (102 Central Ideas + 132 Inferences)`
+          : `Kho tổng Master: Tất cả ${totalCount} câu Domain Information & Ideas (102 Central Ideas + 132 Inferences)`;
       } else {
         optAll.textContent = isEn
           ? `Full Test: All ${totalCount} questions`
@@ -1763,16 +1907,62 @@ function renderExamSelectors() {
   const isEn = (App.currentLang === "en");
 
   const groupTests = manifest.filter(t => t.category === "tests" || (!t.category && (t.id.includes("2026") || t.id.includes("advanced"))));
-  const groupBooks = manifest.filter(t => t.category === "books" || (!t.category && !(t.id.includes("2026") || t.id.includes("advanced"))));
+  const groupBooks = manifest.filter(t => t.category === "books" || (!t.category && !(t.id.includes("2026") || t.id.includes("advanced") || t.category === "suite_bank")));
+  const groupSuiteBank = manifest.filter(t => t.category === "suite_bank");
 
   // Helper to populate grouped dropdowns with <optgroup>
   const populateGroupedSelect = (selectEl, prefix = "") => {
     if (!selectEl) return;
     selectEl.innerHTML = "";
 
+    // 1. SAT SUITE EDUCATOR QUESTION BANK (ON TOP - GROUPED BY DOMAIN & SKILL)
+    if (groupSuiteBank.length > 0) {
+      const domainMap = {};
+      groupSuiteBank.forEach(test => {
+        const domKey = test.domain || "Information and Ideas";
+        if (!domainMap[domKey]) domainMap[domKey] = [];
+        domainMap[domKey].push(test);
+      });
+
+      Object.keys(domainMap).forEach(domainName => {
+        const items = domainMap[domainName];
+        const sample = items[0] || {};
+        const secLabel = isEn ? (sample.section_en || sample.section || "Reading & Writing") : (sample.section_vi || sample.section || "Đọc & Viết");
+        const domLabel = isEn ? (sample.domain_en || sample.domain || domainName) : (sample.domain_vi || sample.domain || domainName);
+
+        const ogDomain = document.createElement("optgroup");
+        ogDomain.label = isEn
+          ? `🏛️ SAT SUITE QB • [${secLabel.toUpperCase()}] DOMAIN: ${domLabel.toUpperCase()}`
+          : `🏛️ SAT SUITE QB • [${secLabel.toUpperCase()}] DOMAIN: ${domLabel.toUpperCase()}`;
+
+        items.forEach(test => {
+          const opt = document.createElement("option");
+          opt.value = test.id;
+          const badgeText = isEn ? (test.badge_en || test.badge || "Med/Hard") : (test.badge || "Med/Hard");
+
+          let displayLabel = "";
+          if (test.item_type === "domain_master") {
+            displayLabel = isEn
+              ? `🌐 [All Domain] ${test.domain_en || test.domain}: Master Bank (${test.total_questions || 234} Qs)`
+              : `🌐 [Trọn bộ Domain] ${test.domain_vi || test.domain}: Kho tổng (${test.total_questions || 234} câu)`;
+          } else {
+            const skillName = isEn ? (test.skill_en || test.skill || test.short_title) : (test.skill_vi || test.skill || test.short_title);
+            displayLabel = isEn
+              ? `🎯 [Skill] ${skillName} (${badgeText})`
+              : `🎯 [Kỹ năng] ${skillName} (${badgeText})`;
+          }
+          opt.textContent = `${prefix}${displayLabel}`;
+          if (test.id === App.activeTestId || test.code === App.activeTestId) opt.selected = true;
+          ogDomain.appendChild(opt);
+        });
+
+        selectEl.appendChild(ogDomain);
+      });
+    }
+
     if (groupTests.length > 0) {
       const ogTests = document.createElement("optgroup");
-      ogTests.label = isEn ? "📝 REAL TESTS & TIMED PRACTICE (3 TESTS)" : "📝 ĐỀ THI & MOCK TESTS THỰC CHIẾN (3 BỘ)";
+      ogTests.label = isEn ? "📝 REAL TESTS & TIMED PRACTICE" : "📝 ĐỀ THI & MOCK TESTS THỰC CHIẾN";
       groupTests.forEach(test => {
         const opt = document.createElement("option");
         opt.value = test.id;
@@ -1787,7 +1977,7 @@ function renderExamSelectors() {
 
     if (groupBooks.length > 0) {
       const ogBooks = document.createElement("optgroup");
-      ogBooks.label = isEn ? "📚 IN-DEPTH PREP BOOKS & TEXTBOOKS (5 BOOKS)" : "📚 SÁCH & GIÁO TRÌNH CHUYÊN SÂU (5 BỘ)";
+      ogBooks.label = isEn ? "📚 IN-DEPTH PREP BOOKS & TEXTBOOKS" : "📚 SÁCH & GIÁO TRÌNH CHUYÊN SÂU";
       groupBooks.forEach(test => {
         const opt = document.createElement("option");
         opt.value = test.id;
@@ -1815,25 +2005,29 @@ function renderExamSelectors() {
   const countAll = manifest.length;
   const countBooks = groupBooks.length;
   const countTests = groupTests.length;
+  const countSuite = groupSuiteBank.length;
 
   const countAllEl = document.getElementById("filter-count-all");
   const countBooksEl = document.getElementById("filter-count-books");
   const countTestsEl = document.getElementById("filter-count-tests");
+  const countSuiteEl = document.getElementById("filter-count-suite");
   if (countAllEl) countAllEl.textContent = countAll;
   if (countBooksEl) countBooksEl.textContent = countBooks;
   if (countTestsEl) countTestsEl.textContent = countTests;
+  if (countSuiteEl) countSuiteEl.textContent = countSuite;
 
   // 4. Render Exam Hub Cards in Home
   if (DOM.examsGrid) {
     DOM.examsGrid.innerHTML = "";
     manifest.forEach(test => {
       const isActive = (test.id === App.activeTestId || test.code === App.activeTestId);
-      const isBook = test.category === "books" || (!test.category && !(test.id.includes("2026") || test.id.includes("advanced")));
-      const catType = isBook ? "books" : "tests";
+      const isSuite = test.category === "suite_bank";
+      const isBook = test.category === "books" || (!test.category && !(test.id.includes("2026") || test.id.includes("advanced") || isSuite));
+      const catType = isSuite ? "suite" : (isBook ? "books" : "tests");
       const catLabel = isEn
-        ? (isBook ? "📚 TEXTBOOK / BOOK" : (test.id.includes("advanced") ? "🎯 1500+ CHALLENGE" : "📝 REAL TEST PRACTICE"))
-        : (test.category_badge || (isBook ? "📚 SÁCH GIÁO TRÌNH" : (test.id.includes("advanced") ? "🎯 THỬ THÁCH 1500+" : "📝 ĐỀ THI REAL TEST")));
-      const catClass = isBook ? "pill-book" : (test.id.includes("advanced") ? "pill-advanced" : "pill-test");
+        ? (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 TEXTBOOK / BOOK" : (test.id.includes("advanced") ? "🎯 1500+ CHALLENGE" : "📝 REAL TEST PRACTICE")))
+        : (test.category_badge || (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 SÁCH GIÁO TRÌNH" : (test.id.includes("advanced") ? "🎯 THỬ THÁCH 1500+" : "📝 ĐỀ THI REAL TEST"))));
+      const catClass = isSuite ? "pill-suite" : (isBook ? "pill-book" : (test.id.includes("advanced") ? "pill-advanced" : "pill-test"));
       const badgeTag = isEn ? (test.badge_en || test.badge || "Official Test") : (test.badge || "Official Test");
 
       // Calculate progress from localStorage for this test
@@ -1881,6 +2075,8 @@ function renderExamSelectors() {
           <div class="exam-badges-left">
             <span class="exam-cat-pill ${catClass}">${catLabel}</span>
             <span class="exam-badge-tag">${badgeTag}</span>
+            ${isSuite && test.domain ? `<span class="exam-domain-tag">🏷️ ${isEn ? (test.domain_en || test.domain) : (test.domain_vi || test.domain)}</span>` : ""}
+            ${isSuite && test.skill && test.item_type === "skill" ? `<span class="exam-skill-tag">🎯 ${isEn ? (test.skill_en || test.skill) : (test.skill_vi || test.skill)}</span>` : ""}
           </div>
           ${isActive ? `<span class="exam-active-indicator">● ${isEn ? "Active Exam" : "Đang luyện tập"}</span>` : ""}
         </div>
@@ -2001,15 +2197,36 @@ function setupModuleQuestions() {
   if (!App.db) return;
 
   const mod = App.activeModuleCode;
+  let pool = [];
   if (mod === "ALL") {
-    App.questions = App.db.questions;
+    pool = [...(App.db.questions || [])];
   } else {
-    App.questions = App.db.questions.filter(q => q.module_code === mod);
+    pool = (App.db.questions || []).filter(q => q.module_code === mod);
   }
 
+  // 1. Difficulty filter (All / Medium / Hard)
+  if (App.practiceFilterDifficulty && App.practiceFilterDifficulty !== "ALL") {
+    const diffTarget = App.practiceFilterDifficulty.toLowerCase();
+    const filtered = pool.filter(q => (q.difficulty || "").toLowerCase() === diffTarget);
+    if (filtered.length > 0) {
+      pool = filtered;
+    }
+  }
+
+  // 2. Shuffle mode
+  if (App.practiceShuffleMode) {
+    pool = [...pool].sort(() => Math.random() - 0.5);
+  }
+
+  // 3. Question Count limit (e.g. 10 micro-drill, 27 module standard, 0 = all)
+  if (App.practiceQuestionLimit && App.practiceQuestionLimit > 0 && pool.length > App.practiceQuestionLimit) {
+    pool = pool.slice(0, App.practiceQuestionLimit);
+  }
+
+  App.questions = pool;
   App.currentIndex = 0;
-  DOM.navTotalLabel.textContent = App.questions.length;
-  DOM.selectModule.value = mod;
+  if (DOM.navTotalLabel) DOM.navTotalLabel.textContent = App.questions.length;
+  if (DOM.selectModule) DOM.selectModule.value = mod;
 
   renderCurrentQuestion();
 }
@@ -2185,11 +2402,14 @@ function renderCurrentQuestion() {
   }
   if (DOM.qDomainBadge) {
     let extra = "";
+    if (q.difficulty) {
+      extra += ` • ${q.difficulty}`;
+    }
     if (q.calc_mode) {
-      extra = q.is_calculator ? " • 🧮 Calculator Allowed" : " • ✏️ No Calculator";
+      extra += q.is_calculator ? " • 🧮 Calculator Allowed" : " • ✏️ No Calculator";
     }
     DOM.qDomainBadge.textContent = (q.domain || q.section || "") + extra;
-    DOM.qDomainBadge.title = `${isEn ? "Section" : "Phần thi"}: ${q.domain || q.section || ""} (${q.calc_mode || ""})`;
+    DOM.qDomainBadge.title = `${isEn ? "Section" : "Phần thi"}: ${q.domain || q.section || ""} (${q.difficulty || q.calc_mode || ""})`;
   }
 
   // Response instruction label
@@ -2260,11 +2480,18 @@ function renderCurrentQuestion() {
   DOM.chkMarkReview.checked = !!qState.marked;
   DOM.markReviewLabel.classList.toggle("marked", !!qState.marked);
 
-  // PDF Page Sync
+  // PDF Page Sync & Dynamic Drive Booklet
   if (DOM.pdfSyncPageNum) DOM.pdfSyncPageNum.textContent = q.pdf_page;
   if (DOM.inputPdfPage) DOM.inputPdfPage.value = q.pdf_page;
   if (App.pdfViewerMode === "local") {
     navigatePdf(q.pdf_page);
+  }
+  const qDriveId = q.pdf_drive_id || (App.activeTest && App.activeTest.pdfDriveId);
+  const qPreviewUrl = q.pdf_preview_url || (App.activeTest && App.activeTest.pdfPreviewUrl);
+  if (DOM.pdfFrame && qDriveId && qPreviewUrl) {
+    if (!DOM.pdfFrame.src || !DOM.pdfFrame.src.includes(qDriveId)) {
+      DOM.pdfFrame.src = qPreviewUrl;
+    }
   }
 
   // Excerpt Accordion (optional)
@@ -8370,7 +8597,8 @@ function setupEventListeners() {
   // PDF External Drive Opener
   if (DOM.btnPdfExternal) {
     DOM.btnPdfExternal.addEventListener("click", () => {
-      const url = (App.activeTest && App.activeTest.pdfViewUrl) || (App.db && App.db.pdf_drive_view) || "https://drive.google.com";
+      const q = App.currentQuestion;
+      const url = (q && q.pdf_view_url) || (App.activeTest && App.activeTest.pdfViewUrl) || (App.db && App.db.pdf_drive_view) || "https://drive.google.com";
       window.open(url, '_blank');
     });
   }
@@ -8683,6 +8911,64 @@ function setupEventListeners() {
       if (e.target === DOM.modalMermaid) closeMermaidModal();
     });
   }
+
+  // Smart Practice Customizer Toolbar Listeners
+  const customizerBar = document.getElementById("practice-customizer-bar");
+  if (customizerBar) {
+    // Difficulty chips
+    customizerBar.querySelectorAll(".cust-chip[data-diff]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        customizerBar.querySelectorAll(".cust-chip[data-diff]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        App.practiceFilterDifficulty = btn.getAttribute("data-diff") || "ALL";
+        setupModuleQuestions();
+        if (typeof showLibraryToast === "function") {
+          showLibraryToast((App.currentLang === "en")
+            ? `Filter difficulty: ${App.practiceFilterDifficulty}`
+            : `Đã lọc độ khó: ${App.practiceFilterDifficulty}`);
+        }
+      });
+    });
+
+    // Shuffle toggle
+    const btnShuffle = document.getElementById("btn-toggle-shuffle");
+    if (btnShuffle) {
+      btnShuffle.addEventListener("click", () => {
+        App.practiceShuffleMode = !App.practiceShuffleMode;
+        btnShuffle.classList.toggle("active", App.practiceShuffleMode);
+        const textSpan = btnShuffle.querySelector(".shuffle-text");
+        const isEn = (App.currentLang === "en");
+        if (textSpan) {
+          textSpan.textContent = isEn
+            ? `Shuffle: ${App.practiceShuffleMode ? "ON 🎲" : "OFF"}`
+            : `Sáo trộn: ${App.practiceShuffleMode ? "BẬT 🎲" : "TẮT"}`;
+        }
+        setupModuleQuestions();
+        if (typeof showLibraryToast === "function") {
+          showLibraryToast(isEn
+            ? `Shuffle mode ${App.practiceShuffleMode ? "enabled 🎲" : "disabled"}`
+            : `Chế độ sáo trộn ${App.practiceShuffleMode ? "đã bật 🎲" : "đã tắt"}`);
+        }
+      });
+    }
+
+    // Question limit chips
+    customizerBar.querySelectorAll(".cust-chip[data-limit]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        customizerBar.querySelectorAll(".cust-chip[data-limit]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        App.practiceQuestionLimit = parseInt(btn.getAttribute("data-limit") || "0", 10);
+        setupModuleQuestions();
+        const limStr = App.practiceQuestionLimit === 0 ? "All" : `${App.practiceQuestionLimit} Qs`;
+        if (typeof showLibraryToast === "function") {
+          showLibraryToast((App.currentLang === "en")
+            ? `Set size: ${limStr}`
+            : `Bộ câu hỏi: ${App.practiceQuestionLimit === 0 ? "Tất cả" : App.practiceQuestionLimit + " câu"}`);
+        }
+      });
+    });
+  }
+
   MermaidPanZoom.init();
 }
 
