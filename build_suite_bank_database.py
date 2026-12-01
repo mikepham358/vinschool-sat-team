@@ -496,18 +496,28 @@ def build_datasets():
         qi["master_id"] = f"Q{idx}"
         qi["q_number"] = idx
         qi["module_code"] = "RW_Inferences"
-        qi["module_title"] = "Chuyên Đề 2: Inferences (132 câu Medium & Hard)"
+        qi["module_title"] = "Skill 2: Inferences (132 câu)"
         master_qs.append(qi)
+
+    for q in master_qs:
+        if q["module_code"] == "RW_CentralIdeas":
+            q["module_title"] = "Skill 1: Central Ideas and Details (102 câu)"
 
     master_modules = [
         {
             "id": "rw_central_ideas",
             "code": "RW_CentralIdeas",
-            "title": "Chuyên Đề 1: Central Ideas & Details (102 câu)",
-            "short_title": "Central Ideas & Details",
-            "card_heading": "Chuyên Đề 1: Central Ideas & Details (102 câu)",
-            "sub_title": "56 Medium + 46 Hard • Đồng bộ R - Central Ideas.pdf",
+            "title": "Skill 1: Central Ideas and Details",
+            "title_en": "Skill 1: Central Ideas and Details",
+            "short_title": "Central Ideas and Details",
+            "card_heading": "Skill 1: Central Ideas & Details (102 câu)",
+            "card_heading_en": "Skill 1: Central Ideas & Details (102 Qs)",
+            "sub_title": "56 Medium + 46 Hard • Đồng bộ R - Central Ideas and Details.pdf",
+            "sub_title_en": "56 Medium + 46 Hard • Synced with R - Central Ideas and Details.pdf",
+            "btn_label": "Luyện Tập Central Ideas & Details ➔",
+            "btn_label_en": "Practice Central Ideas & Details ➔",
             "domain": "Information and Ideas",
+            "skill": "Central Ideas and Details",
             "section": "Reading and Writing",
             "difficulty": "Medium & Hard",
             "time_minutes": 122,
@@ -521,11 +531,17 @@ def build_datasets():
         {
             "id": "rw_inferences",
             "code": "RW_Inferences",
-            "title": "Chuyên Đề 2: Inferences (132 câu)",
+            "title": "Skill 2: Inferences",
+            "title_en": "Skill 2: Inferences",
             "short_title": "Inferences",
-            "card_heading": "Chuyên Đề 2: Inferences (132 câu)",
+            "card_heading": "Skill 2: Inferences (132 câu)",
+            "card_heading_en": "Skill 2: Inferences (132 Qs)",
             "sub_title": "52 Medium + 80 Hard • Đồng bộ R - Inferences.pdf",
+            "sub_title_en": "52 Medium + 80 Hard • Synced with R - Inferences.pdf",
+            "btn_label": "Luyện Tập Inferences ➔",
+            "btn_label_en": "Practice Inferences ➔",
             "domain": "Information and Ideas",
+            "skill": "Inferences",
             "section": "Reading and Writing",
             "difficulty": "Medium & Hard",
             "time_minutes": 158,
@@ -539,7 +555,7 @@ def build_datasets():
     ]
 
     master_db = {
-        "test_title": "SAT Suite Question Bank: Information & Ideas Master Bank (234 Câu Medium & Hard)",
+        "test_title": "SAT Suite Question Bank: Information & Ideas (234 Câu Medium & Hard)",
         "source_attribution": "College Board SAT Suite Educator Question Bank (Information & Ideas)",
         "domain": "Information and Ideas",
         "skills": ["Central Ideas and Details", "Inferences"],
@@ -556,8 +572,6 @@ def build_datasets():
     }
 
     outputs = [
-        ("eqb_central_ideas.json", ci_db),
-        ("eqb_inferences.json", inf_db),
         ("eqb_information_ideas.json", master_db),
     ]
 

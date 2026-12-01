@@ -235,92 +235,14 @@ const TESTS_MANIFEST_DEFAULT = [
     "category_color": "indigo"
   },
   {
-    "id": "eqb-central-ideas",
-    "code": "eqbcentralideas",
-    "title": "SAT Suite Question Bank: Central Ideas and Details (102 Câu Medium & Hard)",
-    "title_en": "SAT Suite Question Bank: Central Ideas & Details (102 Qs)",
-    "short_title": "Skill: Central Ideas & Details",
-    "short_title_en": "Skill: Central Ideas & Details",
-    "badge": "102 Câu (Med/Hard)",
-    "badge_en": "102 Qs (Med/Hard)",
-    "date": "2026-EQB",
-    "dataFile": "data/eqb_central_ideas.json",
-    "pdfDriveId": "1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW",
-    "pdfPreviewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/preview",
-    "pdfViewUrl": "https://drive.google.com/file/d/1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW/view",
-    "poster": "poster.png",
-    "total_questions": 102,
-    "time_minutes": 122,
-    "modules_count": 4,
-    "structure_mode": "chapters",
-    "storageKey": "bluebook_eqb_central_ideas_student_state_v1",
-    "description": "Toàn bộ 102 câu hỏi tuần tự từ trang 1 - 102 của tài liệu College Board Educator Question Bank (R - Central Ideas and Details.pdf) chia làm 4 Sets luyện tập chuẩn tốc độ SAT RW kèm gợi ý Socratic 4 tầng, bóc tách bẫy tư duy và sơ đồ logic.",
-    "description_en": "Complete 102 sequential questions (pages 1 - 102 of R - Central Ideas and Details.pdf) organized into 4 focused SAT RW pacing sets with 4-tier Socratic hints, trap analysis, and logic mindmaps.",
-    "category": "suite_bank",
-    "category_name": "SAT Suite Educator Question Bank",
-    "category_name_en": "SAT Suite Educator Question Bank",
-    "category_badge": "🏛️ Suite Bank",
-    "category_badge_en": "🏛️ Suite Bank",
-    "category_color": "emerald",
-    "section": "Reading and Writing",
-    "section_en": "Reading & Writing",
-    "section_vi": "Đọc & Viết",
-    "domain": "Information and Ideas",
-    "domain_en": "Information & Ideas",
-    "domain_vi": "Thông tin & Luận điểm",
-    "skill": "Central Ideas and Details",
-    "skill_en": "Central Ideas & Details",
-    "skill_vi": "Ý chính & Chi tiết",
-    "item_type": "skill"
-  },
-  {
-    "id": "eqb-inferences",
-    "code": "eqbinferences",
-    "title": "SAT Suite Question Bank: Inferences (132 Câu Medium & Hard)",
-    "title_en": "SAT Suite Question Bank: Inferences (132 Qs)",
-    "short_title": "Skill: Inferences",
-    "short_title_en": "Skill: Inferences",
-    "badge": "132 Câu (Med/Hard)",
-    "badge_en": "132 Qs (Med/Hard)",
-    "date": "2026-EQB",
-    "dataFile": "data/eqb_inferences.json",
-    "pdfDriveId": "1ovGcRCRZHKDirTBuG195XuW79SkbKLxc",
-    "pdfPreviewUrl": "https://drive.google.com/file/d/1ovGcRCRZHKDirTBuG195XuW79SkbKLxc/preview",
-    "pdfViewUrl": "https://drive.google.com/file/d/1ovGcRCRZHKDirTBuG195XuW79SkbKLxc/view",
-    "poster": "poster.png",
-    "total_questions": 132,
-    "time_minutes": 157,
-    "modules_count": 5,
-    "structure_mode": "chapters",
-    "storageKey": "bluebook_eqb_inferences_student_state_v1",
-    "description": "Toàn bộ 132 câu hỏi tuần tự từ trang 1 - 132 của tài liệu College Board Educator Question Bank (R - Inferences.pdf) chia làm 5 Sets luyện tập chuẩn tốc độ SAT RW kèm gợi ý Socratic 4 tầng, bóc tách bẫy suy luận và sơ đồ logic.",
-    "description_en": "Complete 132 sequential questions (pages 1 - 132 of R - Inferences.pdf) organized into 5 focused SAT RW pacing sets with 4-tier Socratic hints, inference trap analysis, and logic mindmaps.",
-    "category": "suite_bank",
-    "category_name": "SAT Suite Educator Question Bank",
-    "category_name_en": "SAT Suite Educator Question Bank",
-    "category_badge": "🏛️ Suite Bank",
-    "category_badge_en": "🏛️ Suite Bank",
-    "category_color": "purple",
-    "section": "Reading and Writing",
-    "section_en": "Reading & Writing",
-    "section_vi": "Đọc & Viết",
-    "domain": "Information and Ideas",
-    "domain_en": "Information & Ideas",
-    "domain_vi": "Thông tin & Luận điểm",
-    "skill": "Inferences",
-    "skill_en": "Inferences",
-    "skill_vi": "Suy luận logic",
-    "item_type": "skill"
-  },
-  {
     "id": "eqb-info-ideas",
     "code": "eqbinfoideas",
-    "title": "SAT Suite Question Bank: Information & Ideas Master Bank (234 Câu Medium & Hard)",
-    "title_en": "SAT Suite Question Bank: Information & Ideas Master Bank (234 Qs)",
-    "short_title": "Master: Information & Ideas",
-    "short_title_en": "Master: Information & Ideas",
-    "badge": "234 Câu (Med/Hard)",
-    "badge_en": "234 Qs (Med/Hard)",
+    "title": "SAT Suite Question Bank: Information & Ideas (234 Câu Medium & Hard)",
+    "title_en": "SAT Suite Question Bank: Information & Ideas (234 Qs Med/Hard)",
+    "short_title": "Domain: Information & Ideas",
+    "short_title_en": "Domain: Information & Ideas",
+    "badge": "2 Skills • 234 Câu",
+    "badge_en": "2 Skills • 234 Qs",
     "date": "2026-EQB",
     "dataFile": "data/eqb_information_ideas.json",
     "pdfDriveId": "1IU-JCZHW1s4gvL6gzWArtjvI7Agpd5MW",
@@ -332,8 +254,8 @@ const TESTS_MANIFEST_DEFAULT = [
     "modules_count": 2,
     "structure_mode": "chapters",
     "storageKey": "bluebook_eqb_info_ideas_student_state_v1",
-    "description": "Kho tổng hợp 234 câu hỏi mức Medium và Hard trọn bộ Domain Information and Ideas (102 câu Central Ideas & Details + 132 câu Inferences) tự động đồng bộ 2 tài liệu PDF gốc kèm gợi ý Socratic 4 tầng và sơ đồ tư duy.",
-    "description_en": "Master collection of 234 Medium & Hard questions for the Information and Ideas domain (102 Central Ideas & Details + 132 Inferences) with dynamic dual-PDF viewer sync and 4-tier Socratic reflection.",
+    "description": "Domain Information & Ideas từ College Board Educator Question Bank gồm 2 Subsections (Skills) đồng bộ 1-1 với tài liệu PDF gốc: Central Ideas & Details (102 câu) và Inferences (132 câu) kèm gợi ý Socratic 4 tầng.",
+    "description_en": "College Board Educator Question Bank Domain: Information & Ideas featuring 2 Skill subsections paired 1-to-1 with official PDFs: Central Ideas & Details (102 Qs) and Inferences (132 Qs) with 4-tier Socratic hints.",
     "category": "suite_bank",
     "category_name": "SAT Suite Educator Question Bank",
     "category_name_en": "SAT Suite Educator Question Bank",
@@ -346,10 +268,14 @@ const TESTS_MANIFEST_DEFAULT = [
     "domain": "Information and Ideas",
     "domain_en": "Information & Ideas",
     "domain_vi": "Thông tin & Luận điểm",
-    "skill": "All Domain Skills (Central Ideas + Inferences)",
-    "skill_en": "All Domain Skills (Central Ideas + Inferences)",
-    "skill_vi": "Toàn bộ kỹ năng Domain (Ý chính + Suy luận)",
-    "item_type": "domain_master"
+    "skill": "Central Ideas & Details • Inferences",
+    "skill_en": "Central Ideas & Details • Inferences",
+    "skill_vi": "Ý chính & Chi tiết • Suy luận logic",
+    "skills_list": [
+      { "code": "RW_CentralIdeas", "label": "Central Ideas & Details (102)", "label_en": "Central Ideas & Details (102)" },
+      { "code": "RW_Inferences", "label": "Inferences (132)", "label_en": "Inferences (132)" }
+    ],
+    "item_type": "domain"
   }
 ];
 
@@ -369,9 +295,15 @@ function detectInitialTestId() {
     const paramTest = urlParams.get("test");
     if (paramTest) {
       const clean = paramTest.toLowerCase().replace(/[^a-z0-9]/g, "");
-      if (clean.includes("central") || clean.includes("centralideas")) return "eqb-central-ideas";
-      if (clean.includes("inference") || clean.includes("inferences")) return "eqb-inferences";
-      if (clean.includes("infoideas") || clean.includes("information")) return "eqb-info-ideas";
+      if (clean.includes("central") || clean.includes("centralideas")) {
+        window.__EQB_INITIAL_SUBSECTION = "RW_CentralIdeas";
+        return "eqb-info-ideas";
+      }
+      if (clean.includes("inference") || clean.includes("inferences")) {
+        window.__EQB_INITIAL_SUBSECTION = "RW_Inferences";
+        return "eqb-info-ideas";
+      }
+      if (clean.includes("infoideas") || clean.includes("information") || clean.includes("eqb") || clean.includes("suite")) return "eqb-info-ideas";
       if (clean.includes("princeton2025") || clean.includes("prep2025") || clean.includes("premium2025") || clean.includes("2025")) return "princeton-prep-2025";
       if (clean.includes("princetonbook") || clean.includes("book")) return "princeton-book";
       if (clean.includes("princeton") || clean.includes("advanced") || clean.includes("harder")) return "princeton-advanced";
@@ -384,9 +316,15 @@ function detectInitialTestId() {
       return paramTest;
     }
     const hash = window.location.hash || "";
-    if (hash.includes("central") || hash.includes("centralideas")) return "eqb-central-ideas";
-    if (hash.includes("inference") || hash.includes("inferences")) return "eqb-inferences";
-    if (hash.includes("infoideas") || hash.includes("information")) return "eqb-info-ideas";
+    if (hash.includes("central") || hash.includes("centralideas")) {
+      window.__EQB_INITIAL_SUBSECTION = "RW_CentralIdeas";
+      return "eqb-info-ideas";
+    }
+    if (hash.includes("inference") || hash.includes("inferences")) {
+      window.__EQB_INITIAL_SUBSECTION = "RW_Inferences";
+      return "eqb-info-ideas";
+    }
+    if (hash.includes("infoideas") || hash.includes("information") || hash.includes("eqb") || hash.includes("suite")) return "eqb-info-ideas";
     if (hash.includes("princeton2025") || hash.includes("prep2025") || hash.includes("premium2025") || hash.includes("2025")) return "princeton-prep-2025";
     if (hash.includes("princetonbook") || hash.includes("book")) return "princeton-book";
     if (hash.includes("princeton") || hash.includes("advanced") || hash.includes("harder")) return "princeton-advanced";
@@ -398,7 +336,17 @@ function detectInitialTestId() {
     if (hash.includes("oct")) return "oct-2026";
 
     const saved = localStorage.getItem("bluebook_selected_test_id");
-    if (saved) return saved;
+    if (saved) {
+      if (saved === "eqb-central-ideas" || saved === "eqbcentralideas") {
+        window.__EQB_INITIAL_SUBSECTION = "RW_CentralIdeas";
+        return "eqb-info-ideas";
+      }
+      if (saved === "eqb-inferences" || saved === "eqbinferences") {
+        window.__EQB_INITIAL_SUBSECTION = "RW_Inferences";
+        return "eqb-info-ideas";
+      }
+      return saved;
+    }
   } catch (e) {}
   return "oct-2026";
 }
@@ -1200,10 +1148,8 @@ function renderModuleCards() {
   const isPrinceton = App.activeTestId === "princeton-advanced" || App.activeTestId === "princetonadvanced";
   const isPrincetonBook = App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook";
   const isPrincetonPrep2025 = App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025";
-  const isEqbCentral = App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas";
-  const isEqbInferences = App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences";
   const isEqbInfoIdeas = App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas";
-  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || isEqbCentral || isEqbInferences || isEqbInfoIdeas || (App.db && App.db.modules && App.db.modules.length !== 4);
+  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || isEqbInfoIdeas || (App.db && App.db.modules && App.db.modules.length !== 4);
   const isEn = (App.currentLang === "en");
 
   if (isChapterBased) {
@@ -1257,36 +1203,16 @@ function renderModuleCards() {
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
         ? "Practice Chapters 1–12, Parts of Speech, Cumulative Reviews, or 5 Practice Sets (334 total questions: 62 examples + 272 practice items)."
         : "Em có thể chọn từng chuyên đề từ Chương 1–12, Parts of Speech, Cumulative Reviews hay 5 Practice Sets (tổng 334 câu: 62 ví dụ minh họa + 272 câu thực hành) kèm Answer Key chuẩn sách gốc.";
-    } else if (isEqbCentral) {
-      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
-        ? "4 SEQUENTIAL SETS - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)"
-        : "4 SETS TUẦN TỰ THEO PDF - EDUCATOR QUESTION BANK (CENTRAL IDEAS & DETAILS)";
-      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
-        ? "Master 102 Central Ideas & Details Questions (Pages 1 - 102)"
-        : "Luyện Tập 102 Câu Central Ideas & Details (Trang 1 - 102)";
-      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Sequential practice paired 1-to-1 with R - Central Ideas and Details.pdf across 4 SAT RW pacing sets (27/27/27/21 Qs), complete with 4-tier Socratic hints and logic mindmaps."
-        : "Luyện tập tuần tự từ Trang 1 đến Trang 102 khớp 1-1 với tài liệu R - Central Ideas and Details.pdf qua 4 Sets chuẩn nhịp SAT RW kèm gợi ý Socratic 4 tầng và sơ đồ logic.";
-    } else if (isEqbInferences) {
-      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
-        ? "5 SEQUENTIAL SETS - EDUCATOR QUESTION BANK (INFERENCES)"
-        : "5 SETS TUẦN TỰ THEO PDF - EDUCATOR QUESTION BANK (INFERENCES)";
-      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
-        ? "Master 132 Inferences Questions (Pages 1 - 132)"
-        : "Luyện Tập 132 Câu Inferences (Trang 1 - 132)";
-      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Sequential practice paired 1-to-1 with R - Inferences.pdf across 5 SAT RW pacing sets (27/27/27/27/24 Qs), complete with 4-tier Socratic hints and logic mindmaps."
-        : "Luyện tập tuần tự từ Trang 1 đến Trang 132 khớp 1-1 với tài liệu R - Inferences.pdf qua 5 Sets chuẩn nhịp SAT RW kèm gợi ý Socratic 4 tầng và sơ đồ logic.";
     } else if (isEqbInfoIdeas) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
-        ? "2 COMPREHENSIVE SKILLS - INFORMATION & IDEAS MASTER BANK"
-        : "2 CHUYÊN ĐỀ TOÀN DIỆN - INFORMATION & IDEAS MASTER BANK";
+        ? "DOMAIN SUBSECTIONS (SKILLS) • SAT SUITE QUESTION BANK"
+        : "CÁC CHUYÊN ĐỀ KỸ NĂNG (SKILLS) • SAT SUITE QUESTION BANK";
       if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
-        ? "Master 234 Information & Ideas Questions (Medium & Hard)"
-        : "Kho Tổng Lực 234 Câu Domain Information & Ideas (Medium & Hard)";
+        ? "Domain: Information & Ideas — Select a Skill Subsection"
+        : "Domain: Information & Ideas — Chọn Kỹ Năng (Skill) Để Luyện Tập";
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Comprehensive mastery of the Information and Ideas domain: Central Ideas & Details (102 Qs) + Inferences (132 Qs) with synchronized dual-PDF booklets, Socratic scaffolding, and logic mindmaps."
-        : "Luyện tập toàn diện toàn bộ Domain Information and Ideas: Central Ideas & Details (102 câu) + Inferences (132 câu) tự động đồng bộ 2 tài liệu PDF gốc, giàn giáo Socratic và sơ đồ tư duy.";
+        ? "Each College Board Skill is a direct subsection paired 1-to-1 with its complete official PDF booklet: Central Ideas & Details (102 Qs • Pages 1 - 102) & Inferences (132 Qs • Pages 1 - 132)."
+        : "Mỗi Kỹ năng (Skill) là một chuyên đề độc lập đồng bộ 1-1 với trọn bộ tài liệu PDF gốc của College Board (không chia Module 1, 2, 3): Central Ideas & Details (102 câu • Trang 1 - 102) & Inferences (132 câu • Trang 1 - 132).";
     } else {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "27 IN-DEPTH CHAPTERS - THE COLLEGE PANDA"
@@ -1323,17 +1249,17 @@ function renderModuleCards() {
 
       const titleClean = (m.short_title || m.title || "").replace(/^(Chương|Chapter)\s+\d+:\s*/i, "");
       const headingText = isEn
-        ? (m.chapter_num ? `Chapter ${m.chapter_num}: ${titleClean}` : titleClean)
+        ? (m.card_heading_en || (m.chapter_num ? `Chapter ${m.chapter_num}: ${titleClean}` : titleClean))
         : (m.card_heading || (m.chapter_num ? `Chương ${m.chapter_num}: ${titleClean}` : titleClean));
       const btnText = isEn
-        ? (m.chapter_num ? `Practice Chapter ${m.chapter_num} ➔` : `Practice ${titleClean} ➔`)
+        ? (m.btn_label_en || (m.chapter_num ? `Practice Chapter ${m.chapter_num} ➔` : `Practice ${titleClean} ➔`))
         : (m.btn_label || (m.chapter_num ? `Luyện Tập Chương ${m.chapter_num} ➔` : `Luyện Tập ${titleClean} ➔`));
 
       let pageLabel = isEricaWriting && m.book_start_page ? m.book_start_page : (m.pdf_start_page || 1);
       if (isPrinceton) {
         if (m.code === "RW_Harder") pageLabel = "2 – 12";
         else if (m.code === "Math_Harder") pageLabel = "16 – 22";
-      } else if ((isPrincetonBook || isPrincetonPrep2025 || isEqbCentral || isEqbInferences || isEqbInfoIdeas) && m.pdf_start_page && m.pdf_end_page) {
+      } else if ((isPrincetonBook || isPrincetonPrep2025 || isEqbInfoIdeas) && m.pdf_start_page && m.pdf_end_page) {
         pageLabel = `${m.pdf_start_page} - ${m.pdf_end_page}`;
       }
 
@@ -1344,7 +1270,10 @@ function renderModuleCards() {
         : (exCount > 0 ? `${total} Câu (${exCount} ví dụ + ${prCount} thực hành)` : `${total} Câu`);
 
       const pillClass = (m.section === "Math" || isPanda) ? "mod-math" : "mod-rw";
-      const domainLabel = m.domain || (isPanda ? "Math" : (isEricaWriting ? "Writing & Grammar" : "Reading"));
+      const domainLabel = isEqbInfoIdeas
+        ? (isEn ? `Skill Subsection • ${m.domain}` : `Kỹ năng (Skill) • ${m.domain}`)
+        : (m.domain || (isPanda ? "Math" : (isEricaWriting ? "Writing & Grammar" : "Reading")));
+      const subTitleText = isEn ? (m.sub_title_en || m.sub_title) : m.sub_title;
 
       const timeText = isEn ? `⏱️ ${m.time_minutes || 15} Mins` : `⏱️ ${m.time_minutes || 15} Phút`;
       const pageText = isEn ? `📖 Page ${pageLabel}` : `📖 Trang ${pageLabel}`;
@@ -1358,7 +1287,7 @@ function renderModuleCards() {
           <span class="mod-time">${timeText}</span>
         </div>
         <h3>${headingText}</h3>
-        <p>${m.sub_title ? `<strong>${m.sub_title}</strong>: ` : ""}${stratSnippet}</p>
+        <p>${subTitleText ? `<strong>${subTitleText}</strong>: ` : ""}${stratSnippet}</p>
         <div class="mod-meta">
           <span>${pageText}</span>
           <span class="mod-stat ${answeredCount > 0 ? "in-progress" : ""}">
@@ -1697,6 +1626,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   window.addEventListener("load", renderReferenceSheetMath, { once: true });
 
   await fetchDatabase();
+  if (window.__EQB_INITIAL_SUBSECTION && App.db && App.db.modules && App.db.modules.some(m => m.code === window.__EQB_INITIAL_SUBSECTION)) {
+    App.activeModuleCode = window.__EQB_INITIAL_SUBSECTION;
+    if (DOM.selectModule) DOM.selectModule.value = window.__EQB_INITIAL_SUBSECTION;
+  }
   setupModuleQuestions();
   startModuleTimer();
   updateModuleCardStats();
@@ -1899,18 +1832,10 @@ function updateActiveTestUI() {
         optAll.textContent = isEn
           ? `All 2 Advanced Modules: All ${totalCount} questions (Harder RW & Math)`
           : `Toàn bộ 2 Modules Nâng Cao: Tất cả ${totalCount} câu (Harder RW & Math)`;
-      } else if (App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas") {
-        optAll.textContent = isEn
-          ? `All 4 Sets: All ${totalCount} Central Ideas & Details (Pages 1 - 102)`
-          : `Toàn bộ 4 Sets: Tất cả ${totalCount} câu Central Ideas & Details (Trang 1 - 102)`;
-      } else if (App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences") {
-        optAll.textContent = isEn
-          ? `All 5 Sets: All ${totalCount} Inferences (Pages 1 - 132)`
-          : `Toàn bộ 5 Sets: Tất cả ${totalCount} câu Inferences (Trang 1 - 132)`;
       } else if (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas") {
         optAll.textContent = isEn
-          ? `Master Domain Bank: All ${totalCount} Questions (102 Central Ideas + 132 Inferences)`
-          : `Kho tổng Master: Tất cả ${totalCount} câu Domain Information & Ideas (102 Central Ideas + 132 Inferences)`;
+          ? `All Skills (Information & Ideas): All ${totalCount} Questions (Central Ideas 102 + Inferences 132)`
+          : `Toàn bộ Domain Information & Ideas: Tất cả ${totalCount} câu (2 Skills)`;
       } else {
         optAll.textContent = isEn
           ? `Full Test: All ${totalCount} questions`
@@ -1971,10 +1896,10 @@ function renderExamSelectors() {
           const badgeText = isEn ? (test.badge_en || test.badge || "Med/Hard") : (test.badge || "Med/Hard");
 
           let displayLabel = "";
-          if (test.item_type === "domain_master") {
+          if (test.item_type === "domain" || test.item_type === "domain_master") {
             displayLabel = isEn
-              ? `🌐 [All Domain] ${test.domain_en || test.domain}: Master Bank (${test.total_questions || 234} Qs)`
-              : `🌐 [Trọn bộ Domain] ${test.domain_vi || test.domain}: Kho tổng (${test.total_questions || 234} câu)`;
+              ? `🏛️ [Domain] ${test.domain_en || test.domain} (${badgeText})`
+              : `🏛️ [Domain] ${test.domain_vi || test.domain} (${badgeText})`;
           } else {
             const skillName = isEn ? (test.skill_en || test.skill || test.short_title) : (test.skill_vi || test.skill || test.short_title);
             displayLabel = isEn
@@ -2088,9 +2013,13 @@ function renderExamSelectors() {
 
       const title = getTestField(test, "title");
       const desc = getTestField(test, "description");
-      const qMeta = isEn
-        ? `📝 ${test.total_questions || 98} Questions (${test.modules_count ? test.modules_count + " Chapters / Modules" : (test.id.includes("reading") ? "9 Chapters" : "4 Modules")})`
-        : `📝 ${test.total_questions || 98} Câu Hỏi (${test.modules_count ? test.modules_count + " Chương / Modules" : (test.id.includes("reading") ? "9 Chương" : "4 Modules")})`;
+      const qMeta = isSuite
+        ? (isEn
+          ? `📝 ${test.total_questions || 234} Questions (${test.modules_count || 2} Skill Subsections)`
+          : `📝 ${test.total_questions || 234} Câu Hỏi (${test.modules_count || 2} Kỹ năng / Skills)`)
+        : (isEn
+          ? `📝 ${test.total_questions || 98} Questions (${test.modules_count ? test.modules_count + " Chapters / Modules" : (test.id.includes("reading") ? "9 Chapters" : "4 Modules")})`
+          : `📝 ${test.total_questions || 98} Câu Hỏi (${test.modules_count ? test.modules_count + " Chương / Modules" : (test.id.includes("reading") ? "9 Chương" : "4 Modules")})`);
       const timeMeta = isEn
         ? `⏱️ ${test.time_minutes ? test.time_minutes + " Mins" : "134 Mins"}`
         : `⏱️ ${test.time_minutes ? test.time_minutes + " Phút" : "134 Phút"}`;
@@ -2100,13 +2029,17 @@ function renderExamSelectors() {
         ? (isEn ? "✓ Selected & Active" : "✓ Đang Chọn Đề Này")
         : (isEn ? "Select This Resource to Practice ➔" : "Chọn Đề Này Để Luyện Tập ➔");
 
+      const skillTagsHtml = (isSuite && Array.isArray(test.skills_list) && test.skills_list.length > 0)
+        ? test.skills_list.map(sk => `<span class="exam-skill-tag">🎯 ${isEn ? (sk.label_en || sk.label) : sk.label}</span>`).join("")
+        : (isSuite && test.skill && test.item_type === "skill" ? `<span class="exam-skill-tag">🎯 ${isEn ? (test.skill_en || test.skill) : (test.skill_vi || test.skill)}</span>` : "");
+
       card.innerHTML = `
         <div class="exam-card-header">
           <div class="exam-badges-left">
             <span class="exam-cat-pill ${catClass}">${catLabel}</span>
             <span class="exam-badge-tag">${badgeTag}</span>
             ${isSuite && test.domain ? `<span class="exam-domain-tag">🏷️ ${isEn ? (test.domain_en || test.domain) : (test.domain_vi || test.domain)}</span>` : ""}
-            ${isSuite && test.skill && test.item_type === "skill" ? `<span class="exam-skill-tag">🎯 ${isEn ? (test.skill_en || test.skill) : (test.skill_vi || test.skill)}</span>` : ""}
+            ${skillTagsHtml}
           </div>
           ${isActive ? `<span class="exam-active-indicator">● ${isEn ? "Active Exam" : "Đang luyện tập"}</span>` : ""}
         </div>
@@ -3541,10 +3474,14 @@ function navigatePdf(page, zoom = null) {
   const isPrincetonBook = (App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook");
   const isPrinceton = (App.activeTestId === "princeton-advanced" || App.activeTestId === "princetonadvanced");
   const isNov = (App.activeTestId === "nov-2026" || App.activeTestId === "nov2026");
-  const isEqbCentral = (App.activeTestId === "eqb-central-ideas" || App.activeTestId === "eqbcentralideas");
-  const isEqbInferences = (App.activeTestId === "eqb-inferences" || App.activeTestId === "eqbinferences");
   const isEqbInfoIdeas = (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas");
-  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : (isEqbInferences || isEqbInfoIdeas ? 132 : (isEqbCentral ? 102 : (isPrinceton ? 22 : (isNov ? 46 : 44))))))));
+  let eqbMax = 132;
+  if (isEqbInfoIdeas) {
+    const q = App.currentQuestion;
+    const isCI = (q && q.module_code === "RW_CentralIdeas") || (!q && App.activeModuleCode === "RW_CentralIdeas");
+    eqbMax = isCI ? 102 : 132;
+  }
+  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : (isEqbInfoIdeas ? eqbMax : (isPrinceton ? 22 : (isNov ? 46 : 44)))))));
   const p = Math.max(1, Math.min(maxPage, parseInt(page) || 1));
   if (DOM.pdfSyncPageNum) DOM.pdfSyncPageNum.textContent = p;
 }
