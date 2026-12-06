@@ -424,6 +424,8 @@ const App = {
   studentState: {
     student_name: "",
     student_email: "",
+    campus: "",
+    student_pseudonym: "",
     student_target: "1400+",
     active_module: "RW_Module1",
     active_q_index: 0,
@@ -483,6 +485,13 @@ const DOM = {
   homeStudentNameChip: document.getElementById("home-student-name-chip"),
   homeInputName: document.getElementById("home-input-name"),
   homeInputEmail: document.getElementById("home-input-email"),
+  campusChipsContainer: document.getElementById("campus-chips-container"),
+  homePseudonymValue: document.getElementById("home-pseudonym-value"),
+  btnRotatePseudonym: document.getElementById("btn-rotate-pseudonym"),
+  btnHomeConsentStatus: document.getElementById("btn-home-consent-status"),
+  homeConsentPillText: document.getElementById("home-consent-pill-text"),
+  btnOpenConsentGate: document.getElementById("btn-open-consent-gate"),
+  btnConsentGateLabel: document.getElementById("btn-consent-gate-label"),
   targetChipsContainer: document.getElementById("target-chips-container"),
   homeAarSyncBadge: document.getElementById("home-aar-sync-badge"),
   homeAarSession: document.getElementById("home-aar-session"),
@@ -795,6 +804,7 @@ const DOM = {
   aarTabPanelHistory: document.getElementById("aar-tab-panel-history"),
   aarInputStudentName: document.getElementById("aar-input-student-name"),
   aarInputStudentEmail: document.getElementById("aar-input-student-email"),
+  aarSelectCampus: document.getElementById("aar-select-campus"),
   aarPerfHeadline: document.getElementById("aar-perf-headline"),
   aarPerfSub: document.getElementById("aar-perf-sub"),
   aarScopePills: document.getElementById("aar-scope-pills"),
@@ -897,9 +907,66 @@ const DOM = {
   btnTestTelemetryPing: document.getElementById("btn-test-telemetry-ping"),
   telemetryStatusDot: document.getElementById("telemetry-status-dot"),
   telemetryStatusText: document.getElementById("telemetry-status-text"),
-  btnOpenTelemetrySheet: document.getElementById("btn-open-telemetry-sheet")
+  btnOpenTelemetrySheet: document.getElementById("btn-open-telemetry-sheet"),
+
+  // Personal Data Consent Gate Modal (Luật BVDLCN 91/2025/QH15)
+  modalConsentGate: document.getElementById("modal-consent-gate"),
+  btnCloseConsentModal: document.getElementById("btn-close-consent-modal"),
+  consentCurrentStatusBanner: document.getElementById("consent-current-status-banner"),
+  consentCurrentStatusText: document.getElementById("consent-current-status-text"),
+  consentCampusPreview: document.getElementById("consent-campus-preview"),
+  consentPseudonymPreview: document.getElementById("consent-pseudonym-preview"),
+  consentAge16Plus: document.getElementById("consent-age-16plus"),
+  consentAgeUnder16: document.getElementById("consent-age-under16"),
+  consentGuardianBox: document.getElementById("consent-guardian-box"),
+  consentChkGuardian: document.getElementById("consent-chk-guardian"),
+  consentChkLocal: document.getElementById("consent-chk-local"),
+  consentChkTelemetry: document.getElementById("consent-chk-telemetry"),
+  btnConsentLocalOnly: document.getElementById("btn-consent-local-only"),
+  btnConsentAcceptTelemetry: document.getElementById("btn-consent-accept-telemetry"),
+  btnConsentWithdraw: document.getElementById("btn-consent-withdraw"),
+  btnConsentEraseLocal: document.getElementById("btn-consent-erase-local")
 };
 window.DOM = DOM;
+
+function isLocalPythonApiHost() {
+  try {
+    const proto = window.location && window.location.protocol;
+    const host = (window.location && window.location.hostname) || "";
+    const port = (window.location && window.location.port) || "";
+    if (proto === "file:" || host.endsWith("github.io")) return false;
+    return port === "8085" || host.endsWith("trycloudflare.com");
+  } catch (e) {
+    return false;
+  }
+}
+
+function normalizeCampusChoice(raw) {
+  if (window.SATTracker && typeof window.SATTracker.normalizeCampus === "function") {
+    return window.SATTracker.normalizeCampus(raw);
+  }
+  const s = String(raw || "").trim().toLowerCase().replace(/[\s_-]+/g, "");
+  if (s === "grandpark" || s === "gp") return "Grand Park";
+  if (s === "starcity" || s === "sc") return "Star City";
+  return "";
+}
+
+function getCurrentStudentPseudonym(campusOverride) {
+  const c = normalizeCampusChoice(campusOverride !== undefined ? campusOverride : (App.studentState && App.studentState.campus));
+  if (window.SATTracker && typeof window.SATTracker.getOrCreatePseudonym === "function") {
+    return window.SATTracker.getOrCreatePseudonym(c);
+  }
+  return c === "Star City" ? "SC-STU-LOCAL" : (c === "Grand Park" ? "GP-STU-LOCAL" : "VS-STU-LOCAL");
+}
+
+function detectCampusFromUrl() {
+  try {
+    const urlParams = new URLSearchParams(window.location.search);
+    return normalizeCampusChoice(urlParams.get("campus") || "");
+  } catch (e) {
+    return "";
+  }
+}
 
 // ================= LOCALSTORAGE MANAGER (MULTI-TEST & GLOBAL PROFILE) =================
 function loadLocalState() {
@@ -917,6 +984,7 @@ function loadLocalState() {
         globalProfile = {
           student_name: parsed.student_name || "",
           student_email: parsed.student_email || "",
+          campus: parsed.campus || "",
           student_target: parsed.student_target || "1400+",
           selected_test_id: "oct-2026"
         };
@@ -927,8 +995,15 @@ function loadLocalState() {
     if (globalProfile) {
       App.studentState.student_name = globalProfile.student_name || "";
       App.studentState.student_email = globalProfile.student_email || "";
+      App.studentState.campus = normalizeCampusChoice(globalProfile.campus || "");
       App.studentState.student_target = ""; // Reset on reload to require explicit target selection
     }
+
+    const urlCampus = detectCampusFromUrl();
+    if (urlCampus) {
+      App.studentState.campus = urlCampus;
+    }
+    App.studentState.student_pseudonym = getCurrentStudentPseudonym(App.studentState.campus);
 
     // 2. Load Scoped Test Progress
     const testKey = getStorageKeyForTest(App.activeTestId);
@@ -1022,10 +1097,15 @@ function loadLocalState() {
 
 function saveLocalState() {
   try {
-    // 1. Save Global Student Profile
+    // Keep separated pseudonym synchronized with current campus
+    App.studentState.student_pseudonym = getCurrentStudentPseudonym(App.studentState.campus);
+
+    // 1. Save Global Student Profile (strictly local to personal device)
     const profile = {
       student_name: App.studentState.student_name || "",
       student_email: App.studentState.student_email || "",
+      campus: App.studentState.campus || "",
+      student_pseudonym: App.studentState.student_pseudonym || "",
       student_target: App.studentState.student_target || "1400+",
       selected_test_id: App.activeTestId
     };
@@ -1102,16 +1182,29 @@ window.showView = showView;
 function syncHomeProfile() {
   const name = App.studentState.student_name || "";
   const email = App.studentState.student_email || "";
+  const campus = normalizeCampusChoice(App.studentState.campus || "");
+  App.studentState.campus = campus;
+  const pseudonym = getCurrentStudentPseudonym(campus);
+  App.studentState.student_pseudonym = pseudonym;
   const target = App.studentState.student_target || "";
 
   if (DOM.homeInputName) DOM.homeInputName.value = name;
   if (DOM.homeInputEmail) DOM.homeInputEmail.value = email;
+  if (DOM.homePseudonymValue) DOM.homePseudonymValue.textContent = pseudonym;
+  if (DOM.aarSelectCampus) DOM.aarSelectCampus.value = campus;
+
+  if (DOM.campusChipsContainer) {
+    DOM.campusChipsContainer.querySelectorAll(".campus-chip").forEach(chip => {
+      const chipCampus = chip.getAttribute("data-campus");
+      chip.classList.toggle("active", Boolean(campus && chipCampus === campus));
+    });
+  }
 
   if (DOM.homeStudentNameChip) {
     const isEn = (App.currentLang === "en");
     if (name) {
       DOM.homeStudentNameChip.textContent = name;
-      if (DOM.homeUserChip) DOM.homeUserChip.title = isEn ? `Student: ${name} (${email || "No email"})` : `Học sinh: ${name} (${email || "Chưa có email"})`;
+      if (DOM.homeUserChip) DOM.homeUserChip.title = isEn ? `Student: ${name} (${email || "No email"}) • ${campus || "No campus"}` : `Học sinh: ${name} (${email || "Chưa có email"}) • ${campus || "Chưa chọn cơ sở"}`;
     } else {
       DOM.homeStudentNameChip.textContent = isEn ? "Guest" : "Chưa đăng ký";
       if (DOM.homeUserChip) DOM.homeUserChip.title = isEn ? "Guest student participating" : "Học sinh đang tham gia";
@@ -1127,6 +1220,10 @@ function syncHomeProfile() {
         chip.classList.remove("active");
       }
     });
+  }
+
+  if (typeof syncConsentUI === "function") {
+    syncConsentUI();
   }
 
   if (typeof syncAarAnticipationUI === "function") {
@@ -1432,6 +1529,7 @@ function flagHomeFieldError(el, message) {
 function startPracticeFromHome(targetModule) {
   let name = (DOM.homeInputName ? DOM.homeInputName.value.trim() : "") || App.studentState.student_name;
   let email = (DOM.homeInputEmail ? DOM.homeInputEmail.value.trim() : "") || App.studentState.student_email;
+  let campus = normalizeCampusChoice(App.studentState.campus || "");
   const isEn = (App.currentLang === "en");
 
   if (App.db && App.db.questions) {
@@ -1450,6 +1548,12 @@ function startPracticeFromHome(targetModule) {
   // 2. Validate Địa chỉ Email *
   if (!email || !email.includes("@")) {
     flagHomeFieldError(DOM.homeInputEmail, isEn ? "Please enter a valid student email address!" : "Vui lòng điền chính xác Địa chỉ Email học sinh!");
+    return;
+  }
+
+  // 2b. Validate Cơ sở Vinschool (Grand Park / Star City) *
+  if (!campus) {
+    flagHomeFieldError(DOM.campusChipsContainer, isEn ? "Please select your Vinschool Campus (Grand Park or Star City)!" : "Vui lòng chọn Cơ sở Vinschool (Grand Park hoặc Star City)!");
     return;
   }
 
@@ -1502,8 +1606,11 @@ function startPracticeFromHome(targetModule) {
   }
 
   const chosenTarget = activeChip.getAttribute("data-val") || "1400+";
+  const pseudonym = getCurrentStudentPseudonym(campus);
   App.studentState.student_name = name;
   App.studentState.student_email = email;
+  App.studentState.campus = campus;
+  App.studentState.student_pseudonym = pseudonym;
   App.studentState.student_target = chosenTarget;
 
   saveLocalState();
@@ -1520,6 +1627,8 @@ function startPracticeFromHome(targetModule) {
   App.aarDraft = Object.assign(createEmptyAarDraft(), App.aarDraft || {}, {
     student_name: name,
     student_email: email,
+    campus: campus,
+    student_pseudonym: pseudonym,
     student_target: chosenTarget,
     session_date: dateVal,
     session_date_user_set: true,
@@ -1537,9 +1646,10 @@ function startPracticeFromHome(targetModule) {
   });
   saveGlobalAARDraft();
 
-  // Pre-fill and populate all corresponding elements in 📝 Báo Cáo Phản Tư Sau Buổi Học - Chu Trình AAR
+  // Pre-fill and populate all corresponding elements in AAR Report
   if (DOM.aarInputStudentName) DOM.aarInputStudentName.value = name;
   if (DOM.aarInputStudentEmail) DOM.aarInputStudentEmail.value = email;
+  if (DOM.aarSelectCampus) DOM.aarSelectCampus.value = campus;
   if (DOM.aarPreviewCcEmail) DOM.aarPreviewCcEmail.textContent = email;
   if (DOM.aarInputDate) DOM.aarInputDate.value = dateVal;
   if (DOM.aarInputSessionLabel) DOM.aarInputSessionLabel.value = sessionLabel;
@@ -1555,6 +1665,40 @@ function startPracticeFromHome(targetModule) {
   syncAarTargetPills();
   updateHomeAarSyncBadge();
 
+  // Law 91/2025/QH15 Fail-Closed Consent Gate: require explicit decision before entering practice
+  const consent = window.SATTracker && typeof window.SATTracker.getConsentState === "function"
+    ? window.SATTracker.getConsentState()
+    : null;
+  if (!consent || consent.decided !== true || consent.local_acknowledged !== true) {
+    App.pendingPracticeLaunch = {
+      targetModule: targetModule || App.activeModuleCode,
+      campus: campus,
+      student_pseudonym: pseudonym,
+      chosenTarget: chosenTarget,
+      draftMod: draftMod,
+      dateVal: dateVal,
+      draftGoal: draftGoal,
+      draftChallenge: draftChallenge
+    };
+    openConsentModal();
+    return;
+  }
+
+  finalizeStartPracticeFromHome({
+    targetModule: targetModule || App.activeModuleCode,
+    campus: campus,
+    student_pseudonym: pseudonym,
+    chosenTarget: chosenTarget,
+    draftMod: draftMod,
+    dateVal: dateVal,
+    draftGoal: draftGoal,
+    draftChallenge: draftChallenge
+  });
+}
+
+function finalizeStartPracticeFromHome(launchCtx) {
+  const ctx = launchCtx || {};
+  const targetModule = ctx.targetModule || App.activeModuleCode;
   if (targetModule) {
     App.activeModuleCode = targetModule;
     App.studentState.active_module = targetModule;
@@ -1565,21 +1709,276 @@ function startPracticeFromHome(targetModule) {
   setupModuleQuestions();
   startModuleTimer();
 
+  const campus = normalizeCampusChoice(ctx.campus || App.studentState.campus || "");
+  const pseudonym = ctx.student_pseudonym || getCurrentStudentPseudonym(campus);
+
   if (window.SATTracker) {
     window.SATTracker.track("PRACTICE_START", {
-      student_name: name,
-      student_email: email,
-      target_score: chosenTarget,
-      planned_module: draftMod,
-      session_date: dateVal,
-      goal: draftGoal,
-      challenge: draftChallenge
+      campus: campus || "Unassigned",
+      student_pseudonym: pseudonym,
+      target_score: ctx.chosenTarget || App.studentState.student_target || "",
+      planned_module: ctx.draftMod || "",
+      session_date: ctx.dateVal || "",
+      goal: ctx.draftGoal || "",
+      challenge: ctx.draftChallenge || ""
     }, {
+      campus: campus,
       result: "PRACTICE_START"
     });
   }
 
   showView("practice");
+}
+
+// ================= PERSONAL DATA CONSENT GATE (LUẬT BVDLCN 91/2025/QH15) =================
+function syncConsentUI() {
+  const isEn = (App.currentLang === "en");
+  const campus = normalizeCampusChoice(App.studentState && App.studentState.campus);
+  const pseudonym = getCurrentStudentPseudonym(campus);
+  const consent = window.SATTracker && typeof window.SATTracker.getConsentState === "function"
+    ? window.SATTracker.getConsentState()
+    : null;
+  const optedIn = window.SATTracker && typeof window.SATTracker.hasTelemetryConsent === "function"
+    ? window.SATTracker.hasTelemetryConsent()
+    : false;
+  const decidedLocalOnly = Boolean(consent && consent.decided === true && !optedIn);
+
+  const consentPseudonymEl = document.getElementById("consent-pseudonym-preview");
+  const consentCampusEl = document.getElementById("consent-campus-preview");
+  const statusBannerEl = document.getElementById("consent-current-status-banner");
+  const statusTextEl = document.getElementById("consent-current-status-text");
+  const withdrawBtnEl = document.getElementById("btn-consent-withdraw");
+
+  if (DOM.homePseudonymValue) {
+    DOM.homePseudonymValue.textContent = pseudonym;
+  }
+  if (consentPseudonymEl) {
+    consentPseudonymEl.textContent = pseudonym;
+  }
+  if (consentCampusEl) {
+    consentCampusEl.textContent = campus || (isEn ? "Not selected yet" : "Chưa chọn cơ sở");
+  }
+
+  if (DOM.btnHomeConsentStatus) {
+    DOM.btnHomeConsentStatus.classList.remove("is-pending", "is-local-only", "is-opted-in");
+    if (optedIn) {
+      DOM.btnHomeConsentStatus.classList.add("is-opted-in");
+      if (DOM.homeConsentPillText) {
+        DOM.homeConsentPillText.textContent = isEn
+          ? `🛡️ Telemetry Opt-In (${pseudonym})`
+          : `🛡️ Telemetry Đang Bật (${pseudonym})`;
+      }
+    } else if (decidedLocalOnly) {
+      DOM.btnHomeConsentStatus.classList.add("is-local-only");
+      if (DOM.homeConsentPillText) {
+        DOM.homeConsentPillText.textContent = isEn
+          ? "🔒 Local-Only Mode (Telemetry Off)"
+          : "🔒 Chỉ Lưu Cục Bộ (Telemetry Tắt)";
+      }
+    } else {
+      DOM.btnHomeConsentStatus.classList.add("is-pending");
+      if (DOM.homeConsentPillText) {
+        DOM.homeConsentPillText.textContent = isEn
+          ? "⚖️ Local Profile • Telemetry Consent Pending"
+          : "⚖️ Hồ sơ cục bộ • Chờ đồng ý Telemetry";
+      }
+    }
+  }
+
+  if (statusBannerEl && statusTextEl) {
+    statusBannerEl.classList.remove("is-opted-in", "is-local-only");
+    if (optedIn) {
+      statusBannerEl.classList.add("is-opted-in");
+      const ageLbl = consent && consent.age_group === "under_16"
+        ? (isEn ? "Under 16 + Guardian Co-Consent" : "Dưới 16 tuổi + Đồng thuận Phụ huynh")
+        : (isEn ? "16+" : "Từ đủ 16 tuổi");
+      statusTextEl.textContent = isEn
+        ? `Status: Opted-In to De-Identified Telemetry (${pseudonym} • ${ageLbl}) under Law 91/2025/QH15.`
+        : `Trạng thái: Đã đồng ý Telemetry khử nhận dạng (${pseudonym} • ${ageLbl}) theo Luật 91/2025/QH15.`;
+    } else if (decidedLocalOnly) {
+      statusBannerEl.classList.add("is-local-only");
+      statusTextEl.textContent = isEn
+        ? "Status: Local-Only Mode — Telemetry is OFF. All progress remains in this browser only."
+        : "Trạng thái: Chế độ Cục bộ — Live Telemetry đang TẮT. Mọi dữ liệu chỉ lưu tại trình duyệt này.";
+    } else {
+      statusTextEl.textContent = isEn
+        ? "Status: Not decided yet — Live Telemetry is currently OFF (fail-closed by Law 91/2025/QH15)."
+        : "Trạng thái: Chưa quyết định — Live Telemetry hiện đang TẮT (chặn mặc định theo Luật 91/2025/QH15).";
+    }
+  }
+
+  if (withdrawBtnEl) {
+    withdrawBtnEl.classList.toggle("hidden", !optedIn);
+  }
+}
+window.syncConsentUI = syncConsentUI;
+
+function updateConsentAgeVisibility() {
+  const isUnder16 = Boolean(DOM.consentAgeUnder16 && DOM.consentAgeUnder16.checked);
+  if (DOM.consentGuardianBox) {
+    DOM.consentGuardianBox.classList.toggle("hidden", !isUnder16);
+  }
+  if (!isUnder16 && DOM.consentChkGuardian) {
+    DOM.consentChkGuardian.checked = false;
+  }
+}
+
+function openConsentModal() {
+  const consent = window.SATTracker && typeof window.SATTracker.getConsentState === "function"
+    ? window.SATTracker.getConsentState()
+    : null;
+
+  // Strictly no pre-ticked defaults for undecided users (Law 91/2025/QH15)
+  if (DOM.consentAge16Plus) DOM.consentAge16Plus.checked = Boolean(consent && consent.age_group === "16_plus");
+  if (DOM.consentAgeUnder16) DOM.consentAgeUnder16.checked = Boolean(consent && consent.age_group === "under_16");
+  if (DOM.consentChkGuardian) DOM.consentChkGuardian.checked = Boolean(consent && consent.age_group === "under_16" && consent.guardian_consented === true);
+  if (DOM.consentChkLocal) DOM.consentChkLocal.checked = Boolean(consent && consent.local_acknowledged === true);
+  if (DOM.consentChkTelemetry) DOM.consentChkTelemetry.checked = Boolean(consent && consent.telemetry_accepted === true && !consent.withdrawn_at);
+
+  updateConsentAgeVisibility();
+  syncConsentUI();
+  if (DOM.modalConsentGate) DOM.modalConsentGate.classList.remove("hidden");
+}
+window.openConsentModal = openConsentModal;
+
+function closeConsentModal() {
+  if (DOM.modalConsentGate) DOM.modalConsentGate.classList.add("hidden");
+  App.pendingPracticeLaunch = null;
+}
+
+function handleConsentDecision(wantTelemetry) {
+  const isEn = (App.currentLang === "en");
+  const ageGroup = (DOM.consentAge16Plus && DOM.consentAge16Plus.checked)
+    ? "16_plus"
+    : ((DOM.consentAgeUnder16 && DOM.consentAgeUnder16.checked) ? "under_16" : "");
+
+  if (!ageGroup) {
+    alert(isEn
+      ? "Under Art. 24 of Law 91/2025/QH15, please select your age confirmation option (16+ or Under 16 with parent/guardian consent)."
+      : "Theo Điều 24 Luật BVDLCN 91/2025/QH15, vui lòng chọn xác nhận nhóm tuổi (Từ đủ 16 tuổi hoặc Dưới 16 tuổi có đồng ý của Cha/Mẹ/Người giám hộ).");
+    return;
+  }
+
+  const guardianChecked = Boolean(DOM.consentChkGuardian && DOM.consentChkGuardian.checked);
+  if (ageGroup === "under_16" && !guardianChecked) {
+    alert(isEn
+      ? "For students under 16 (Art. 24, Law 91/2025/QH15), please confirm both the student and parent/legal guardian co-consent checkbox."
+      : "Đối với học sinh dưới 16 tuổi (Điều 24 Luật 91/2025/QH15), vui lòng tích xác nhận sự đồng ý của cả học sinh và Cha/Mẹ hoặc Người giám hộ hợp pháp.");
+    if (DOM.consentChkGuardian) DOM.consentChkGuardian.focus();
+    return;
+  }
+
+  const localChecked = Boolean(DOM.consentChkLocal && DOM.consentChkLocal.checked);
+  if (!localChecked) {
+    alert(isEn
+      ? "Please confirm the [Required] Local Storage Notice checkbox before continuing."
+      : "Vui lòng tích ô [Bắt buộc] Xác nhận lưu cục bộ trước khi tiếp tục.");
+    if (DOM.consentChkLocal) DOM.consentChkLocal.focus();
+    return;
+  }
+
+  const telemetryChecked = Boolean(DOM.consentChkTelemetry && DOM.consentChkTelemetry.checked);
+  if (wantTelemetry && !telemetryChecked) {
+    alert(isEn
+      ? "To enable de-identified telemetry, please check the optional De-Identified Class Telemetry box — or click 'Local-Only Mode (No Telemetry)' instead."
+      : "Để bật Telemetry khử nhận dạng, vui lòng tự nguyện tích ô [Tùy chọn Opt-In] Telemetry khử nhận dạng — hoặc chọn 'Chỉ Dùng Cục Bộ (Tắt Telemetry)'.");
+    if (DOM.consentChkTelemetry) DOM.consentChkTelemetry.focus();
+    return;
+  }
+
+  const campus = normalizeCampusChoice(App.studentState && App.studentState.campus);
+  const enableTelemetry = Boolean(wantTelemetry && telemetryChecked);
+
+  if (window.SATTracker && typeof window.SATTracker.saveConsentState === "function") {
+    const savedConsent = window.SATTracker.saveConsentState({
+      decided: true,
+      local_acknowledged: true,
+      telemetry_accepted: enableTelemetry,
+      age_group: ageGroup,
+      child_consented: true,
+      guardian_consented: ageGroup === "under_16" ? guardianChecked : false,
+      campus: campus
+    });
+    App.studentState.student_pseudonym = savedConsent.student_pseudonym;
+  }
+
+  syncHomeProfile();
+
+  if (enableTelemetry && window.SATTracker) {
+    window.SATTracker.track("CONSENT_OPT_IN", {
+      campus: campus || "Unassigned",
+      student_pseudonym: App.studentState.student_pseudonym,
+      age_group: ageGroup,
+      law_ref: "91/2025/QH15"
+    }, {
+      campus: campus,
+      result: "CONSENT_OPT_IN"
+    });
+  }
+
+  const pending = App.pendingPracticeLaunch;
+  App.pendingPracticeLaunch = null;
+  if (DOM.modalConsentGate) DOM.modalConsentGate.classList.add("hidden");
+
+  if (pending) {
+    finalizeStartPracticeFromHome(pending);
+  }
+}
+
+function handleWithdrawConsent() {
+  const isEn = (App.currentLang === "en");
+  if (window.SATTracker && typeof window.SATTracker.withdrawConsent === "function") {
+    window.SATTracker.withdrawConsent();
+  }
+  if (DOM.consentChkTelemetry) DOM.consentChkTelemetry.checked = false;
+  syncHomeProfile();
+  alert(isEn
+    ? "✅ Telemetry consent withdrawn. Live Telemetry is now OFF; no events will be sent from this browser."
+    : "✅ Đã rút lại sự đồng ý Telemetry. Live Telemetry đã TẮT ngay lập tức; trình duyệt sẽ không gửi thêm dữ liệu nào.");
+}
+
+function handleEraseLocalStudentData() {
+  const isEn = (App.currentLang === "en");
+  const msg = isEn
+    ? "Clear your name, email, campus, pseudonym, AAR draft, and privacy consent from this shared browser?"
+    : "Xóa họ tên, email, cơ sở, mã giả danh, nháp AAR và trạng thái đồng ý khỏi trình duyệt dùng chung này?";
+  if (!confirm(msg)) return;
+
+  try {
+    localStorage.removeItem(GLOBAL_PROFILE_KEY);
+    localStorage.removeItem(LEGACY_STORAGE_KEY);
+    localStorage.removeItem(GLOBAL_AAR_DRAFT_KEY);
+  } catch (e) {}
+
+  if (window.SATTracker && typeof window.SATTracker.clearConsentState === "function") {
+    window.SATTracker.clearConsentState();
+  }
+
+  App.studentState.student_name = "";
+  App.studentState.student_email = "";
+  App.studentState.campus = "";
+  App.studentState.student_target = "";
+  App.studentState.student_pseudonym = getCurrentStudentPseudonym("");
+  App.aarDraft = createEmptyAarDraft();
+  App.pendingPracticeLaunch = null;
+
+  if (DOM.homeInputName) DOM.homeInputName.value = "";
+  if (DOM.homeInputEmail) DOM.homeInputEmail.value = "";
+  if (DOM.aarInputStudentName) DOM.aarInputStudentName.value = "";
+  if (DOM.aarInputStudentEmail) DOM.aarInputStudentEmail.value = "";
+  if (DOM.headerStudentName) DOM.headerStudentName.textContent = isEn ? "Student" : "Học sinh";
+
+  if (DOM.consentAge16Plus) DOM.consentAge16Plus.checked = false;
+  if (DOM.consentAgeUnder16) DOM.consentAgeUnder16.checked = false;
+  if (DOM.consentChkGuardian) DOM.consentChkGuardian.checked = false;
+  if (DOM.consentChkLocal) DOM.consentChkLocal.checked = false;
+  if (DOM.consentChkTelemetry) DOM.consentChkTelemetry.checked = false;
+  updateConsentAgeVisibility();
+  syncHomeProfile();
+
+  alert(isEn
+    ? "🗑️ Local personal profile & consent cleared from this device."
+    : "🗑️ Đã xóa sạch hồ sơ cá nhân & trạng thái đồng ý trên thiết bị này.");
 }
 
 // ================= INITIALIZATION =================
@@ -1633,10 +2032,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupModuleQuestions();
   startModuleTimer();
   updateModuleCardStats();
-  syncHomeProfile();
   if (window.applyI18nToDOM) {
     window.applyI18nToDOM(App.currentLang);
   }
+  syncHomeProfile();
   showView("home");
 });
 
@@ -1665,8 +2064,8 @@ async function fetchDatabase(targetTestId = null) {
       } catch (err) {}
     }
 
-    // 3. Fallback to /api/data?test= if running via Python server
-    if (!data) {
+    // 3. Fallback to /api/data?test= only when running via local Python server
+    if (!data && isLocalPythonApiHost()) {
       try {
         const res = await fetch(`/api/data?test=${App.activeTest.code}`);
         if (res.ok) data = await res.json();
@@ -6565,21 +6964,13 @@ function exportSavedVocabNotesExcel() {
 
 // ================= SMART FEEDBACK & GITHUB LOG SYSTEM =================
 async function loadFeedbacksList() {
+  // Static-first load from feedback.json to eliminate /api/feedbacks 404 on GitHub Pages
   try {
-    const res = await fetch("/api/feedbacks");
-    if (res.ok) {
-      App.feedbacks = await res.json();
-    } else {
-      throw new Error("fallback to static");
+    const resStatic = await fetch("feedback.json?t=" + Date.now());
+    if (resStatic.ok) {
+      App.feedbacks = await resStatic.json();
     }
-  } catch (e) {
-    try {
-      const resStatic = await fetch("feedback.json?t=" + Date.now());
-      if (resStatic.ok) {
-        App.feedbacks = await resStatic.json();
-      }
-    } catch (e2) {}
-  }
+  } catch (e2) {}
 
   // Also merge any offline feedbacks stored in localStorage
   try {
@@ -6766,20 +7157,22 @@ async function handleFeedbackSubmit(e) {
   let serverSuccess = false;
   let serverResponse = null;
 
-  try {
-    const res = await fetch("/api/feedback", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload)
-    });
-    if (res.ok) {
-      serverResponse = await res.json();
-      if (serverResponse.success) {
-        serverSuccess = true;
+  if (isLocalPythonApiHost()) {
+    try {
+      const res = await fetch("/api/feedback", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        serverResponse = await res.json();
+        if (serverResponse.success) {
+          serverSuccess = true;
+        }
       }
+    } catch (err) {
+      // Expected fallback when backend unavailable
     }
-  } catch (err) {
-    // Expected on static hosting like GitHub Pages
   }
 
   if (serverSuccess && serverResponse && serverResponse.item) {
@@ -8598,6 +8991,101 @@ function setupEventListeners() {
     });
   }
 
+  // Campus chips selection (Grand Park / Star City)
+  if (DOM.campusChipsContainer) {
+    DOM.campusChipsContainer.addEventListener("click", (e) => {
+      const chip = e.target.closest(".campus-chip");
+      if (!chip) return;
+      const chosenCampus = normalizeCampusChoice(chip.getAttribute("data-campus") || "");
+      if (!chosenCampus) return;
+
+      App.studentState.campus = chosenCampus;
+      App.studentState.student_pseudonym = getCurrentStudentPseudonym(chosenCampus);
+      if (App.aarDraft) {
+        App.aarDraft.campus = chosenCampus;
+        App.aarDraft.student_pseudonym = App.studentState.student_pseudonym;
+        saveGlobalAARDraft();
+      }
+
+      if (window.SATTracker && typeof window.SATTracker.getConsentState === "function") {
+        const consent = window.SATTracker.getConsentState();
+        if (consent && consent.decided) {
+          consent.campus = chosenCampus;
+          consent.student_pseudonym = App.studentState.student_pseudonym;
+          window.SATTracker.saveConsentState(consent);
+        }
+      }
+
+      saveLocalState();
+      syncHomeProfile();
+    });
+  }
+
+  // Rotate de-identified student_pseudonym
+  if (DOM.btnRotatePseudonym) {
+    DOM.btnRotatePseudonym.addEventListener("click", () => {
+      const isEn = (App.currentLang === "en");
+      if (window.SATTracker && typeof window.SATTracker.rotatePseudonym === "function") {
+        const nextPseudo = window.SATTracker.rotatePseudonym(App.studentState.campus);
+        App.studentState.student_pseudonym = nextPseudo;
+        saveLocalState();
+        syncHomeProfile();
+        if (typeof showLibraryToast === "function") {
+          showLibraryToast(isEn ? `🔄 Rotated Telemetry ID: ${nextPseudo}` : `🔄 Đã tạo mã giả danh mới: ${nextPseudo}`);
+        }
+      }
+    });
+  }
+
+  // Personal Data Consent Gate Modal (Luật BVDLCN 91/2025/QH15)
+  if (DOM.btnHomeConsentStatus) {
+    DOM.btnHomeConsentStatus.addEventListener("click", () => openConsentModal());
+  }
+  if (DOM.btnOpenConsentGate) {
+    DOM.btnOpenConsentGate.addEventListener("click", () => openConsentModal());
+  }
+  if (DOM.btnCloseConsentModal) {
+    DOM.btnCloseConsentModal.addEventListener("click", () => closeConsentModal());
+  }
+  if (DOM.modalConsentGate) {
+    DOM.modalConsentGate.addEventListener("click", (e) => {
+      if (e.target === DOM.modalConsentGate && !App.pendingPracticeLaunch) {
+        closeConsentModal();
+      }
+    });
+  }
+  if (DOM.consentAge16Plus) {
+    DOM.consentAge16Plus.addEventListener("change", updateConsentAgeVisibility);
+  }
+  if (DOM.consentAgeUnder16) {
+    DOM.consentAgeUnder16.addEventListener("change", updateConsentAgeVisibility);
+  }
+  if (DOM.btnConsentLocalOnly) {
+    DOM.btnConsentLocalOnly.addEventListener("click", () => handleConsentDecision(false));
+  }
+  if (DOM.btnConsentAcceptTelemetry) {
+    DOM.btnConsentAcceptTelemetry.addEventListener("click", () => handleConsentDecision(true));
+  }
+  if (DOM.btnConsentWithdraw) {
+    DOM.btnConsentWithdraw.addEventListener("click", handleWithdrawConsent);
+  }
+  if (DOM.btnConsentEraseLocal) {
+    DOM.btnConsentEraseLocal.addEventListener("click", handleEraseLocalStudentData);
+  }
+  if (DOM.aarSelectCampus) {
+    DOM.aarSelectCampus.addEventListener("change", () => {
+      const chosenCampus = normalizeCampusChoice(DOM.aarSelectCampus.value || "");
+      App.studentState.campus = chosenCampus;
+      App.studentState.student_pseudonym = getCurrentStudentPseudonym(chosenCampus);
+      if (App.aarDraft) {
+        App.aarDraft.campus = chosenCampus;
+        saveGlobalAARDraft();
+      }
+      saveLocalState();
+      syncHomeProfile();
+    });
+  }
+
   // Target score chips selection
   if (DOM.targetChipsContainer) {
     DOM.targetChipsContainer.addEventListener("click", (e) => {
@@ -8712,6 +9200,11 @@ function setupEventListeners() {
 
   // Keyboard Shortcuts
   window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && DOM.modalConsentGate && !DOM.modalConsentGate.classList.contains("hidden")) {
+      closeConsentModal();
+      e.preventDefault();
+      return;
+    }
     if (e.key === "Escape" && DOM.modalNotebookLM && !DOM.modalNotebookLM.classList.contains("hidden")) {
       DOM.modalNotebookLM.classList.add("hidden");
       e.preventDefault();
@@ -8978,6 +9471,8 @@ function isValidIsoDate(val) {
 
 function createEmptyAarDraft() {
   return {
+    campus: "",
+    student_pseudonym: "",
     session_date: "",
     session_date_cleared: false,
     session_label: "",
@@ -9896,8 +10391,10 @@ function openAARModal() {
 
   const name = App.studentState.student_name || (DOM.homeInputName ? DOM.homeInputName.value.trim() : "") || (App.aarDraft && App.aarDraft.student_name) || "";
   const email = App.studentState.student_email || (DOM.homeInputEmail ? DOM.homeInputEmail.value.trim() : "") || (App.aarDraft && App.aarDraft.student_email) || "";
+  const campus = normalizeCampusChoice(App.studentState.campus || (App.aarDraft && App.aarDraft.campus) || "");
   if (DOM.aarInputStudentName) DOM.aarInputStudentName.value = name;
   if (DOM.aarInputStudentEmail) DOM.aarInputStudentEmail.value = email;
+  if (DOM.aarSelectCampus) DOM.aarSelectCampus.value = campus;
   if (DOM.aarPreviewCcEmail) DOM.aarPreviewCcEmail.textContent = email || "Chưa nhập email học sinh";
 
   // If draft has session_date, align date filter with it
@@ -9974,6 +10471,7 @@ function collectAARFormEntry(requireCompleteFields = true) {
   const isEn = (App.currentLang === "en");
   const studentName = DOM.aarInputStudentName ? DOM.aarInputStudentName.value.trim() : "";
   const studentEmail = DOM.aarInputStudentEmail ? DOM.aarInputStudentEmail.value.trim() : "";
+  const campusVal = normalizeCampusChoice((DOM.aarSelectCampus && DOM.aarSelectCampus.value) || App.studentState.campus || "");
   if (requireCompleteFields) {
     if (!studentName) {
       alert(isEn ? "Please enter student full name before submitting AAR report!" : "Vui lòng nhập Họ và tên học sinh trước khi gửi báo cáo AAR!");
@@ -9985,10 +10483,18 @@ function collectAARFormEntry(requireCompleteFields = true) {
       if (DOM.aarInputStudentEmail) DOM.aarInputStudentEmail.focus();
       return null;
     }
+    if (!campusVal) {
+      alert(isEn ? "Please select your Vinschool Campus (Grand Park or Star City)!" : "Vui lòng chọn Cơ sở Vinschool (Grand Park hoặc Star City)!");
+      if (DOM.aarSelectCampus) DOM.aarSelectCampus.focus();
+      return null;
+    }
   }
 
   if (studentName) App.studentState.student_name = studentName;
   if (studentEmail) App.studentState.student_email = studentEmail;
+  if (campusVal) App.studentState.campus = campusVal;
+  const studentPseudonym = getCurrentStudentPseudonym(campusVal);
+  App.studentState.student_pseudonym = studentPseudonym;
   saveLocalState();
   syncHomeProfile();
   if (DOM.headerStudentName && studentName) DOM.headerStudentName.textContent = studentName;
@@ -10019,6 +10525,8 @@ function collectAARFormEntry(requireCompleteFields = true) {
     created_at: new Date().toISOString(),
     student_name: studentName || "Hoc_Sinh",
     student_email: studentEmail,
+    campus: campusVal || "",
+    student_pseudonym: studentPseudonym,
     student_target: targetLabel,
     test_id: s.isMixedSources ? "mix" : App.activeTestId,
     test_title: s.testShort,
@@ -10240,7 +10748,7 @@ function buildAAREmailPayload(entry) {
 Em xin gửi Báo cáo Phản tư Sau Buổi học (Chu trình AAR - OECD Learning Compass 2030):
 
 [THÔNG TIN BUỔI HỌC & HIỆU SUẤT THỰC HÀNH]
-- Học sinh: ${entry.student_name} (${entry.student_email})
+- Học sinh: ${entry.student_name} (${entry.student_email})${entry.campus ? ` • Cơ sở: Vinschool ${entry.campus}` : ""}
 - ${entry.session_label} | Ngày học: ${entry.date_display} | Nguồn: ${entry.test_title}
 - Mô-đun SAT: ${entry.sat_module}
 - HIỆU SUẤT BUỔI HỌC (TÍNH TRUNG BÌNH): ${weightedStr} (Đúng ${entry.correct_count}/${entry.practiced_count} câu)
@@ -10478,21 +10986,24 @@ function submitAARReport() {
       });
     }
 
-    // 5. Fire-and-forget server sync in background without blocking or awaiting
-    try {
-      fetch("/api/submit-aar", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          student_name: entry.student_name,
-          student_email: entry.student_email,
-          entry,
-          logs: App.aarLogs,
-          email_only: true
-        }),
-        keepalive: true
-      }).catch(() => {});
-    } catch (err) {}
+    // 5. Fire-and-forget server sync only on local Python backend
+    if (isLocalPythonApiHost()) {
+      try {
+        fetch("/api/submit-aar", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            student_name: entry.student_name,
+            student_email: entry.student_email,
+            campus: entry.campus,
+            entry,
+            logs: App.aarLogs,
+            email_only: true
+          }),
+          keepalive: true
+        }).catch(() => {});
+      } catch (err) {}
+    }
 
     // 6. Reset session draft inputs
     App.aarDraft = createEmptyAarDraft();
@@ -10570,11 +11081,13 @@ async function downloadConsolidatedCombinedExcel() {
       setTimeout(() => window.URL.revokeObjectURL(url), 1500);
 
       if (window.SATTracker) {
+        const campus = normalizeCampusChoice(App.studentState && App.studentState.campus);
         window.SATTracker.track("EXPORT_EXCEL", {
-          student_name: safeName,
-          student_email: safeEmail,
+          campus: campus || "Unassigned",
+          student_pseudonym: getCurrentStudentPseudonym(campus),
           session_count: (App.aarLogs || []).length
         }, {
+          campus: campus,
           result: "EXCEL_DOWNLOAD"
         });
       }

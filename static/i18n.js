@@ -37,12 +37,17 @@ window.I18N_TRANSLATIONS = {
 
     // Student Information Form
     student_form_title: "Student Information",
-    student_form_desc: "Enter your details to track personal progress, error logging, and AAR reports.",
-    secure_badge: "🔒 100% saved locally on personal device",
+    student_form_desc: "Name and email stay local on your device for reports; opt-in telemetry sends only campus + student_pseudonym.",
+    secure_badge: "🛡️ Local Profile • Opt-in Telemetry",
     label_student_name: "Student Full Name *",
     placeholder_student_name: "e.g. Mike Pham",
     label_student_email: "Student Email Address *",
     placeholder_student_email: "e.g. mikepham358@gmail.com",
+    label_campus: "Vinschool Campus *",
+    campus_select_placeholder: "-- Select Campus --",
+    label_student_pseudonym: "Telemetry ID:",
+    btn_rotate_pseudonym_title: "Rotate de-identified student_pseudonym",
+    btn_consent_settings: "⚖️ Consent Gate (91/2025/QH15)",
     label_target_score: "Expected Target Score Level *",
     label_session_date: "Session # (Practice Date) *",
     label_sat_module: "Expected SAT Module *",
@@ -55,7 +60,7 @@ window.I18N_TRANSLATIONS = {
     // Exams Hub & Filters
     exams_hub_tag: "DIGITAL SAT RESOURCE ECOSYSTEM",
     exams_hub_title: "Book Library & Practice Test Bank",
-    exams_hub_desc: "Filter by <strong>🏛️ Question Bank (Suite)</strong>, <strong>📚 In-Depth Prep Books (Books)</strong>, or <strong>📝 Real Practice Tests (Tests)</strong>. Your progress and Reflective Error Notebook are saved 100% locally on your personal device.",
+    exams_hub_desc: "Filter by <strong>🏛️ Question Bank (Suite)</strong>, <strong>📚 In-Depth Prep Books (Books)</strong>, or <strong>📝 Real Practice Tests (Tests)</strong>. Your name, email, and progress remain local on your device; if you opt in to live telemetry, only de-identified campus + pseudonym events sync for teacher support.",
     filter_all: "All Sources",
     filter_books: "Prep Books & Guides",
     filter_tests: "Real Timed Tests",
@@ -101,8 +106,8 @@ window.I18N_TRANSLATIONS = {
     feat_socratic_desc: "Natural context clues on attempt 1, POOE structural elimination on attempt 2, and detailed core rationale on attempt 3.",
     feat_error_log_title: "Mandatory Socratic Error Log",
     feat_error_log_desc: "Automatically logs trial-and-error analysis and guides trap reflection before unlocking the next question.",
-    feat_privacy_title: "100% Privacy & Device Isolation",
-    feat_privacy_desc: "All progress is stored locally in your browser, triggering your native email client to submit reports.",
+    feat_privacy_title: "Local Profile & Opt-In De-Identified Telemetry",
+    feat_privacy_desc: "Name, email, and answers stay in your browser for Excel/email AAR reports. With your Law 91/2025/QH15 opt-in, only de-identified campus + student_pseudonym events sync to class Google Sheets.",
 
     // Footer
     footer_sources: "📚 Reference materials & question sources:",
@@ -485,7 +490,27 @@ window.I18N_TRANSLATIONS = {
     telemetry_status_connected: "Connected & Real-Time Syncing",
     telemetry_status_testing: "Sending Test Ping...",
     telemetry_toast_saved: "✅ Saved Telemetry Webhook URL!",
-    telemetry_toast_empty: "⚠️ Please enter a valid Google Apps Script Webhook URL"
+    telemetry_toast_empty: "⚠️ Please enter a valid Google Apps Script Webhook URL",
+
+    // Personal Data Consent Gate (Luật BVDLCN 91/2025/QH15)
+    consent_modal_title: "Personal Data Protection & Telemetry Consent (Law 91/2025/QH15)",
+    consent_modal_subtitle: "Transparent data split • De-identified student_pseudonym separated from name & email",
+    consent_status_pending: "Status: Not decided yet — Live Telemetry is currently OFF.",
+    consent_local_card_title: "💻 1. Local Browser Only (On This Device)",
+    consent_local_card_desc: "Your <strong>Full Name</strong>, <strong>Email</strong>, practice answers, Error Notebook, and AAR drafts are saved locally in <code>localStorage</code> to export <code>.xlsx</code> files and open your email app (<code>mailto:</code>) only when you click Send.",
+    consent_telemetry_card_title: "📊 2. Opt-In De-Identified Live Telemetry",
+    consent_telemetry_card_desc: "Sent to teacher Google Sheets <strong>only if you opt in</strong>: transmits <strong>Campus</strong> (<strong id=\"consent-campus-preview\">--</strong>), <strong>student_pseudonym</strong> (<code id=\"consent-pseudonym-preview\">VS-STU-......</code>), question pace (s), attempts, traps &amp; saved words. <strong>Zero Name / Zero Email</strong> (Art. 2.1 De-identification).",
+    consent_age_title: "👤 Student Age Confirmation (Art. 24, Law 91/2025/QH15 — Children < 16)",
+    consent_age_16plus_lbl: "I am 16 years old or above (providing consent independently).",
+    consent_age_under16_lbl: "I am under 16 years old (aged 7 to under 16) — requires both student & parent/legal guardian consent.",
+    consent_guardian_chk_lbl: "<strong>Parent / Legal Guardian & Student Co-Consent (Art. 24):</strong> Both the student and their parent/legal guardian have reviewed this notice and jointly agree to the data handling selection below.",
+    consent_chk_local_lbl: "<strong>[Required] Local Storage Notice:</strong> I acknowledge that my name, email, and SAT progress are stored locally on this browser and that I may withdraw consent or clear local data at any time.",
+    consent_chk_telemetry_lbl: "<strong>[Optional Opt-In] De-Identified Class Telemetry:</strong> I voluntarily agree to share de-identified learning telemetry (<code>campus</code> + <code>student_pseudonym</code> only, no real name/email) with Vinschool teacher analytics for timely in-class coaching & educational improvement.",
+    consent_rights_note: "📌 You can complete all SAT practice, Desmos, Socratic logs, Excel exports, and AAR emails in Local-Only Mode even if you do not opt in to Telemetry. No data is shared with commercial third parties.",
+    consent_btn_local_only: "🔒 Local-Only Mode (No Telemetry)",
+    consent_btn_accept_telemetry: "✅ Opt-In De-Identified Telemetry & Continue",
+    consent_btn_withdraw: "🚫 Withdraw Telemetry Consent Now",
+    consent_btn_erase_local: "🗑️ Clear Local Profile & Consent on Shared Device"
   },
 
   vi: {
@@ -519,12 +544,17 @@ window.I18N_TRANSLATIONS = {
 
     // Student Information Form
     student_form_title: "Thông Tin Học Sinh",
-    student_form_desc: "Điền thông tin để lưu vết học tập, ghi chép sổ thử & được và báo cáo AAR.",
-    secure_badge: "🔒 Lưu 100% trên thiết bị cá nhân",
+    student_form_desc: "Họ tên và email lưu cục bộ trên máy để xuất báo cáo; Telemetry (nếu đồng ý) chỉ gửi campus + mã giả danh.",
+    secure_badge: "🛡️ Hồ sơ cục bộ • Telemetry theo đồng ý",
     label_student_name: "Họ và tên học sinh *",
     placeholder_student_name: "Ví dụ: Nguyễn Văn An",
     label_student_email: "Địa chỉ Email học sinh *",
     placeholder_student_email: "Ví dụ: an.nguyen@vinschool.edu.vn",
+    label_campus: "Cơ sở Vinschool *",
+    campus_select_placeholder: "-- Chọn Cơ sở --",
+    label_student_pseudonym: "Mã giả danh Telemetry:",
+    btn_rotate_pseudonym_title: "Đổi mã giả danh (student_pseudonym) ngẫu nhiên mới",
+    btn_consent_settings: "⚖️ Đồng ý DL (Luật 91/2025/QH15)",
     label_target_score: "Mục tiêu điểm số kỳ vọng *",
     label_session_date: "Buổi # (Ngày học) *",
     label_sat_module: "Mô-đun SAT dự kiến *",
@@ -537,7 +567,7 @@ window.I18N_TRANSLATIONS = {
     // Exams Hub & Filters
     exams_hub_tag: "HỆ SINH THÁI TÀI LIỆU DIGITAL SAT",
     exams_hub_title: "Thư Viện Sách & Kho Đề Thi Luyện Tập",
-    exams_hub_desc: "Em có thể lọc theo <strong>🏛️ Ngân hàng câu hỏi (Suite Bank)</strong>, <strong>📚 Sách giáo trình chuyên sâu (Books)</strong> hoặc <strong>📝 Đề thi thực chiến (Tests)</strong>. Tiến độ bài làm và Sổ Lỗi Phản Tư của từng nguồn được lưu riêng biệt 100% trên thiết bị.",
+    exams_hub_desc: "Em có thể lọc theo <strong>🏛️ Ngân hàng câu hỏi (Suite Bank)</strong>, <strong>📚 Sách giáo trình chuyên sâu (Books)</strong> hoặc <strong>📝 Đề thi thực chiến (Tests)</strong>. Họ tên, email và bài làm lưu cục bộ trên thiết bị; Telemetry lớp học (nếu đồng ý) chỉ đồng bộ mã giả danh khử nhận dạng.",
     filter_all: "Tất Cả Nguồn",
     filter_books: "Sách & Giáo Trình",
     filter_tests: "Đề Thi Thực Chiến",
@@ -583,8 +613,8 @@ window.I18N_TRANSLATIONS = {
     feat_socratic_desc: "Định hướng tư duy tự nhiên ở lần 1, cung cấp cấu trúc ở lần 2 và phân tích giải thích ở lần 3.",
     feat_error_log_title: "Sổ Tay Thử & Được Bắt Buộc",
     feat_error_log_desc: "Tự động ghi chép phân tích thử & được và hướng dẫn phản tư bẫy SAT trước khi mở khóa câu tiếp theo.",
-    feat_privacy_title: "100% Độc Lập Cho Từng Học Sinh",
-    feat_privacy_desc: "Toàn bộ tiến độ lưu trong trình duyệt cá nhân, kích hoạt ứng dụng Mail trên máy gửi kết quả.",
+    feat_privacy_title: "Hồ Sơ Cục Bộ & Telemetry Khử Nhận Dạng",
+    feat_privacy_desc: "Tên, email & điểm lưu trên trình duyệt để xuất Excel/Email AAR. Khi em đồng ý (Luật 91/2025/QH15), chỉ mã giả danh (campus + student_pseudonym) gửi về Google Sheets lớp học.",
 
     // Footer
     footer_sources: "📚 Nguồn tài liệu tham khảo & câu hỏi:",
@@ -967,7 +997,27 @@ window.I18N_TRANSLATIONS = {
     telemetry_status_connected: "Đã kết nối & Đồng bộ thời gian thực",
     telemetry_status_testing: "Đang gửi tín hiệu kiểm tra...",
     telemetry_toast_saved: "✅ Đã lưu đường link Webhook Telemetry!",
-    telemetry_toast_empty: "⚠️ Vui lòng nhập đường link Google Apps Script Webhook hợp lệ"
+    telemetry_toast_empty: "⚠️ Vui lòng nhập đường link Google Apps Script Webhook hợp lệ",
+
+    // Personal Data Consent Gate (Luật BVDLCN 91/2025/QH15)
+    consent_modal_title: "Bảo Vệ Dữ Liệu Cá Nhân & Đồng Ý Telemetry (Luật 91/2025/QH15)",
+    consent_modal_subtitle: "Minh bạch luồng dữ liệu • Tách mã giả danh (student_pseudonym) khỏi họ tên & email",
+    consent_status_pending: "Trạng thái: Chưa quyết định — Live Telemetry hiện đang TẮT.",
+    consent_local_card_title: "💻 1. Lưu Cục Bộ Trên Thiết Bị Này",
+    consent_local_card_desc: "<strong>Họ tên</strong>, <strong>Email</strong>, đáp án, Sổ thử sai & nháp AAR chỉ lưu tại <code>localStorage</code> trên trình duyệt của em để xuất file <code>.xlsx</code> và mở ứng dụng Email (<code>mailto:</code>) khi em chủ động bấm gửi.",
+    consent_telemetry_card_title: "📊 2. Telemetry Khử Nhận Dạng (Khi Đồng Ý)",
+    consent_telemetry_card_desc: "Gửi về Google Sheets lớp học <strong>chỉ khi em đồng ý</strong>: truyền <strong>Cơ sở</strong> (<strong id=\"consent-campus-preview\">--</strong>), <strong>student_pseudonym</strong> (<code id=\"consent-pseudonym-preview\">VS-STU-......</code>), thời gian làm bài (giây), số lần thử, bẫy &amp; từ vựng. <strong>Không gửi Họ tên / Email</strong> (Khoản 1 Điều 2).",
+    consent_age_title: "👤 Xác Nhận Nhóm Tuổi (Điều 24 Luật BVDLCN 91/2025/QH15 — Trẻ em < 16 tuổi)",
+    consent_age_16plus_lbl: "Em từ đủ 16 tuổi trở lên (tự quyết định sự đồng ý theo quy định pháp luật).",
+    consent_age_under16_lbl: "Em dưới 16 tuổi (từ đủ 7 đến dưới 16 tuổi) — bắt buộc có sự đồng ý của cả học sinh và Cha/Mẹ hoặc Người giám hộ hợp pháp.",
+    consent_guardian_chk_lbl: "<strong>Đồng thuận kép Phụ huynh & Học sinh (Điều 24):</strong> Cả <strong>Cha/Mẹ (hoặc Người giám hộ hợp pháp)</strong> và <strong>học sinh</strong> đã cùng đọc thông báo này và thống nhất lựa chọn bên dưới.",
+    consent_chk_local_lbl: "<strong>[Bắt buộc] Xác nhận lưu cục bộ:</strong> Em hiểu rằng họ tên, email và tiến độ làm bài lưu cục bộ trên trình duyệt này; em có quyền rút lại đồng ý hoặc xóa dữ liệu cục bộ bất kỳ lúc nào.",
+    consent_chk_telemetry_lbl: "<strong>[Tùy chọn Opt-In] Telemetry khử nhận dạng:</strong> Em tự nguyện đồng ý bật Live Telemetry chỉ gửi <code>campus</code> + <code>student_pseudonym</code> (tuyệt đối không kèm họ tên hay email) về Google Sheets lớp học để thầy cô theo dõi nhịp độ & hỗ trợ kịp thời.",
+    consent_rights_note: "📌 Em vẫn dùng đầy đủ bài thi SAT, Desmos, Sổ lỗi Socratic, xuất Excel và gửi AAR email ở Chế độ Cục bộ ngay cả khi không bật Telemetry. Dữ liệu không chia sẻ thương mại cho bên thứ ba.",
+    consent_btn_local_only: "🔒 Chỉ Dùng Cục Bộ (Tắt Telemetry)",
+    consent_btn_accept_telemetry: "✅ Đồng Ý & Bật Telemetry Khử Nhận Dạng",
+    consent_btn_withdraw: "🚫 Rút Lại Đồng Ý Telemetry Ngay",
+    consent_btn_erase_local: "🗑️ Xóa Hồ Sơ & Đồng Ý Trên Máy Dùng Chung"
   }
 };
 
@@ -1087,6 +1137,9 @@ window.toggleAppLanguage = function() {
   }
   if (typeof window.syncHomeProfile === "function") {
     window.syncHomeProfile();
+  }
+  if (typeof window.syncConsentUI === "function") {
+    window.syncConsentUI();
   }
   if (typeof window.renderErrorLogs === "function") {
     window.renderErrorLogs();

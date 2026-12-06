@@ -3,23 +3,22 @@
  * VINSCHOOL SAT TEAM - REAL-TIME TELEMETRY & LIVE TRACKER
  * Target Google Sheet: Vinschool SAT Team - Live Telemetry
  * Doc ID: 1ETvQI-xd8HUJlpI4xEO_SV8o2mjqkDckPFMKLhynquE
+ * Privacy-by-Design (Luật BVDLCN 91/2025/QH15):
+ *   Chỉ lưu dữ liệu đã khử nhận dạng (`campus` + `student_pseudonym`),
+ *   không thu thập hay lưu trữ Họ tên thật và Email học sinh trên Google Sheets.
  * Tác giả: Thầy Mike Pham & Antigravity AI
  * =========================================================================
  * 
- * HƯỚNG DẪN KÍCH HOẠT (CHỈ CẦN LÀM 1 LẦN DUY NHẤT):
+ * HƯỚNG DẪN KÍCH HOẠT / CẬP NHẬT:
  * 1. Mở file Google Sheet:
  *    https://docs.google.com/spreadsheets/d/1ETvQI-xd8HUJlpI4xEO_SV8o2mjqkDckPFMKLhynquE/edit
  * 2. Vào menu: Tiện ích mở rộng (Extensions) -> Apps Script.
  * 3. Xóa toàn bộ nội dung trong Code.gs, dán toàn bộ đoạn mã này vào.
  * 4. Bấm biểu tượng 💾 Lưu (Ctrl + S hoặc Cmd + S).
- * 5. Bấm nút "Triển khai" (Deploy) màu xanh ở góc trên bên phải -> "Quản lý bản triển khai mới" (New deployment).
- * 6. Chọn loại (bánh răng): "Ứng dụng web" (Web app).
- *    - Mô tả: Vinschool SAT Live Telemetry v1
- *    - Thực thi dưới dạng (Execute as): "Tôi" (My account - mikepham358@gmail.com)
- *    - Ai có quyền truy cập (Who has access): "Bất kỳ ai" (Anyone) -> RẤT QUAN TRỌNG ĐỂ GITHUB PAGES GỬI ĐƯỢC DỮ LIỆU
- * 7. Bấm "Triển khai", cấp quyền truy cập tài khoản Google.
- * 8. Sao chép "URL Ứng dụng web" (dạng https://script.google.com/macros/s/AKfycb.../exec)
- *    và dán vào cài đặt Telemetry trên Web App.
+ * 5. Bấm "Triển khai" (Deploy) -> "Quản lý các bản triển khai" -> Chỉnh sửa bản triển khai hiện tại (hoặc New deployment) dưới dạng Web App:
+ *    - Thực thi dưới dạng (Execute as): "Tôi" (My account)
+ *    - Ai có quyền truy cập (Who has access): "Bất kỳ ai" (Anyone)
+ * 6. Nếu bảng tính đã có dữ liệu cũ ở tab Live_Telemetry, cập nhật tiêu đề Cột 3 thành "Cơ Sở (Campus)" và Cột 4 thành "Mã Giả Danh (student_pseudonym)".
  */
 
 var SHEET_NAME = "Live_Telemetry";
@@ -29,8 +28,8 @@ function setupSheetHeaders(sheet) {
     var headers = [
       "Thời Gian (VN)",
       "Mã Phiên (Session ID)",
-      "Họ Và Tên Học Sinh",
-      "Email Học Sinh",
+      "Cơ Sở (Campus)",
+      "Mã Giả Danh (student_pseudonym)",
       "Mục Tiêu Điểm",
       "Bộ Đề (Test ID)",
       "Module",
@@ -42,7 +41,7 @@ function setupSheetHeaders(sheet) {
       "Thiết Bị / Trình Duyệt"
     ];
     sheet.appendRow(headers);
-    
+
     // Format Header Row
     var headerRange = sheet.getRange(1, 1, 1, headers.length);
     headerRange.setBackground("#1a73e8"); // Google Blue
@@ -50,15 +49,15 @@ function setupSheetHeaders(sheet) {
     headerRange.setFontWeight("bold");
     headerRange.setHorizontalAlignment("center");
     headerRange.setFontSize(10.5);
-    
+
     // Freeze Top Row
     sheet.setFrozenRows(1);
-    
+
     // Auto column widths
     sheet.setColumnWidth(1, 160); // Timestamp
     sheet.setColumnWidth(2, 160); // Session ID
-    sheet.setColumnWidth(3, 180); // Student Name
-    sheet.setColumnWidth(4, 210); // Email
+    sheet.setColumnWidth(3, 140); // Campus
+    sheet.setColumnWidth(4, 190); // student_pseudonym
     sheet.setColumnWidth(5, 120); // Target
     sheet.setColumnWidth(6, 150); // Test ID
     sheet.setColumnWidth(7, 130); // Module
@@ -105,7 +104,14 @@ function doPost(e) {
 
     var detailsStr = "";
     if (typeof data.details === "object") {
-      detailsStr = JSON.stringify(data.details);
+      // Đảm bảo không ghi trường định danh cá nhân vào Details ngay cả khi client cũ gửi lên
+      var safeDetails = {};
+      for (var key in data.details) {
+        if (key !== "student_name" && key !== "student_email" && key !== "email") {
+          safeDetails[key] = data.details[key];
+        }
+      }
+      detailsStr = JSON.stringify(safeDetails);
     } else if (data.details !== undefined && data.details !== null) {
       detailsStr = String(data.details);
     }
@@ -122,8 +128,8 @@ function doPost(e) {
     var rowData = [
       timestampStr,
       data.session_id || "ANON",
-      data.student_name || "Ẩn danh",
-      data.student_email || "",
+      data.campus || "Unassigned",
+      data.student_pseudonym || "ANON-PSEUDO",
       data.target_score || "",
       data.test_id || "",
       data.module || "",
@@ -151,6 +157,8 @@ function doPost(e) {
       sheet.getRange(newRow, 9).setBackground("#e8f0fe").setFontColor("#1a73e8").setFontWeight("bold");
     } else if (data.event_type === "AAR_ERROR_LOGGED") {
       sheet.getRange(newRow, 10).setBackground("#fef7e0").setFontColor("#b06000").setFontWeight("bold"); // Hổ phách Error Log
+    } else if (data.event_type === "CONSENT_OPT_IN") {
+      sheet.getRange(newRow, 10).setBackground("#e6f4ea").setFontColor("#137333").setFontWeight("bold");
     }
 
     return ContentService.createTextOutput(JSON.stringify({
@@ -174,5 +182,5 @@ function doGet(e) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var sheet = ss.getSheetByName(SHEET_NAME);
   var count = sheet ? Math.max(0, sheet.getLastRow() - 1) : 0;
-  return ContentService.createTextOutput("✅ Vinschool SAT Live Telemetry is ACTIVE! Total recorded events: " + count);
+  return ContentService.createTextOutput("✅ Vinschool SAT Live Telemetry (Luật 91/2025/QH15 Pseudonymized) is ACTIVE! Total recorded events: " + count);
 }
