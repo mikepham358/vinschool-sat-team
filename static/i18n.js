@@ -68,6 +68,8 @@ window.I18N_TRANSLATIONS = {
     filter_books: "Prep Books & Guides",
     filter_tests: "Real Timed Tests",
     filter_suite: "Question Bank (Suite)",
+    btn_expand_all_tiers: "▾ Show All Tiers",
+    btn_collapse_other_tiers: "▴ Active Tier Only",
 
     // Modules Section
     modules_section_tag: "EXAM STRUCTURE (4 MODULES)",
@@ -601,6 +603,8 @@ window.I18N_TRANSLATIONS = {
     filter_books: "Sách & Giáo Trình",
     filter_tests: "Đề Thi Thực Chiến",
     filter_suite: "Ngân Hàng Suite Bank",
+    btn_expand_all_tiers: "▾ Mở Tất Cả Tầng",
+    btn_collapse_other_tiers: "▴ Thu Gọn Khác",
 
     // Modules Section
     modules_section_tag: "CẤU TRÚC ĐỀ THI (4 MODULES)",

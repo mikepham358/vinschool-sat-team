@@ -323,24 +323,29 @@
             <p data-i18n-html="exams_hub_desc">Filter by <strong>🏛️ Question Bank (Suite)</strong>, <strong>📚 In-Depth Prep Books (Books)</strong>, or <strong>📝 Real Practice Tests (Tests)</strong>. Your name, email, and progress remain local on your device; if you opt in to live telemetry, only de-identified campus + pseudonym events sync for teacher support.</p>
           </div>
 
-          <!-- Category Filter Bar (All / Books / Tests) -->
-          <div class="exams-filter-bar" id="exams-filter-bar">
-            <button type="button" class="btn-filter-tag active" data-filter="all">
-              <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">11</span>)
-            </button>
-            <button type="button" class="btn-filter-tag" data-filter="suite">
-              <span class="filter-icon">🏛️</span> <span data-i18n="filter_suite">Question Bank (Suite)</span> (<span id="filter-count-suite">2</span>)
-            </button>
-            <button type="button" class="btn-filter-tag" data-filter="books">
-              <span class="filter-icon">📚</span> <span data-i18n="filter_books">Prep Books & Guides</span> (<span id="filter-count-books">5</span>)
-            </button>
-            <button type="button" class="btn-filter-tag" data-filter="tests">
-              <span class="filter-icon">📝</span> <span data-i18n="filter_tests">Real Timed Tests</span> (<span id="filter-count-tests">4</span>)
+          <!-- Category Filter Bar & Tier Collapse Controls -->
+          <div class="exams-toolbar-row">
+            <div class="exams-filter-bar" id="exams-filter-bar">
+              <button type="button" class="btn-filter-tag active" data-filter="all">
+                <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">11</span>)
+              </button>
+              <button type="button" class="btn-filter-tag" data-filter="suite">
+                <span class="filter-icon">🏛️</span> <span data-i18n="filter_suite">Question Bank (Suite)</span> (<span id="filter-count-suite">2</span>)
+              </button>
+              <button type="button" class="btn-filter-tag" data-filter="books">
+                <span class="filter-icon">📚</span> <span data-i18n="filter_books">Prep Books & Guides</span> (<span id="filter-count-books">5</span>)
+              </button>
+              <button type="button" class="btn-filter-tag" data-filter="tests">
+                <span class="filter-icon">📝</span> <span data-i18n="filter_tests">Real Timed Tests</span> (<span id="filter-count-tests">4</span>)
+              </button>
+            </div>
+            <button type="button" class="btn-tier-toggle-all" id="btn-toggle-all-tiers" data-expanded="false">
+              <span id="btn-toggle-all-tiers-text" data-i18n="btn_expand_all_tiers">▾ Show All Tiers</span>
             </button>
           </div>
 
-          <div class="exams-grid" id="exams-grid">
-            <!-- Dynamically populated from tests manifest -->
+          <div class="exams-tiered-container" id="exams-grid">
+            <!-- Dynamically populated as 3 smart collapsible Tiers from tests manifest -->
           </div>
         </section>
 
@@ -350,6 +355,13 @@
             <span class="section-tag" id="modules-section-tag" data-i18n="modules_section_tag">EXAM STRUCTURE (4 MODULES)</span>
             <h2 id="modules-section-title" data-i18n="modules_section_title">Select a Module to Start Practicing</h2>
             <p id="modules-section-desc" data-i18n="modules_section_desc">You can practice each module independently or complete all 98 questions consecutively.</p>
+          </div>
+
+          <!-- Document Structure Anatomy & Smart Hide/Show Filter Row -->
+          <div class="modules-anatomy-bar hidden" id="modules-anatomy-bar"></div>
+          <div class="modules-controls-row hidden" id="modules-controls-row">
+            <div class="modules-group-filter" id="modules-group-filter"></div>
+            <button type="button" class="btn-modules-visibility" id="btn-toggle-modules-visibility"></button>
           </div>
 
           <div class="modules-grid" id="modules-grid">

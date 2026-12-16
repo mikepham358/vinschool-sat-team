@@ -281,25 +281,25 @@ const TESTS_MANIFEST_DEFAULT = [
   {
     "id": "eqb-craft-structure",
     "code": "eqbcraftstructure",
-    "title": "SAT Suite Question Bank: Craft & Structure (63 Câu Easy/Med/Hard)",
-    "title_en": "SAT Suite Question Bank: Craft & Structure (63 Qs)",
+    "title": "SAT Suite Question Bank: Craft & Structure (295 Câu)",
+    "title_en": "SAT Suite Question Bank: Craft & Structure (295 Qs)",
     "short_title": "Domain: Craft & Structure",
     "short_title_en": "Domain: Craft & Structure",
-    "badge": "1 Skill • 63 Câu",
-    "badge_en": "1 Skill • 63 Qs",
+    "badge": "3 Skills • 295 Câu",
+    "badge_en": "3 Skills • 295 Qs",
     "date": "2026-EQB",
     "dataFile": "data/eqb_craft_structure.json",
     "pdfDriveId": "19HnqleUIJTQXiMKdLnJr-6znsvN71PaI",
     "pdfPreviewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/preview",
     "pdfViewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/view",
     "poster": "poster.png",
-    "total_questions": 63,
-    "time_minutes": 75,
-    "modules_count": 1,
+    "total_questions": 295,
+    "time_minutes": 350,
+    "modules_count": 3,
     "structure_mode": "chapters",
     "storageKey": "bluebook_eqb_craft_structure_student_state_v1",
-    "description": "Domain Craft & Structure từ College Board Educator Question Bank khởi đầu với Skill 1: Cross-Text Connections (63 câu Easy, Medium & Hard) đồng bộ 1-1 PDF gốc, tách rõ Text 1 / Text 2 kèm highlighter từ khóa và gợi ý Socratic 4 tầng.",
-    "description_en": "College Board Educator Question Bank Domain: Craft & Structure featuring Skill 1: Cross-Text Connections (63 Easy/Med/Hard Qs) synced 1-to-1 with official PDF booklet, clean Text 1 / Text 2 view, keyword highlighter, and 4-tier Socratic hints.",
+    "description": "Domain Craft & Structure từ College Board Educator Question Bank gồm 3 Subsections (Skills) đồng bộ 1-1 với tài liệu PDF gốc: Cross-Text Connections (63 câu), Words in Context (128 câu) và Text Structure & Purpose (104 câu) kèm highlighter và gợi ý Socratic 4 tầng.",
+    "description_en": "College Board Educator Question Bank Domain: Craft & Structure featuring 3 Skill subsections paired 1-to-1 with official PDFs: Cross-Text Connections (63 Qs), Words in Context (128 Qs), and Text Structure & Purpose (104 Qs) with keyword highlighter and 4-tier Socratic hints.",
     "category": "suite_bank",
     "category_name": "SAT Suite Educator Question Bank",
     "category_name_en": "SAT Suite Educator Question Bank",
@@ -312,11 +312,13 @@ const TESTS_MANIFEST_DEFAULT = [
     "domain": "Craft and Structure",
     "domain_en": "Craft & Structure",
     "domain_vi": "Bố cục & Ngữ nghĩa",
-    "skill": "Cross-Text Connections",
-    "skill_en": "Cross-Text Connections",
-    "skill_vi": "Liên kết hai văn bản (Cross-Text)",
+    "skill": "Cross-Text Connections • Words in Context • Text Structure & Purpose",
+    "skill_en": "Cross-Text Connections • Words in Context • Text Structure & Purpose",
+    "skill_vi": "Liên kết 2 văn bản • Từ vựng ngữ cảnh • Cấu trúc & Mục đích văn bản",
     "skills_list": [
-      { "code": "RW_CrossText", "label": "Cross-Text Connections (63)", "label_en": "Cross-Text Connections (63)" }
+      { "code": "RW_CrossText", "label": "Cross-Text Connections (63)", "label_en": "Cross-Text Connections (63)" },
+      { "code": "RW_WordsInContext", "label": "Words in Context (128)", "label_en": "Words in Context (128)" },
+      { "code": "RW_TextStructurePurpose", "label": "Text Structure & Purpose (104)", "label_en": "Text Structure & Purpose (104)" }
     ],
     "item_type": "domain"
   }
@@ -350,6 +352,14 @@ function detectInitialTestId() {
         window.__EQB_INITIAL_SUBSECTION = "RW_CommandEvidence";
         return "eqb-info-ideas";
       }
+      if (clean.includes("words") || clean === "wic" || clean === "eqbwic") {
+        window.__EQB_INITIAL_SUBSECTION = "RW_WordsInContext";
+        return "eqb-craft-structure";
+      }
+      if (clean.includes("structure") || clean.includes("purpose") || clean === "tsp" || clean === "eqbtsp") {
+        window.__EQB_INITIAL_SUBSECTION = "RW_TextStructurePurpose";
+        return "eqb-craft-structure";
+      }
       if (clean.includes("crosstext") || clean.includes("craftstructure") || clean.includes("craft")) {
         window.__EQB_INITIAL_SUBSECTION = "RW_CrossText";
         return "eqb-craft-structure";
@@ -378,6 +388,14 @@ function detectInitialTestId() {
     if (hash.includes("command") || hash.includes("evidence") || hash.includes("eqb-coe")) {
       window.__EQB_INITIAL_SUBSECTION = "RW_CommandEvidence";
       return "eqb-info-ideas";
+    }
+    if (hash.includes("words") || hash.includes("wic")) {
+      window.__EQB_INITIAL_SUBSECTION = "RW_WordsInContext";
+      return "eqb-craft-structure";
+    }
+    if (hash.includes("structure") || hash.includes("purpose") || hash.includes("tsp")) {
+      window.__EQB_INITIAL_SUBSECTION = "RW_TextStructurePurpose";
+      return "eqb-craft-structure";
     }
     if (hash.includes("crosstext") || hash.includes("craft")) {
       window.__EQB_INITIAL_SUBSECTION = "RW_CrossText";
@@ -1372,6 +1390,171 @@ function updateModuleCardStats() {
   renderModuleCards();
 }
 
+function getResourceTierKey(test) {
+  if (!test) return "tests";
+  if (test.category === "suite_bank") return "suite";
+  if (test.category === "books") return "books";
+  if (!test.category && !(String(test.id || "").includes("2026") || String(test.id || "").includes("advanced"))) return "books";
+  return "tests";
+}
+
+function renderModulesAnatomyBar(testMeta, isEn, isEqbAny, isBookMode, totalQs, modCount, totalMins) {
+  const bar = document.getElementById("modules-anatomy-bar");
+  if (!bar) return;
+
+  let nodes = [];
+  if (isEqbAny) {
+    const domLbl = testMeta ? (isEn ? (testMeta.domain_en || testMeta.domain) : (testMeta.domain_vi || testMeta.domain)) : "SAT Domain";
+    nodes = [
+      isEn ? "🏛️ Question Bank (Suite)" : "🏛️ Ngân hàng Suite Bank",
+      `🏷️ Domain: ${domLbl}`,
+      isEn ? `🎯 ${modCount} Skill Subsections (1-to-1 PDF)` : `🎯 ${modCount} Kỹ năng Độc lập (1-1 PDF)`
+    ];
+  } else if (isBookMode) {
+    const bookName = testMeta ? (isEn ? (testMeta.short_title_en || testMeta.short_title) : testMeta.short_title) : "Prep Book";
+    nodes = [
+      isEn ? "📚 Strategy Textbook" : "📚 Sách Giáo trình",
+      `📖 ${bookName}`,
+      isEn ? `✍️ ${modCount} Chapters (Examples + Drills)` : `✍️ ${modCount} Chương (Ví dụ + Drills)`
+    ];
+  } else {
+    const examName = testMeta ? (isEn ? (testMeta.short_title_en || testMeta.short_title) : testMeta.short_title) : "SAT Test";
+    nodes = [
+      isEn ? "📝 Bluebook Timed Mock" : "📝 Đề Thi Thử Bluebook",
+      `📄 ${examName}`,
+      isEn ? `⏱️ ${modCount} Adaptive Modules` : `⏱️ ${modCount} Modules Tính Giờ`
+    ];
+  }
+
+  const stepsHtml = nodes
+    .map((lbl, idx) => `<span class="anatomy-node ${idx === nodes.length - 1 ? "is-leaf" : ""}">${escapeHtml(lbl)}</span>`)
+    .join('<span class="anatomy-arrow">➔</span>');
+
+  const qLbl = isEn ? `${totalQs} Qs` : `${totalQs} Câu`;
+  const tLbl = totalMins ? (isEn ? `⏱️ ${totalMins} Mins` : `⏱️ ${totalMins} Phút`) : "";
+
+  bar.innerHTML = `
+    <div class="anatomy-steps">${stepsHtml}</div>
+    <div class="anatomy-stats">
+      <span class="anatomy-stat-pill">📊 ${qLbl}</span>
+      ${tLbl ? `<span class="anatomy-stat-pill">${tLbl}</span>` : ""}
+    </div>
+  `;
+  bar.classList.remove("hidden");
+}
+
+function getBookModuleGroups(modulesList, isEn) {
+  const sections = Array.from(new Set(modulesList.map(m => String(m.section || "").trim()).filter(Boolean)));
+  if (sections.length >= 2) {
+    return modulesList.map(m => String(m.section || (isEn ? "Other" : "Khác")).trim());
+  }
+  const n = modulesList.length;
+  const chunk = n > 18 ? 9 : 6;
+  return modulesList.map((m, idx) => {
+    const gStart = Math.floor(idx / chunk) * chunk + 1;
+    const gEnd = Math.min(n, gStart + chunk - 1);
+    return isEn ? `Ch ${gStart}–${gEnd}` : `Chương ${gStart}–${gEnd}`;
+  });
+}
+
+function applyModuleVisibilityAndGroups() {
+  if (!DOM.modulesGrid) return;
+  const isEn = (App.currentLang === "en");
+  const testId = App.activeTestId || "default";
+  const activeGroup = (App.moduleGroupFilters && App.moduleGroupFilters[testId]) || "all";
+  const showAll = Boolean(App.showAllBookChapters && App.showAllBookChapters[testId]);
+
+  const cards = Array.from(DOM.modulesGrid.querySelectorAll(".module-card"));
+  const matching = [];
+  cards.forEach(c => {
+    const grp = c.dataset.modGroup || "all";
+    const inGroup = (activeGroup === "all" || grp === activeGroup);
+    c.classList.toggle("is-hidden-group", !inGroup);
+    c.classList.remove("is-collapsed-extra");
+    if (inGroup) matching.push(c);
+  });
+
+  const btnVis = document.getElementById("btn-toggle-modules-visibility");
+  const collapsibleLimit = 6;
+  const canCollapse = matching.length > collapsibleLimit + 1;
+
+  if (canCollapse && !showAll) {
+    let shown = 0;
+    let hiddenCount = 0;
+    matching.forEach(c => {
+      const hasProgress = c.dataset.hasProgress === "true";
+      if (shown < collapsibleLimit || hasProgress) {
+        shown++;
+      } else {
+        c.classList.add("is-collapsed-extra");
+        hiddenCount++;
+      }
+    });
+    if (btnVis) {
+      btnVis.classList.remove("hidden");
+      btnVis.textContent = isEn
+        ? `▾ Show all ${matching.length} chapters (+${hiddenCount} hidden)`
+        : `▾ Hiện đủ ${matching.length} chương (+${hiddenCount} đang ẩn)`;
+    }
+  } else if (canCollapse && showAll && btnVis) {
+    btnVis.classList.remove("hidden");
+    btnVis.textContent = isEn ? "▴ Show fewer chapters" : "▴ Thu gọn danh sách chương";
+  } else if (btnVis) {
+    btnVis.classList.add("hidden");
+  }
+}
+
+function updateModulesControlsBar(modulesList, groupKeys, isEn) {
+  const row = document.getElementById("modules-controls-row");
+  const filterWrap = document.getElementById("modules-group-filter");
+  const btnVis = document.getElementById("btn-toggle-modules-visibility");
+  if (!row || !filterWrap) return;
+
+  const uniqueGroups = Array.from(new Set(groupKeys));
+  if (modulesList.length <= 4) {
+    row.classList.add("hidden");
+    filterWrap.innerHTML = "";
+    return;
+  }
+
+  const testId = App.activeTestId || "default";
+  if (!App.moduleGroupFilters) App.moduleGroupFilters = {};
+  if (!App.showAllBookChapters) App.showAllBookChapters = {};
+  const activeGroup = App.moduleGroupFilters[testId] || "all";
+
+  filterWrap.innerHTML = "";
+  const makePill = (val, label) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = `mod-group-pill ${activeGroup === val ? "active" : ""}`;
+    b.textContent = label;
+    b.addEventListener("click", () => {
+      App.moduleGroupFilters[testId] = val;
+      filterWrap.querySelectorAll(".mod-group-pill").forEach(p => p.classList.toggle("active", p === b));
+      applyModuleVisibilityAndGroups();
+    });
+    return b;
+  };
+
+  filterWrap.appendChild(makePill("all", isEn ? `All (${modulesList.length})` : `Tất cả (${modulesList.length})`));
+  if (uniqueGroups.length >= 2) {
+    uniqueGroups.forEach(g => {
+      const cnt = groupKeys.filter(k => k === g).length;
+      filterWrap.appendChild(makePill(g, `${g} (${cnt})`));
+    });
+  }
+
+  if (btnVis) {
+    btnVis.onclick = () => {
+      App.showAllBookChapters[testId] = !App.showAllBookChapters[testId];
+      applyModuleVisibilityAndGroups();
+    };
+  }
+
+  row.classList.remove("hidden");
+  applyModuleVisibilityAndGroups();
+}
+
 function renderModuleCards() {
   if (!DOM.modulesGrid || !App.db || !App.db.questions) return;
 
@@ -1446,8 +1629,8 @@ function renderModuleCards() {
         ? "Domain: Craft & Structure — Select a Skill Subsection"
         : "Domain: Craft & Structure — Chọn Kỹ Năng (Skill) Để Luyện Tập";
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
-        ? "Official College Board Craft & Structure booklet paired 1-to-1 with Cross-Text Connections (63 Easy/Med/Hard Qs • Pages 1 - 63)."
-        : "Chuyên đề Domain Craft & Structure đồng bộ 1-1 với trọn bộ tài liệu PDF gốc của College Board: Cross-Text Connections (63 câu Easy/Med/Hard • Trang 1 - 63).";
+        ? "Each College Board Skill is a direct subsection paired 1-to-1 with its complete official PDF booklet: Cross-Text Connections (63 Qs • Pages 1 - 63), Words in Context (128 Qs • Pages 1 - 128) & Text Structure and Purpose (104 Qs • Pages 1 - 104)."
+        : "Mỗi Kỹ năng (Skill) đồng bộ 1-1 với trọn bộ tài liệu PDF gốc của College Board: Cross-Text Connections (63 câu • Trang 1 - 63), Words in Context (128 câu • Trang 1 - 128) & Text Structure and Purpose (104 câu • Trang 1 - 104).";
     } else if (isEqbInfoIdeas) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "DOMAIN SUBSECTIONS (SKILLS) • SAT SUITE QUESTION BANK"
@@ -1472,7 +1655,10 @@ function renderModuleCards() {
     DOM.modulesGrid.classList.add("grid-chapters");
 
     DOM.modulesGrid.innerHTML = "";
-    (App.db.modules || []).forEach(m => {
+    const modsList = App.db.modules || [];
+    const groupKeys = getBookModuleGroups(modsList, isEn);
+
+    modsList.forEach((m, modIdx) => {
       const modQuestions = App.db.questions.filter(q => q.module_code === m.code);
       const total = modQuestions.length;
       const exCount = modQuestions.filter(q => q.category === "example").length;
@@ -1491,6 +1677,8 @@ function renderModuleCards() {
       const card = document.createElement("div");
       card.className = "module-card";
       card.dataset.module = m.code;
+      card.dataset.modGroup = groupKeys[modIdx] || "all";
+      card.dataset.hasProgress = answeredCount > 0 ? "true" : "false";
 
       const titleClean = (m.short_title || m.title || "").replace(/^(Chương|Chapter)\s+\d+:\s*/i, "");
       const headingText = isEn
@@ -1526,6 +1714,13 @@ function renderModuleCards() {
         ? (isEn ? `<strong>${answeredCount}/${total}</strong> completed (${correctCount} correct)` : `<strong>${answeredCount}/${total}</strong> đã làm (${correctCount} đúng)`)
         : countDetail;
 
+      const firstModQ = modQuestions[0];
+      const skillDriveId = m.pdf_drive_id || (firstModQ && firstModQ.pdf_drive_id) || (App.activeTest && App.activeTest.pdfDriveId);
+      const skillPdfUrl = (firstModQ && firstModQ.pdf_view_url) || (skillDriveId ? `https://drive.google.com/file/d/${skillDriveId}/view` : null);
+      const directPdfHtml = (isEqbAny && skillPdfUrl)
+        ? `<a href="${escapeHtml(skillPdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn-skill-direct-pdf" onclick="event.stopPropagation();">📄 ${isEn ? "Open Official Skill PDF ↗" : "Mở PDF Gốc Kỹ Năng ↗"}</a>`
+        : "";
+
       card.innerHTML = `
         <div class="mod-card-header">
           <span class="mod-pill ${pillClass}">${domainLabel}</span>
@@ -1533,6 +1728,7 @@ function renderModuleCards() {
         </div>
         <h3>${headingText}</h3>
         <p>${subTitleText ? `<strong>${subTitleText}</strong>: ` : ""}${stratSnippet}</p>
+        ${directPdfHtml}
         <div class="mod-meta">
           <span>${pageText}</span>
           <span class="mod-stat ${answeredCount > 0 ? "in-progress" : ""}">
@@ -1548,6 +1744,11 @@ function renderModuleCards() {
 
       DOM.modulesGrid.appendChild(card);
     });
+
+    const totalQsCount = (App.db.questions || []).length;
+    const totalMins = modsList.reduce((acc, m) => acc + (parseInt(m.time_minutes, 10) || 15), 0);
+    renderModulesAnatomyBar(App.activeTest || getActiveTestMeta(), isEn, isEqbAny, !isEqbAny && !isPrinceton, totalQsCount, modsList.length, totalMins);
+    updateModulesControlsBar(modsList, groupKeys, isEn);
   } else {
     // Standard 4 SAT Modules
     const isEn = (App.currentLang === "en");
@@ -1555,6 +1756,10 @@ function renderModuleCards() {
     if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn ? "Select a Module to Start Practicing" : "Chọn Module Để Bắt Đầu Luyện Tập";
     if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn ? "You can practice each module independently or complete all 98 questions consecutively." : "Em có thể chọn luyện tập từng phần riêng biệt hoặc làm liên tục toàn bộ 98 câu.";
     DOM.modulesGrid.classList.remove("grid-chapters");
+
+    renderModulesAnatomyBar(App.activeTest || getActiveTestMeta(), isEn, false, false, (App.db.questions || []).length || 98, 4, 134);
+    const modCtrlRow = document.getElementById("modules-controls-row");
+    if (modCtrlRow) modCtrlRow.classList.add("hidden");
 
     const satDefs = [
       { 
@@ -2486,23 +2691,61 @@ function renderExamSelectors() {
   if (countTestsEl) countTestsEl.textContent = countTests;
   if (countSuiteEl) countSuiteEl.textContent = countSuite;
 
-  // 4. Render Exam Hub Cards in Home
+  // 4. Render Tiered & Collapsible Exam Hub Cards in Home
   if (DOM.examsGrid) {
     DOM.examsGrid.innerHTML = "";
-    manifest.forEach(test => {
-      const isActive = (test.id === App.activeTestId || test.code === App.activeTestId);
-      const isSuite = test.category === "suite_bank";
-      const isBook = test.category === "books" || (!test.category && !(test.id.includes("2026") || test.id.includes("advanced") || isSuite));
-      const catType = isSuite ? "suite" : (isBook ? "books" : "tests");
-      const catLabel = isEn
-        ? (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 TEXTBOOK / BOOK" : (test.id.includes("advanced") ? "🎯 1500+ CHALLENGE" : "📝 REAL TEST PRACTICE")))
-        : (test.category_badge || (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 SÁCH GIÁO TRÌNH" : (test.id.includes("advanced") ? "🎯 THỬ THÁCH 1500+" : "📝 ĐỀ THI REAL TEST"))));
-      const catClass = isSuite ? "pill-suite" : (isBook ? "pill-book" : (test.id.includes("advanced") ? "pill-advanced" : "pill-test"));
-      const badgeTag = isEn ? (test.badge_en || test.badge || "Official Test") : (test.badge || "Official Test");
+    const activeTier = getResourceTierKey(App.activeTest || getActiveTestMeta());
+    if (!(App.expandedExamTiers instanceof Set)) {
+      try {
+        const rawTiers = localStorage.getItem("bluebook_expanded_tiers_v1");
+        if (rawTiers) {
+          const arr = JSON.parse(rawTiers);
+          App.expandedExamTiers = new Set(Array.isArray(arr) ? arr : [activeTier]);
+        } else {
+          App.expandedExamTiers = new Set([activeTier]);
+        }
+      } catch (e) {
+        App.expandedExamTiers = new Set([activeTier]);
+      }
+    }
+    App.expandedExamTiers.add(activeTier);
 
-      // Calculate progress from localStorage for this test
+    const tierConfigs = [
+      {
+        key: "suite",
+        badge: isEn ? "TIER 1 • OFFICIAL BANK" : "TẦNG 1 • NGÂN HÀNG CHÍNH THỨC",
+        badgeClass: "tier-badge-suite",
+        title: isEn ? "🏛️ SAT Suite Educator Question Bank" : "🏛️ Ngân Hàng Câu Hỏi College Board (Suite Bank)",
+        formula: isEn ? "Section ➔ Domain ➔ Skill Booklets (1-to-1 PDF)" : "Phần thi ➔ Domain ➔ Kỹ năng (1-1 PDF)",
+        desc: isEn
+          ? "Organized directly by official SAT Skills. Pick a Domain card or click any Skill below to match its full PDF booklet (no artificial modules)."
+          : "Phân tầng theo Domain và Kỹ năng (Skill) chuẩn College Board; mỗi Skill khớp trọn 1 tài liệu PDF gốc (không chia Module giả)."
+      },
+      {
+        key: "books",
+        badge: isEn ? "TIER 2 • TEXTBOOKS" : "TẦNG 2 • GIÁO TRÌNH NỀN TẢNG",
+        badgeClass: "tier-badge-books",
+        title: isEn ? "📚 In-Depth Prep Books & Strategy Guides" : "📚 Sách Giáo Trình & Chiến Thuật Theo Chương",
+        formula: isEn ? "Book ➔ Topics / Chapters (Examples + Drills)" : "Sách ➔ Chuyên đề / Chương (Ví dụ + Drills)",
+        desc: isEn
+          ? "Step-by-step foundational textbooks pairing strategy walkthrough Examples with Chapter Drills synced to book pages."
+          : "Giáo trình nền tảng phân theo từng chương: xem bài giảng Ví dụ minh họa trước rồi thực hành câu Drills đối chiếu trang sách."
+      },
+      {
+        key: "tests",
+        badge: isEn ? "TIER 3 • REAL TESTS" : "TẦNG 3 • ĐỀ THI THỰC CHIẾN",
+        badgeClass: "tier-badge-tests",
+        title: isEn ? "📝 Official Real Timed Tests & 1500+ Mocks" : "📝 Đề Thi Thử Bluebook & Thử Thách 1500+",
+        formula: isEn ? "Test ➔ 2 Sections (R&W + Math) ➔ 4 Timed Modules" : "Đề thi ➔ 2 Phần (Đọc Viết + Toán) ➔ 4 Modules Tính Giờ",
+        desc: isEn
+          ? "Full-length Bluebook exams structured into adaptive Reading & Writing and Math timed modules."
+          : "Đề thi mô phỏng chuẩn cấu trúc Bluebook gồm 4 Modules (32–35 phút/module); phù hợp luyện bấm giờ toàn bài."
+      }
+    ];
+
+    const getTestProgress = (test) => {
       let answeredCount = 0;
-      let totalCount = test.total_questions || 98;
+      const totalCount = test.total_questions || 98;
       try {
         const testKey = getStorageKeyForTest(test.id);
         let raw = localStorage.getItem(testKey);
@@ -2518,7 +2761,20 @@ function renderExamSelectors() {
           }
         }
       } catch (e) {}
+      return { answeredCount, totalCount };
+    };
 
+    const buildExamCard = (test, catType) => {
+      const isActive = (test.id === App.activeTestId || test.code === App.activeTestId);
+      const isSuite = catType === "suite";
+      const isBook = catType === "books";
+      const catLabel = isEn
+        ? (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 TEXTBOOK / BOOK" : (test.id.includes("advanced") ? "🎯 1500+ CHALLENGE" : "📝 REAL TEST PRACTICE")))
+        : (test.category_badge || (isSuite ? "🏛️ SUITE BANK" : (isBook ? "📚 SÁCH GIÁO TRÌNH" : (test.id.includes("advanced") ? "🎯 THỬ THÁCH 1500+" : "📝 ĐỀ THI REAL TEST"))));
+      const catClass = isSuite ? "pill-suite" : (isBook ? "pill-book" : (test.id.includes("advanced") ? "pill-advanced" : "pill-test"));
+      const badgeTag = isEn ? (test.badge_en || test.badge || "Official Test") : (test.badge || "Official Test");
+
+      const { answeredCount, totalCount } = getTestProgress(test);
       const pct = Math.round((answeredCount / totalCount) * 100);
 
       const card = document.createElement("div");
@@ -2530,11 +2786,11 @@ function renderExamSelectors() {
       const desc = getTestField(test, "description");
       const qMeta = isSuite
         ? (isEn
-          ? `📝 ${test.total_questions || 457} Questions (${test.modules_count || 3} Skill Subsections)`
-          : `📝 ${test.total_questions || 457} Câu Hỏi (${test.modules_count || 3} Kỹ năng / Skills)`)
+          ? `📝 ${totalCount} Questions (${test.modules_count || 3} Skill Subsections)`
+          : `📝 ${totalCount} Câu Hỏi (${test.modules_count || 3} Kỹ năng / Skills)`)
         : (isEn
-          ? `📝 ${test.total_questions || 98} Questions (${test.modules_count ? test.modules_count + " Chapters / Modules" : (test.id.includes("reading") ? "9 Chapters" : "4 Modules")})`
-          : `📝 ${test.total_questions || 98} Câu Hỏi (${test.modules_count ? test.modules_count + " Chương / Modules" : (test.id.includes("reading") ? "9 Chương" : "4 Modules")})`);
+          ? `📝 ${totalCount} Questions (${test.modules_count ? test.modules_count + " Chapters / Modules" : (test.id.includes("reading") ? "9 Chapters" : "4 Modules")})`
+          : `📝 ${totalCount} Câu Hỏi (${test.modules_count ? test.modules_count + " Chương / Modules" : (test.id.includes("reading") ? "9 Chương" : "4 Modules")})`);
       const timeMeta = isEn
         ? `⏱️ ${test.time_minutes ? test.time_minutes + " Mins" : "134 Mins"}`
         : `⏱️ ${test.time_minutes ? test.time_minutes + " Phút" : "134 Phút"}`;
@@ -2544,9 +2800,20 @@ function renderExamSelectors() {
         ? (isEn ? "✓ Selected & Active" : "✓ Đang Chọn Đề Này")
         : (isEn ? "Select This Resource to Practice ➔" : "Chọn Đề Này Để Luyện Tập ➔");
 
-      const skillTagsHtml = (isSuite && Array.isArray(test.skills_list) && test.skills_list.length > 0)
-        ? test.skills_list.map(sk => `<span class="exam-skill-tag">🎯 ${isEn ? (sk.label_en || sk.label) : sk.label}</span>`).join("")
-        : (isSuite && test.skill && test.item_type === "skill" ? `<span class="exam-skill-tag">🎯 ${isEn ? (test.skill_en || test.skill) : (test.skill_vi || test.skill)}</span>` : "");
+      let skillTreeHtml = "";
+      if (isSuite && Array.isArray(test.skills_list) && test.skills_list.length > 0) {
+        const treeHeading = isEn ? "Click a Skill subsection to inspect & practice:" : "Chọn nhanh từng Kỹ năng (Skill) bên trong Domain:";
+        const rows = test.skills_list.map((sk, idx) => `
+          <button type="button" class="exam-skill-jump" data-domain-id="${escapeHtml(test.id)}" data-skill-code="${escapeHtml(sk.code)}">
+            <span class="exam-skill-jump-left">
+              <span class="exam-skill-idx">${idx + 1}</span>
+              <span>${escapeHtml(isEn ? (sk.label_en || sk.label) : sk.label)}</span>
+            </span>
+            <span class="exam-skill-jump-arrow">➔</span>
+          </button>
+        `).join("");
+        skillTreeHtml = `<div class="exam-skill-tree"><div class="exam-skill-tree-label">${treeHeading}</div>${rows}</div>`;
+      }
 
       card.innerHTML = `
         <div class="exam-card-header">
@@ -2554,12 +2821,12 @@ function renderExamSelectors() {
             <span class="exam-cat-pill ${catClass}">${catLabel}</span>
             <span class="exam-badge-tag">${badgeTag}</span>
             ${isSuite && test.domain ? `<span class="exam-domain-tag">🏷️ ${isEn ? (test.domain_en || test.domain) : (test.domain_vi || test.domain)}</span>` : ""}
-            ${skillTagsHtml}
           </div>
           ${isActive ? `<span class="exam-active-indicator">● ${isEn ? "Active Exam" : "Đang luyện tập"}</span>` : ""}
         </div>
         <h3 class="exam-card-title">${title}</h3>
         <p class="exam-card-desc">${desc}</p>
+        ${skillTreeHtml}
         <div class="exam-card-meta">
           <span>📅 ${test.date || "2026"}</span>
           <span>•</span>
@@ -2581,18 +2848,111 @@ function renderExamSelectors() {
         </button>
       `;
 
-      card.addEventListener("click", () => {
+      card.addEventListener("click", (e) => {
+        const skillBtn = e.target.closest(".exam-skill-jump");
+        if (skillBtn) {
+          e.stopPropagation();
+          selectDomainAndHighlightSkill(skillBtn.dataset.domainId, skillBtn.dataset.skillCode);
+          return;
+        }
         if (!isActive) switchTest(test.id);
       });
 
-      DOM.examsGrid.appendChild(card);
+      return card;
+    };
+
+    tierConfigs.forEach(cfg => {
+      const items = manifest.filter(t => getResourceTierKey(t) === cfg.key);
+      if (items.length === 0) return;
+
+      const hasActiveItem = items.some(t => t.id === App.activeTestId || t.code === App.activeTestId);
+      const isExpanded = App.expandedExamTiers.has(cfg.key);
+
+      let tierAnswered = 0;
+      let tierTotal = 0;
+      items.forEach(t => {
+        const pr = getTestProgress(t);
+        tierAnswered += pr.answeredCount;
+        tierTotal += pr.totalCount;
+      });
+
+      const groupEl = document.createElement("div");
+      groupEl.className = `exam-tier-group ${hasActiveItem ? "has-active" : ""} ${isExpanded ? "" : "is-collapsed"}`;
+      groupEl.dataset.tier = cfg.key;
+
+      const unitWord = cfg.key === "suite" ? (isEn ? "Domains" : "Domains") : (cfg.key === "books" ? (isEn ? "Books" : "Sách") : (isEn ? "Tests" : "Đề thi"));
+      const ansWord = isEn ? "answered" : "đã làm";
+
+      groupEl.innerHTML = `
+        <button type="button" class="exam-tier-header" aria-expanded="${isExpanded ? "true" : "false"}">
+          <div class="tier-header-left">
+            <div class="tier-title-line">
+              <span class="tier-level-badge ${cfg.badgeClass}">${cfg.badge}</span>
+              <span class="tier-title-text">${cfg.title}</span>
+              <span class="tier-structure-formula">${cfg.formula}</span>
+            </div>
+            <p class="tier-subtitle-desc">${cfg.desc}</p>
+          </div>
+          <div class="tier-header-right">
+            <span class="tier-count-pill">${items.length} ${unitWord} • ${tierTotal} ${isEn ? "Qs" : "Câu"}</span>
+            <span class="tier-progress-pill">${tierAnswered}/${tierTotal} ${ansWord}</span>
+            <span class="tier-chevron" aria-hidden="true">▾</span>
+          </div>
+        </button>
+        <div class="exam-tier-body">
+          <div class="exams-grid"></div>
+        </div>
+      `;
+
+      const innerGrid = groupEl.querySelector(".exams-grid");
+      items.forEach(test => innerGrid.appendChild(buildExamCard(test, cfg.key)));
+
+      const headerBtn = groupEl.querySelector(".exam-tier-header");
+      headerBtn.addEventListener("click", () => {
+        const nextOpen = groupEl.classList.contains("is-collapsed");
+        groupEl.classList.toggle("is-collapsed", !nextOpen);
+        headerBtn.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+        if (nextOpen) App.expandedExamTiers.add(cfg.key);
+        else App.expandedExamTiers.delete(cfg.key);
+        try {
+          localStorage.setItem("bluebook_expanded_tiers_v1", JSON.stringify(Array.from(App.expandedExamTiers)));
+        } catch (e) {}
+        syncAllTiersToggleBtn();
+      });
+
+      DOM.examsGrid.appendChild(groupEl);
     });
 
-    // 5. Initialize or re-apply category filter
+    // 5. Initialize or re-apply category filter & tier toggle controls
     initExamCategoryFilter();
   }
 }
 window.renderExamSelectors = renderExamSelectors;
+
+function syncAllTiersToggleBtn() {
+  const btn = document.getElementById("btn-toggle-all-tiers");
+  const txtEl = document.getElementById("btn-toggle-all-tiers-text");
+  if (!btn || !txtEl) return;
+  const isEn = (App.currentLang === "en");
+  const visibleGroups = Array.from(document.querySelectorAll("#exams-grid .exam-tier-group:not(.is-hidden)"));
+  const allOpen = visibleGroups.length > 0 && visibleGroups.every(g => !g.classList.contains("is-collapsed"));
+  btn.dataset.expanded = allOpen ? "true" : "false";
+  txtEl.textContent = allOpen
+    ? (isEn ? "▴ Active Tier Only" : "▴ Thu Gọn Khác")
+    : (isEn ? "▾ Show All Tiers" : "▾ Mở Tất Cả Tầng");
+}
+
+async function selectDomainAndHighlightSkill(domainId, skillCode) {
+  if (domainId && domainId !== App.activeTestId) {
+    await switchTest(domainId);
+  }
+  const modCard = document.querySelector(`#modules-grid .module-card[data-module="${skillCode}"]`);
+  if (modCard) {
+    modCard.scrollIntoView({ behavior: "smooth", block: "center" });
+    modCard.classList.add("skill-focus-highlight");
+    setTimeout(() => modCard.classList.remove("skill-focus-highlight"), 2200);
+  }
+}
 
 function initExamCategoryFilter() {
   const filterBar = document.getElementById("exams-filter-bar");
@@ -2606,12 +2966,29 @@ function initExamCategoryFilter() {
       btn.classList.toggle("active", btn.dataset.filter === filterType);
     });
 
-    const cards = DOM.examsGrid ? DOM.examsGrid.querySelectorAll(".exam-card") : [];
-    cards.forEach(card => {
-      const cardCat = card.dataset.category;
-      const isVisible = (filterType === "all" || cardCat === filterType);
-      card.classList.toggle("is-hidden", !isVisible);
+    const groups = DOM.examsGrid ? DOM.examsGrid.querySelectorAll(".exam-tier-group") : [];
+    groups.forEach(group => {
+      const tierKey = group.dataset.tier;
+      const isVisible = (filterType === "all" || tierKey === filterType);
+      group.classList.toggle("is-hidden", !isVisible);
+      // Automatically expand a specifically selected tier so cards are never hidden inside a closed drawer
+      if (filterType !== "all" && isVisible) {
+        group.classList.remove("is-collapsed");
+        const hdr = group.querySelector(".exam-tier-header");
+        if (hdr) hdr.setAttribute("aria-expanded", "true");
+      } else if (filterType === "all") {
+        const open = App.expandedExamTiers instanceof Set ? App.expandedExamTiers.has(tierKey) : true;
+        group.classList.toggle("is-collapsed", !open);
+        const hdr = group.querySelector(".exam-tier-header");
+        if (hdr) hdr.setAttribute("aria-expanded", open ? "true" : "false");
+      }
     });
+
+    const btnAll = document.getElementById("btn-toggle-all-tiers");
+    if (btnAll) {
+      btnAll.classList.toggle("hidden", filterType !== "all");
+    }
+    syncAllTiersToggleBtn();
 
     try { localStorage.setItem("bluebook_exam_filter", filterType); } catch(e) {}
   };
@@ -2621,6 +2998,23 @@ function initExamCategoryFilter() {
       applyFilter(btn.dataset.filter);
     };
   });
+
+  const btnAll = document.getElementById("btn-toggle-all-tiers");
+  if (btnAll) {
+    btnAll.onclick = () => {
+      const allOpen = btnAll.dataset.expanded === "true";
+      const activeTier = getResourceTierKey(App.activeTest || getActiveTestMeta());
+      if (allOpen) {
+        App.expandedExamTiers = new Set([activeTier]);
+      } else {
+        App.expandedExamTiers = new Set(["suite", "books", "tests"]);
+      }
+      try {
+        localStorage.setItem("bluebook_expanded_tiers_v1", JSON.stringify(Array.from(App.expandedExamTiers)));
+      } catch (e) {}
+      applyFilter("all");
+    };
+  }
 
   // Apply active or saved filter
   applyFilter(savedFilter);
@@ -2635,6 +3029,12 @@ async function switchTest(targetTestId) {
 
   App.activeTestId = targetTestId;
   App.activeTest = getActiveTestMeta();
+  if (App.expandedExamTiers instanceof Set) {
+    App.expandedExamTiers.add(getResourceTierKey(App.activeTest));
+    try {
+      localStorage.setItem("bluebook_expanded_tiers_v1", JSON.stringify(Array.from(App.expandedExamTiers)));
+    } catch (e) {}
+  }
 
   // Save preference
   localStorage.setItem("bluebook_selected_test_id", targetTestId);
@@ -2962,7 +3362,7 @@ function renderCurrentQuestion() {
   }
 
   // Excerpt Accordion (optional)
-  if (DOM.excerptPassage) DOM.excerptPassage.textContent = q.passage || "Xem văn bản trên trang đề thi PDF bên trái.";
+  if (DOM.excerptPassage) DOM.excerptPassage.textContent = (q.passage || "Xem văn bản trên trang đề thi PDF bên trái.").replace(/\[\[\/?u\]\]/g, "");
   if (DOM.excerptPrompt) DOM.excerptPrompt.textContent = q.prompt || "";
 
   // Render Response Mode: Multiple-Choice or Grid-in
@@ -4017,13 +4417,19 @@ function navigatePdf(page, zoom = null) {
   const isNov = (App.activeTestId === "nov-2026" || App.activeTestId === "nov2026");
   const isEqbInfoIdeas = (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas");
   const isEqbCraft = (App.activeTestId === "eqb-craft-structure" || App.activeTestId === "eqbcraftstructure");
-  let eqbMax = isEqbCraft ? 63 : 236;
+  let eqbMax = 236;
   if (isEqbInfoIdeas) {
     const q = App.currentQuestion;
     const activeMod = (q && q.module_code) || App.activeModuleCode || "";
     if (activeMod === "RW_CentralIdeas") eqbMax = 102;
     else if (activeMod === "RW_CommandEvidence") eqbMax = 236;
     else eqbMax = 132;
+  } else if (isEqbCraft) {
+    const q = App.currentQuestion;
+    const activeMod = (q && q.module_code) || App.activeModuleCode || "";
+    if (activeMod === "RW_WordsInContext") eqbMax = 128;
+    else if (activeMod === "RW_TextStructurePurpose") eqbMax = 104;
+    else eqbMax = 63;
   }
   const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : ((isEqbInfoIdeas || isEqbCraft) ? eqbMax : (isPrinceton ? 22 : (isNov ? 46 : 44)))))));
   const p = Math.max(1, Math.min(maxPage, parseInt(page) || 1));
@@ -11437,6 +11843,12 @@ function renderPassageCard(q) {
     }
   }
 
+  const renderFormattedPassageHtml = (txt) => {
+    return escapeHtml(String(txt || ""))
+      .replace(/\[\[u\]\]/g, '<u class="rw-underlined">')
+      .replace(/\[\[\/u\]\]/g, "</u>");
+  };
+
   bodyEl.innerHTML = "";
   if (rawPassage) {
     bodyEl.classList.remove("hidden");
@@ -11449,7 +11861,7 @@ function renderPassageCard(q) {
         tag.className = "passage-text-tag";
         tag.textContent = lbl;
         const content = document.createElement("div");
-        content.textContent = txt.trim();
+        content.innerHTML = renderFormattedPassageHtml(txt.trim());
         blk.appendChild(tag);
         blk.appendChild(content);
         return blk;
@@ -11457,7 +11869,7 @@ function renderPassageCard(q) {
       bodyEl.appendChild(makeTextBlock("Text 1", crossTextMatch[1]));
       bodyEl.appendChild(makeTextBlock("Text 2", crossTextMatch[2]));
     } else {
-      bodyEl.textContent = rawPassage;
+      bodyEl.innerHTML = renderFormattedPassageHtml(rawPassage);
     }
     const savedHighlights = (App.studentState.highlights && App.studentState.highlights[q.id]) || [];
     applyHighlightsToContainer(bodyEl, savedHighlights);

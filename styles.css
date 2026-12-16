@@ -14251,3 +14251,485 @@ mark.rw-hl-cyan {
     grid-template-columns: 1fr;
   }
 }
+
+.rw-underlined {
+  text-decoration: underline;
+  text-decoration-thickness: 1.75px;
+  text-underline-offset: 3px;
+  text-decoration-color: #0f172a;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   V2.2 TIERED COLLAPSIBLE EXAM HUB & DOCUMENT STRUCTURE EXPLORER
+   ========================================================================== */
+
+.exams-toolbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px auto 12px auto;
+  position: relative;
+  z-index: 2;
+}
+
+.exams-toolbar-row .exams-filter-bar {
+  margin: 0 !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.btn-tier-toggle-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+
+.btn-tier-toggle-all:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.exams-tiered-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.exam-tier-group {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exam-tier-group.has-active {
+  border-color: #93c5fd;
+  box-shadow: 0 6px 20px -4px rgba(26, 115, 232, 0.08);
+}
+
+.exam-tier-group.is-hidden {
+  display: none !important;
+}
+
+.exam-tier-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 15px 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.exam-tier-header:hover {
+  background: #f1f5f9;
+}
+
+.tier-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1 1 420px;
+}
+
+.tier-title-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tier-level-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.tier-badge-suite {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.tier-badge-books {
+  background: #f5f3ff;
+  color: #6d28d9;
+  border: 1px solid #ddd6fe;
+}
+
+.tier-badge-tests {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.tier-title-text {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+}
+
+.tier-structure-formula {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1e40af;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  padding: 2px 9px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+
+.tier-subtitle-desc {
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.tier-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.tier-count-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.tier-progress-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f766e;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.tier-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 800;
+  transition: transform 0.2s ease, background-color 0.15s ease;
+}
+
+.exam-tier-group.is-collapsed .tier-chevron {
+  transform: rotate(-90deg);
+}
+
+.exam-tier-body {
+  padding: 0 20px 20px;
+  border-top: 1px solid #e2e8f0;
+  background: rgba(248, 250, 252, 0.45);
+}
+
+.exam-tier-group.is-collapsed .exam-tier-body {
+  display: none;
+}
+
+.exam-tier-body .exams-grid {
+  margin-top: 16px !important;
+}
+
+/* Interactive Skill Tree List inside Suite Bank Domain Cards */
+.exam-skill-tree {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 14px 0;
+  padding: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.exam-skill-tree-label {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #64748b;
+  padding: 0 4px 2px;
+}
+
+.exam-skill-jump {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.exam-skill-jump:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+  transform: translateX(2px);
+}
+
+.exam-skill-jump-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.exam-skill-idx {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 10.5px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.exam-skill-jump-arrow {
+  color: #1a73e8;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Modules Structure Anatomy & Group Controls */
+.modules-anatomy-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.modules-anatomy-bar.hidden,
+.modules-controls-row.hidden {
+  display: none !important;
+}
+
+.anatomy-steps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.anatomy-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.anatomy-node.is-leaf {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.anatomy-arrow {
+  font-size: 12px;
+  font-weight: 800;
+  color: #94a3b8;
+}
+
+.anatomy-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.anatomy-stat-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #475569;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+.modules-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.modules-group-filter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.mod-group-pill {
+  padding: 6px 13px;
+  border-radius: 9999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.mod-group-pill:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.mod-group-pill.active {
+  background: #1a73e8;
+  color: #ffffff;
+  border-color: #1a73e8;
+}
+
+.btn-modules-visibility {
+  padding: 7px 14px;
+  border-radius: 9999px;
+  border: 1px solid #93c5fd;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.btn-modules-visibility:hover {
+  background: #dbeafe;
+}
+
+.module-card.is-hidden-group,
+.module-card.is-collapsed-extra {
+  display: none !important;
+}
+
+.module-card.skill-focus-highlight {
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.35), 0 12px 28px rgba(26, 115, 232, 0.16) !important;
+  border-color: #1a73e8 !important;
+}
+
+.btn-skill-direct-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 10px;
+  align-self: flex-start;
+  transition: all 0.15s ease;
+}
+
+.btn-skill-direct-pdf:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+@media (max-width: 768px) {
+  .exams-hub-section {
+    padding: 22px 16px !important;
+  }
+  .exam-tier-header {
+    padding: 13px 14px;
+  }
+  .exam-tier-body {
+    padding: 0 14px 14px;
+  }
+  .tier-structure-formula {
+    white-space: normal;
+  }
+}
