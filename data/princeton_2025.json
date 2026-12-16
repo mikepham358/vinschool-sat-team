@@ -7250,9 +7250,35 @@
       "pdf_page": 598,
       "passage": "",
       "prompt": "2. If 3x = 12, what is the value of \n ?\nA  \nB  \nC  4\nD  6",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 598 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 598 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 598 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 598 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 598 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 598 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 598 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 598 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Medium",
       "princeton_strategy": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot.",
@@ -7260,7 +7286,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 126,
@@ -7277,9 +7306,35 @@
       "pdf_page": 559,
       "passage": "",
       "prompt": "3. Which of the following represents the statement “the sum of the\nsquares of x and y is equal to the square root of the difference of x and\ny”?\nA  \nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 559 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 559 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 559 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 559 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 559 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 559 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 559 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 559 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot.",
@@ -7287,7 +7342,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 127,
@@ -7331,9 +7389,35 @@
       "pdf_page": 599,
       "passage": "",
       "prompt": "5. Which of the following graphs shows a strong positive association\nbetween x and y?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 599 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 599 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 599 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 599 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 599 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 599 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 599 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 599 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Medium",
       "princeton_strategy": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot.",
@@ -7341,7 +7425,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Quy tắc lũy thừa MADSPM, căn thức, phân số, số thập phân và đọc biểu đồ phân tán Scatterplot. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa lũy thừa của lũy thừa với phép nhân cùng cơ số, nhầm lẫn số mũ âm với số âm.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 129,
@@ -7544,9 +7631,35 @@
       "pdf_page": 613,
       "passage": "",
       "prompt": "1. The wave velocity of a vibrating string can be determined using the\nformula \n , where T is the tension of the string, m is the mass of\nthe string, and L is the length of the string. Which of the fo",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 613 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 613 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 613 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 613 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 613 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 613 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 613 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 613 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -7554,7 +7667,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for an equation that expresses the length of a string,\nwhich is represented by L, so the goal is to get L by itself. Anything you do\nto one side of the equation, you must also do to the other side of the\nequation. Start by squaring both sides of the equation to get rid of the\nsquare root on the right side.\nThe equation becomes\nNext, multiply both sides by \n  to get the fraction out of the denominator.\nTo finish isolating L, multiple both sides by L to get\nv2m = TL\n\n\nNow divide both sides by T to get L by itself.\nThe correct answer is (B).\nSOLVING RADICAL EQUATIONS\nRadical equations are just what the name suggests: an equation with a\nradical (\n ) in it. Not to worry, just remember to get rid of the radical first\nby raising both sides to that power.\nHere’s an example.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 134,
@@ -7571,9 +7687,35 @@
       "pdf_page": 615,
       "passage": "2. If \n ,",
       "prompt": "what is the value of x?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 615 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 615 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 615 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 615 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 615 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 615 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 615 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 615 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -7581,7 +7723,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\n\n\nThe question asks for the value of x, so start by adding 24 to both sides to\nget 7\n  = 35. Now, divide both sides by 7 to find that \n  = 5. Finally,\nsquare both sides to find that x = 25. The correct answer is (D).\nSOLVING RATIONAL EQUATIONS\nThe built-in calculator or a calculator you bring with you can help on a lot\nof algebra questions. However, there are times when you will need to solve\nan equation algebraically by hand. Even when the calculator might help,\nyou may find it more efficient to use your mathematical skills to answer a\nquestion. When a question asks you to solve for an expression, algebraic\nmanipulation will often be the best way to answer the question.\nHere’s an example.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 135,
@@ -7598,9 +7743,35 @@
       "pdf_page": 616,
       "passage": "",
       "prompt": "3. If \n , what is the value of \n ?\nA  \nB  \nC  2\nD  3",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 616 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 616 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 616 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 616 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 616 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 616 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 616 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 616 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -7608,7 +7779,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\n\n\nThe question asks for the value of \n . Cross-multiply to get 18r = 3(r + 10)\nor 18r = 3r + 30. Subtracting 3r from both sides gives you 15r = 30, so r =\n2. Finally, \n  = \n . The correct answer is (A).\nExtraneous Solutions\nSometimes solving an equation with a rational or radical expression makes\nfunny things happen. Look at the following example.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 136,
@@ -7731,9 +7905,35 @@
       "pdf_page": 620,
       "passage": "",
       "prompt": "6. If \n , what is the value of \n ?\nA  \nB  \nC  5\nD  25",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 620 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 620 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 620 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 620 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 620 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 620 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 620 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 620 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -7741,7 +7941,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the value of an expression. If you were to attempt the\nmath class way, you’d find that \n  and then you would have to\nsubstitute that into the provided expression. There’s got to be an easier way!\nThe question is much easier if you read the final question and look for a\ndirect solution. Then, you notice that all the question wants you to do is to\nsquare the expression on the right of the equals sign. Well, if you square the\nexpression on the right, then you’d better square the expression on the left\ntoo. Therefore, \n , and the correct answer is (C). That was\npretty painless by comparison.\n\n\n\nSOLVING SYSTEMS OF EQUATIONS\nSome Digital SAT questions will give you two or more equations involving\ntwo or more variables and ask for the value of an expression or one of the\nvariables. These questions are very similar to the questions containing one\nvariable. The test-writers would like you to spend extra time trying to solve\nfor the value of each variable, but that is not always necessary.\nHere’s an example of this type of question as a fill-in. We’ll look at fill-ins\nin more detail in Chapter 26.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 139,
@@ -8024,9 +8227,35 @@
       "pdf_page": 633,
       "passage": "",
       "prompt": "13. Which of the following is equivalent to \n ?\nA  \nB  \nC  a 2 + ab\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 633 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 633 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 633 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 633 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 633 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 633 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 633 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 633 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8034,7 +8263,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for an equivalent form of an expression. Two of the\nanswers have a factored, so try factoring a first. Rewrite each term as a\ntimes something else:\nThen factor a out of both terms:\nThis matches (A), which is the correct answer. You can check by\ndistributing a in (A) to confirm that it returns the expression to its original\nform.\nDon’t be tempted by (C). It looks plausible because both terms from the\noriginal expression have been multiplied by b. However, you cannot\n\n\nmultiply an expression by a value other than 1. That only works with\nequations because then you multiply both sides by the same value. Choice\n(C) is a trap answer based on not remembering the difference between an\nexpression and an equation. The correct answer is (A).\nMultiplying Binomials\nMultiplying binomials is easy. Just be sure to use FOIL (First, Outer, Inner,\nLast).\nCombine Like Terms First\nWhen manipulating long, complicated algebraic expressions, combine all\nlike terms before doing anything else. In other words, if one of the terms is\n5x and another is –3x, simply combine them into 2x. Then you won’t have\nas many terms to work with. Here’s an example:\n(3x2 + 3x + 4) + (2 – x) – (6 + 2x) =\n3x2 + 3x + 4 + 2 – x – 6 – 2x =\n3x2 + (3x – x –2x) + (4 + 2 – 6) =\n3x2\n\n\nTERMinology\nRemember: A term is a number, variable, or a\nnumber and variable that are combined by\nmultiplication or division. Consider the expression\n6x + 10 – y. In this expression, 6x, 10, and y are all\nterms. 6x + 10, however, is not a term. It is two\nterms added together, which makes it an\nexpression.\nSOLVING QUADRATIC EQUATIONS\nTo solve quadratic equations, remember everything you’ve learned so far:\nlook for direct solutions and either factor or expand when possible.\nHere’s an example.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 146,
@@ -8078,9 +8310,35 @@
       "pdf_page": 638,
       "passage": "",
       "prompt": "15. For the equation 12x2 + 5x – 143 = 0, what is one possible value of x?\nA  \n\n\n\nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 638 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 638 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 638 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 638 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 638 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 638 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 638 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 638 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8088,7 +8346,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for a possible value of x in a quadratic equation. The\nvalues of x are also the solutions to the equation. This quadratic would not\nbe fun to factor, even with the quadratic formula, so use a graphing\ncalculator instead. Enter the left side of the equation into the first entry\nfield, then click on each gray dot along the x-axis and write down the\npoints. The points are (–3.667, 0) and (3.25, 0). Convert each answer choice\ninto its decimal form, and eliminate any answer that is not one of these two\nvalues of x. Choice (A) becomes –3.25. This does not match either solution,\nso eliminate (A). Choice (B) becomes 0.417; eliminate (B). Choice (C)\nbecomes 3.25. This matches one of the solutions, so keep (C). Choice (D)\nbecomes 3.667; eliminate (D). Two of the trap answers have the right value\nbut the wrong sign, so be very careful with positive versus negative\nsolutions. The correct answer is (C).\nDigital SAT Favorites\nThe test-writers play favorites when it comes to quadratic equations. There\nare three equations that they use often. You should memorize these and be\non the lookout for them. Whenever you see a quadratic that contains two\nvariables, it is frequently one of these three.\n(x + y)(x – y) = x2 – y2\n\n\n(x + y)2 = x2 + 2xy + y2\n(x – y)2 = x2 – 2xy + y2\nHere’s an example of how these equations will likely be tested on the\nDigital SAT.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 148,
@@ -8105,9 +8366,35 @@
       "pdf_page": 640,
       "passage": "16. If 2x – 3y = 5,",
       "prompt": "what is the value of 4x2 – 12xy + 9y2?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 640 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 640 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 640 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 640 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 640 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 640 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 640 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 640 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8115,7 +8402,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the value of an expression. Since the expression\nseems kind of random, see if there is a way to get from the given equation\nto the expression.\nIn this case, work with 2x − 3y = 5. If you square the left side of the\nequation, you get\n(2x – 3y)2 = 4x2 – 12xy + 9y2\nThat’s precisely the expression for which you need to find the value. It’s\nalso the third of the equations from the box on the preceding page. Now,\nsince you squared the left side, all you need to do is square the 5 on the\n\n\nright side of the equation to discover that the expression equals 25. The\ncorrect answer is (C).\nDid you notice that this question was just another version of being asked to\nsolve for the value of an expression rather than for a variable? Quadratics\nare one of the test-writers’ favorite ways to do that.\nSolving Quadratics Set to Zero\nBefore factoring most quadratics, you need to set the equation equal to zero.\nWhy? Well, if ab = 0, what do you know about a and b? At least one of\nthem must equal 0, right? That’s the key fact you need in order to solve\nmost quadratics.\nHere’s an example.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 149,
@@ -8185,9 +8475,35 @@
       "pdf_page": 644,
       "passage": "",
       "prompt": "18. What is the product of all the solutions to the equation 3z2 – 12z + 6 =\n0?\nA  \nB  2\nC  4\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 644 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 644 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 644 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 644 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 644 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 644 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 644 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 644 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8195,7 +8511,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the product of the solutions to a quadratic. The\nradicals in the answer choices are a clue that the quadratic may be hard to\nfactor. Simplify the equation first by dividing both sides by 3 to get\nz2 – 4z + 2 = 0\nTo find the solutions using the quadratic formula x = \n , you\nwould do the following:\n\n\n\nSo \n . “Product” means to multiply, so use FOIL to\nmultiply \n  to get \n . The\ncorrect answer is (B).\nCall on the calculator\nDon’t forget that a graphing calculator is a fast way\nto find the solutions to a quadratic. To answer this\nquestion using the built-in graphing calculator,\nenter the left side of the quadratic, find the values\nof the two x-intercepts, and multiply them.\nWow, that was a lot of work! Wouldn’t it be great if there were a shortcut?\nActually, there is! When a quadratic is in the form y = ax2 + bx + c, the\nproduct of the roots is equal to the value of c divided by the value of a. In\nthis case, that’s 6 ÷ 3 = 2! It’s the same answer for a lot less work. (See the\ninset “The Root of the Problems” for this and another handy trick-they’re\nworth memorizing.)\nThe Root of the Problems\nSometimes you’ll be asked to solve for the sum or the\nproduct of the roots of a quadratic equation. You can use the\nquadratic formula and then add or multiply the results, but\nit’s quicker to just memorize these two expressions.\nsum of the roots: \nproduct of the roots: \n\n\n\nNumber of Solutions to a Quadratic Equation\nThere is one more useful thing that can be determined from just a piece of\nthe quadratic formula. The part under the root symbol in the formula is\ncalled the discriminant. The value of the discriminant can tell you the\nnumber of roots the quadratic has.\nThe discriminant, D, of a quadratic in the standard form ax2\n+ bx + c = 0 is b2 – 4ac.\nIf the discriminant is positive, the quadratic has 2 real\nsolutions.\nIf the discriminant equals 0, the quadratic has 1 real\nsolution.\nIf the discriminant is negative, the quadratic has no real\nsolutions.\nYou saw earlier in this chapter how a question might ask about the number\nof solutions to a system of linear equations. When you see a similar\nquestion about a single quadratic, see if you can graph it or use the\ndiscriminant.\nTake a look at a typical question.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 151,
@@ -8398,9 +8717,35 @@
       "pdf_page": 608,
       "passage": "",
       "prompt": "1. For the inequality 3 > 9x – 3, which of the following is a possible\nvalue of x?\nA  0\nB  \nC  3\nD  6",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8408,7 +8753,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 156,
@@ -8478,9 +8826,35 @@
       "pdf_page": 653,
       "passage": "3. The equation \n  expresses the relationship among a, c, d, and z.",
       "prompt": "Which of the following equations expresses z in terms of a, c and d?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 653 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 653 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 653 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 653 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 653 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 653 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 653 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 653 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8488,7 +8862,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 158,
@@ -8505,9 +8882,35 @@
       "pdf_page": 654,
       "passage": "",
       "prompt": "4. A student spends \n  hours each day working on history and science\nassignments. It takes the student \n  of an hour to complete a history\nassignment and \n  of an hour to complete a science assignment",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 654 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 654 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 654 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 654 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 654 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 654 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 654 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 654 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8515,7 +8918,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 159,
@@ -8532,9 +8938,35 @@
       "pdf_page": 608,
       "passage": "",
       "prompt": "5. If x + 6 > 0 and 1 – 2x > –1, which of the following values of x is\nNOT a solution?\nA  –6\nB  –4\nC  0\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8542,7 +8974,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 160,
@@ -8559,9 +8994,35 @@
       "pdf_page": 608,
       "passage": "6. If \n ,",
       "prompt": "what is the value of x?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8569,7 +9030,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 161,
@@ -8639,9 +9103,35 @@
       "pdf_page": 608,
       "passage": "8. A tadpole that has just hatched from an egg weighs t grams. The\nequation y = t(3) w displays the weight y, in grams, of the tadpole w\nweeks after it hatches. If the tadpole reaches a weight of 9.72 grams at\n5 weeks after hatching,",
       "prompt": "what is the value of t?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 608 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 608 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai.",
@@ -8649,7 +9139,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Giải phương trình chứa căn, phương trình hữu tỉ, hệ phương trình bằng phương pháp xếp chồng (Stack and Solve), bất phương trình và hàm bậc hai. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nghiệm ngoại lai (Extraneous Solutions) trong phương trình chứa căn và quên đảo chiều bất đẳng thức khi nhân/chia số âm.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 163,
@@ -8984,9 +9477,35 @@
       "pdf_page": 676,
       "passage": "",
       "prompt": "5. Which of the following is a possible value of x – 3 in the equation\n\n\nA  \nB  5\nC  3 + \nD  25\nWatch Us Crack It\nWatch the step-by-step video explanation of how to\nanswer this question in your Studen",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 676 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 676 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 676 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 676 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 676 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 676 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 676 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 676 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -8994,7 +9513,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for a possible value of (x –3) in an equation with\nfractions and binomials. You could use your skills with quadratics from the\nlast chapter, but it’s much simpler to use PITA! After all, there are numbers\nin the answers and the question asks for a specific value, so it sure looks\nlike a PITA question. This approach will also avoid the issue of extraneous\nsolutions.\nFollow the PITA approach: start by rewriting the answers on your scratch\npaper and labeling them as “x – 3” and then start with one of the middle\nanswer choices. The value in (C) looks complicated, so start with (B), 5.\nWhen x – 3 = 5, the equation becomes\n or 5 = 1\n\n\nThis is not true, so eliminate (B). Plugging in 25 would make the fraction\ntoo small, so ballpark out (D). Try the next simplest answer, (A). When x –\n3 = \n , the equation becomes\nMultiply both sides by \n  to get 5 = 5, or use a calculator to find out that\nthe two sides are equal. This makes the equation accurate, so \n  is a\npossible value of x – 3. The correct answer is (A).\nPLUGGING IN YOUR OWN NUMBERS\nPlugging In the Answers enables you to find the answer to questions whose\nanswer choices are all numbers. What about questions that have answer\nchoices containing variables? On these questions, you will usually be able\nto find the answer by plugging in your own numbers.\nPlugging In is easy. It has three steps:\n1. Pick numbers for the variables in the\nquestion.\n2. Use your numbers to find an answer to the questions.\nHighlight your answer.\n3. Plug your number(s) for the variable(s) into the answer\nchoices and eliminate choices that don’t equal the\nanswer you found in Step 2.\nThe Basics of Plugging In Your Own Numbers\nThis sort of Plugging In is simple to understand. Here’s an example.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100)."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 170,
@@ -9011,9 +9533,35 @@
       "pdf_page": 679,
       "passage": "",
       "prompt": "6. Which of the following is equivalent to \n ?\nA  \nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 679 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 679 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 679 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 679 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 679 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 679 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 679 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 679 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9021,7 +9569,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for an equivalent form of an expression. Rather than do\ncomplicated algebra, try plugging in. First, pick a number for y. Pick\nsomething easy to work with, like 2. On your scratch paper, write y = 2 so\nyou won’t forget. Then plug in 2 everywhere there’s a y in the expression to\nget \n , which becomes \n , then \n , and then \n .\nEither find a common denominator and subtract the fractions by hand to get\n or use a calculator to get the decimal equivalent of –0.06. In\neither form, this is your target value. Write it on the scratch paper and circle\nit.\n\n\nNext, plug y = 2 into the answer choices and eliminate ones that do not\nequal the target value. Rewrite the answers one at a time with 2 in place of\ny.\nA) \nNot the target; eliminate!\nB) \nMatches the target; keep but check the rest just in case.\nC) \nNot the target; eliminate!\nD) \nNot the target; eliminate!\nOnly (B) matches the target value, so it’s the correct answer.\nHere’s another example.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100)."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 171,
@@ -9038,9 +9589,35 @@
       "pdf_page": 680,
       "passage": "",
       "prompt": "7. During a special sale at a furniture store, Erica bought a floor lamp at\na 10% discount. She paid a total of t dollars, which included the\ndiscounted price of the floor lamp and a 6% sales tax on t",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 680 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 680 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 680 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 680 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 680 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 680 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 680 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 680 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9048,7 +9625,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for an expression to represent the situation. This could be\na pretty tricky algebra question, but if you read the question carefully and\nplug in easy numbers, it will be a breeze.\nStart at the beginning. When Erica bought that floor lamp on sale, what did\nyou really wish you knew? It would be very helpful to start this problem\nknowing the original price of the floor lamp. So, start plugging in there.\nPlug in a number that you know how to take a percentage of, like 100.\nWrite down “original = 100” and move on to the next step of the problem.\nErica got a 10% discount, so take 10% of the original price. That means she\ngot a $10 discount, and the discounted price of her floor lamp was $90.\nWrite that down and move on to the sales tax. If you read carefully, it is\nclear that the sales tax is 6% of the discounted price. So, you need to take\n6% of the $90 discounted price, or $5.40. To get her total, add the $5.40 of\n\n\ntax to the $90 for the discounted floor lamp, and you get $95.40. This is\nwhere the careful reading comes in. The variable t in this question is\nsupposed to be the total amount she paid, so make sure that you label this “t\n= $95.40.”\nNext, read the last sentence of the question again to be sure you know\nwhich of the answers is your target answer. The question asks for the\noriginal price of the floor lamp, so circle the number you plugged in for the\noriginal price. Your target answer is 100.\nOn to the answer choices! When you put $95.40 in for t in (A), you get\n99.375. This is not your target answer, so you can eliminate (A). Choice (B)\ngives you 91.0116, so that will not work either. Plugging $95.40 into (C)\nyields the target of 100, so hang on to it while you check (D) just in case.\nWhen you plug $95.40 into (D), you get 91.584. Since that does not match\nyour target, you can eliminate (D). The correct answer is (C).\nWhich Numbers?\nAlthough you can plug in any number, you can make your life much easier\nby plugging in “good” numbers-numbers that are simple to work with or\nthat make the problem easier to manipulate. Picking a small number, such\nas 2, will usually make finding the answer easier. If the question asks for a\npercentage, plug in 100. If the question has to do with minutes, try 30 or\n120.\n\n\nBe Good\n“Good” numbers make a problem less confusing\nby simplifying the arithmetic. This is your chance to\nmake the Digital SAT easier for you.\nExcept in special cases, you should avoid plugging in 0 and 1; these\nnumbers have weird properties. Using them may allow you to eliminate\nonly one or two choices at a time. You should also avoid plugging in any\nnumber that appears in the question or in any of the answer choices. Using\nthose numbers could make more than one answer match your target. If more\nthan one answer choice matches your target, plug in a new number and\ncheck those answer choices. You may have to plug in more than once to\neliminate all three incorrect answers.\nMany times you’ll find that there is an advantage to picking a particular\nnumber, even a very large one, because it makes solving the problem more\nstraightforward.\nHere’s an example.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100)."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 172,
@@ -9065,9 +9645,35 @@
       "pdf_page": 683,
       "passage": "",
       "prompt": "8. If 60 equally priced downloads cost x dollars, then how much do 9\ndownloads cost?\nA  \n\n\n\nB  \nC  60x + 9\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 683 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 683 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 683 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 683 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 683 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 683 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 683 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 683 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9075,7 +9681,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the cost of 9 downloads. Since the question is asking\nyou to arrive at a number (how much 9 downloads cost) in terms of variable\nx, try plugging in. Should you plug in 2 for x? You could, but plugging in\n120 would make the math easier. After all, if 60 downloads cost a total of\n$120, then each download costs $2. Write x = 120 on your scratch paper.\nIf each download costs $2, then 9 downloads cost $18. Write an 18 and\ncircle it. You are looking for the answer choice that works out to 18 when\nyou plug in $120 for x. Try each choice:\nA) \nB) \nC) 60(120) + 9 ≠ 18\nD) \n  = 18\nThat last one matches the target answer, so the correct answer is (D).\nLet’s try another example.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100)."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 173,
@@ -9092,9 +9701,35 @@
       "pdf_page": 685,
       "passage": "",
       "prompt": "9. A watch loses x minutes every y hours. At this rate, how many hours\nwill the watch lose in one week?\nA  7xy\nB  \nC  \nD  \nWatch Us Crack It\nWatch the step-by-step video explanation of how to\nanswer t",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 685 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 685 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 685 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 685 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 685 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 685 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 685 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 685 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9102,7 +9737,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the number of hours lost in one week and gives\ninformation about minutes. This is an extremely difficult question for\nstudents who try to solve it using math-class algebra. You’ll be able to find\nthe answer easily, though, if you plug in carefully.\nWhat numbers should you plug in? As always, you can plug in anything.\nHowever, if you think just a little bit before choosing the numbers, you can\nmake the question easier to understand. There are three units of time-\n\n\nminutes, hours, and weeks-and that’s a big part of the reason this question\nis hard to understand. If you choose units of time that are easy to think\nabout, you’ll make the question easier to handle.\nStart by choosing a value for x, which represents the number of minutes that\nthe watch loses. You might be tempted to choose x = 60 and that would\nmake the math pretty easy. However, it’s usually not a good idea to choose\na conversion factor such as 60, the conversion factor between minutes and\nhours, for plugging in. When a question deals with time, 30 is usually a\nsafer choice to avoid having multiple answers work the first time you plug\nin. So, write down x = 30.\nNext, you need a number for y, which represents the number of hours.\nAgain, you might be tempted to use y = 24, but that’s the conversion factor\nbetween hours and days. Therefore, y = 12 is a safer choice. Write down y =\n12.\nNow, it’s time to solve the problem to come up with a target. If the watch\nloses 30 minutes every 12 hours, then it loses 60 minutes every 24 hours.\nPut another way, the watch loses an hour each day. In one week, the watch\nwill lose 7 hours. That’s your target, so be sure to circle it.\nNow, you just need to check the answer choices to see which one gives you\n7 when x = 30 and y = 12.\nA) 7xy = 7(30)(12) = Something too big! Cross it off.\nB) \n  Also wrong.\nC) \n . Cross it off.\nD) \n  Choose it!\n\n\nThe correct answer is (D).\nMEANING IN CONTEXT\nSome questions, instead of asking you to come up with an equation, just\nwant you to recognize what a part of the equation stands for. These\nquestions will look like algebra, with variables and equations, but they’re\noften more about reading carefully, working in bite-sized pieces, and using\nyour pencil.\nFirst things first, though, you want to think about your POOD. Do these\nquestions make sense to you, or are they a little confusing? Do you usually\nget them right quickly, or do they take up too much time? You can always\nuse the",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100)."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 174,
@@ -9278,9 +9916,35 @@
       "pdf_page": 664,
       "passage": "",
       "prompt": "1. The length of a certain rectangle is twice the width. If the area of the\nrectangle is 128, what is the length of the rectangle?\nA  4\nB  8\nC  16\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Medium",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9288,7 +9952,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 178,
@@ -9358,9 +10025,35 @@
       "pdf_page": 664,
       "passage": "3. If \n ,",
       "prompt": "what is the value of x?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 664 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 664 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Medium",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9368,7 +10061,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 180,
@@ -9438,9 +10134,35 @@
       "pdf_page": 694,
       "passage": "",
       "prompt": "5. If Alex can fold 12 napkins in x minutes, how many napkins can he\nfold in y hours?\n\n\nA  \nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 694 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 694 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 694 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 694 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 694 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 694 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 694 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 694 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Medium",
       "princeton_strategy": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100).",
@@ -9448,7 +10170,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Phương pháp Plugging In the Answers (PITA) thử đáp án C trước và Plugging In Your Own Numbers thử các số thân thiện (2, 5, 10, 100). Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy thử các số nguy hiểm (0, 1) khi Plugging In khiến nhiều phương án cùng ra kết quả giống nhau.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 182,
@@ -10260,9 +10985,35 @@
       "pdf_page": 724,
       "passage": "",
       "prompt": "11. Which of the following is the graph of a line perpendicular to the line\ndefined by the equation 2x + 5y = 10?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 724 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 724 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 724 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 724 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 724 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 724 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 724 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 724 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song.",
@@ -10270,7 +11021,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for a line perpendicular to the line 2x + 5y = 10.\nTherefore, you need to find the slope of the line and then take the negative\nreciprocal to find the slope of the perpendicular line. You can convert the\nequation into the y = mx + b format in order to find the slope, or simply\nremember that when an equation is presented in the form Ax + By = C, the\n\n\nslope is equal to \n . So the slope of this line is \n , and the slope of a\nperpendicular line would be \n .\nLook at the answer choices for one with a positive (upward) slope. Choices\n(B) and (C) slope downward, so eliminate them. Next, use points in the\ngraph to find the slope of each answer. Eliminate (A); it has points at (1, 0)\nand (2, 5), for a slope of 5-too steep. The only remaining choice is (D), so\nthe correct answer is (D).\nTWO EQUATIONS WITH INFINITELY MANY\nSOLUTIONS\nIn the previous chapters on algebra, we discussed equations with one or\nmultiple solutions. Now imagine an equation in which any value of x would\ncreate a viable solution to the equation.\nx + 3 = x + 3\nIn this case, it is fairly obvious that any number you choose to put in for x\nwill create a true equation. But what does it mean when two lines have\ninfinitely many solutions? Let’s look at an example.\nTo Infinity…and Beyond!\nWhen given two equations with infinitely many\nsolutions, find a way to make them equal. The\nequations represent the same line.",
       "strategic_tip": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 198,
@@ -10552,9 +11306,35 @@
       "pdf_page": 741,
       "passage": "",
       "prompt": "19. What is the radius of a circle graphed in the xy-plane and given by the\nequation 3x2 + 15x + 3y2 – 3y = 28.5?\nA  3\nB  4\nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 741 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 741 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 741 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 741 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 741 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 741 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 741 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 741 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song.",
@@ -10562,7 +11342,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the radius of a circle given an equation for its graph.\nThe equation is not given in standard form, so you cannot simply look at the\nequation and determine the radius. One approach is to graph the equation.\nUsing the built-in calculator, enter the equation as given; the calculator will\ngraph the circle correctly even though the equation isn’t in standard form.\nClick in the entry field or on the circle to see several gray dots.\n\n\nClick the dots at the maximum and minimum y-values to find the two ends\nof the diameter. The maximum y-value is at (–2.5, 4.5), and the minimum y-\nvalue is at (–2.5, –3.5). Because these points have the same x-coordinate,\nthe distance between them is the diameter of the circle. Find the difference\nto get a diameter of 4.5 – (–3.5) = 8. The radius of a circle is half the\ndiameter, so the radius is 4.\nThe other way to solve for the radius is to convert the equation to standard\nform. The equation in standard form of a circle in the xy-plane is\n(x – h)2 + (y – k)2 = r2\nwhere (h, k) is the center of the circle and r is the radius. The equation given\nin the question is not in standard form. To put it into standard form,\ncomplete the squares. Start by dividing the entire equation by 3 to remove\nthe coefficients on the x2 and y2 terms. This leaves\n\n\nx2 + 5x + y2 – y = 9.5\nNext, take half the coefficient on the x term, or 2.5, square it to get 6.25,\nand add 6.25 to both sides. Now the equation is\nx2 + 5x + 6.25 + y2 – y = 15.75\nDo the same with the coefficient on the y term to get\nx2 + 5x + 6.25 + y2 – y + 0.25 = 16\nThe standard form equation for this circle is thus\n(x + 2.5)2 + (y – 0.5)2 = 16\nThe question didn’t ask for the center of the circle, so focus on the radius. If\nr2 = 16, then r = 4.\nUsing a graphing calculator or completing the square, the correct answer is\n(B).\nGot all of that? Now test your knowledge of functions and graphing with\nthe following drills.",
       "strategic_tip": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 204,
@@ -10951,9 +11734,35 @@
       "pdf_page": 701,
       "passage": "",
       "prompt": "9. The graph of line l in the xy-plane passes through the points (2, 5) and\n(4, 11). The graph of line m has a slope of –2 and an x-intercept of 2.\nIf point (x, y) is the point of intersection of line",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 701 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 701 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 701 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 701 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 701 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 701 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 701 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 701 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song.",
@@ -10961,7 +11770,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Khai thác tối đa máy tính Desmos vẽ đồ thị hàm số, tìm đỉnh parabol, giao điểm, phương trình đường tròn và đường thẳng vuông góc/song song. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa hoành độ x và tung độ y của đỉnh parabol, nhầm lẫn dấu tâm đường tròn (x - h)^2 + (y - k)^2 = r^2."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa hoành độ x và tung độ y của đỉnh parabol, nhầm lẫn dấu tâm đường tròn (x - h)^2 + (y - k)^2 = r^2.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 213,
@@ -11826,9 +12638,35 @@
       "pdf_page": 792,
       "passage": "",
       "prompt": "16. A bag contains 7 blue marbles and 14 marbles that are not blue. If one\nmarble is drawn at random from the bag, what is the probability that\nthe marble is blue?\nA  \nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 792 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 792 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 792 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 792 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 792 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 792 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 792 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 792 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
@@ -11836,7 +12674,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the probability that a selected marble is blue. To make\nthe probability, find the number of blue marbles and the total number of\nmarbles. Here, there are 21 marbles in the bag, 7 of which are blue. The\nprobability that a marble chosen at random would be blue is therefore \n ,\nor \n . The correct answer is (A).\nLet’s look at a probability question based on a chart. Again, getting to the\ncorrect answer involves reading the chart carefully to find the right numbers\nto use.",
       "strategic_tip": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 230,
@@ -11880,9 +12721,35 @@
       "pdf_page": 795,
       "passage": "",
       "prompt": "18. A study about changes in blood type phenotypes after bone marrow\ntransplants recorded the blood types of 300 people before they\nunderwent a bone marrow transplant. How many more people in the\nstud",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 795 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 795 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 795 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 795 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 795 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 795 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 795 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 795 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
@@ -11890,7 +12757,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the difference between two values based on a graph.\nRead the graph carefully and look up the necessary values. Find the bar on\nthe graph for blood type B–, then look at the vertical axis to find the\nnumber of people with that blood type. The bar goes up to the line at 30, so\n30 people have blood type B–. Do the same thing for A+ to see that 10\npeople have blood type A+. Translate how many more as subtraction to get\n30 – 10 = 20. The correct answer is 20.\nYou may also be asked to graph the data presented in a table. Your\nknowledge of positive and negative relationships will help-you can\neliminate things with the wrong relationship.",
       "strategic_tip": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 232,
@@ -11907,9 +12777,35 @@
       "pdf_page": 796,
       "passage": "",
       "prompt": "Temperature in °C (t) Vapor Pressure in kPa (p)\n10 4\n20 9\n30 37\n40 66\n50 100\n19. A student conducting experiments in class noticed that the\ntemperature of a given liquid affected the vapor pressure of",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 796 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 796 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 796 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 796 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 796 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 796 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 796 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 796 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
@@ -11917,7 +12813,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the graph that shows the relationship between\ntemperature and vapor pressure. Notice that the vapor pressure increases as\nthe temperature increases. The line or curve of best fit will go up as you\nfollow the graph from left to right, so eliminate (B) and (D). To determine if\nthe correct graph is (A) or (C), try roughly plotting the data points, and then\nlook at your graph. Notice that the vapor pressure does not increase by the\nsame number for each 10-degree temperature increase. This is an\nexponential increase, not a linear increase. Therefore, the graph will be\ncurved. Eliminate (C). The correct answer is (A).",
       "strategic_tip": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 233,
@@ -12384,7 +13283,7 @@
       "topic": "Toán Nâng Cao & Thống Kê",
       "pdf_page": 802,
       "passage": "",
-      "prompt": "10. On Tuesday, a watchmaker made 4 more watches than he made on\nMonday. If he made 16% more watches on Tuesday than on Monday,\nhow many watches did he make on Tuesday?\nA  20\nB  21\nC  25\nD  29\nANSWERS",
+      "prompt": "10. On Tuesday, a watchmaker made 4 more watches than he made on\nMonday. If he made 16% more watches on Tuesday than on Monday,\nhow many watches did he make on Tuesday?\nA  20\nB  21\nC  25\nD  29",
       "options": [
         {
           "id": "A",
@@ -12403,25 +13302,29 @@
         },
         {
           "id": "D",
-          "text": "29 ANSWERS TO FRACTIONS, DECIMALS, AND PERCENTS EXERCISE 1. , 0.5, 50% 2. , 3.0, 300%",
+          "text": "29",
           "key": "D"
         }
       ],
-      "options_raw": {
-        "A": "20",
-        "B": "21",
-        "C": "25",
-        "D": "29 ANSWERS TO FRACTIONS, DECIMALS, AND PERCENTS EXERCISE 1. , 0.5, 50% 2. , 3.0, 300%"
-      },
+      "options_raw": [
+        "A. 20",
+        "B. 21",
+        "C. 25",
+        "D. 29"
+      ],
       "is_grid_in": false,
-      "correct_answer": "25",
+      "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện.",
       "tier1_hint": "Đọc kỹ đề bài của bài tập thực hành Chương 24. Xác định từ khóa quan trọng và dạng bài để lựa chọn chiến thuật giải phù hợp.",
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
-      "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
+      "tier3_hint": "Đáp án đúng là **[D] (29)**.\n\nGiải thích: Gọi số đồng hồ làm ngày Thứ Hai là x. Thứ Ba làm nhiều hơn 16% và nhiều hơn 4 cái nên 0.16x = 4 => x = 25 (Thứ Hai). Số đồng hồ làm ngày Thứ Ba là 25 + 4 = **29** (hoặc thử ngược từ đáp án D: 29 - 4 = 25, 29/25 = 1.16, đúng tăng 16%).",
       "strategic_tip": "Tỉ lệ thuận, phần trăm tăng giảm liên tiếp, trung bình cộng, trung vị, phương sai/độ lệch chuẩn và xác suất có điều kiện. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy cộng dồn phần trăm (tăng 20% rồi giảm 20% KHÔNG trở về 100%) và nhầm mẫu số trong xác suất có điều kiện."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy cộng dồn phần trăm (tăng 20% rồi giảm 20% KHÔNG trở về 100%) và nhầm mẫu số trong xác suất có điều kiện.",
+      "acceptable_answers": [
+        "D"
+      ],
+      "level3_solution": "Đáp án đúng là **[D] (29)**.\n\nGiải thích: Gọi số đồng hồ làm ngày Thứ Hai là x. Thứ Ba làm nhiều hơn 16% và nhiều hơn 4 cái nên 0.16x = 4 => x = 25 (Thứ Hai). Số đồng hồ làm ngày Thứ Ba là 25 + 4 = **29** (hoặc thử ngược từ đáp án D: 29 - 4 = 25, 29/25 = 1.16, đúng tăng 16%)."
     },
     {
       "id": 243,
@@ -12438,9 +13341,35 @@
       "pdf_page": 813,
       "passage": "",
       "prompt": "1. In triangle ABC, angle B = 60° and AC is perpendicular to BC. If AB =\nx, what is the area of triangle ABC, in terms of x?\nA  \nB  \nC  \nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 813 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 813 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 813 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 813 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 813 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 813 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 813 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 813 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Medium",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12448,7 +13377,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the area of the triangle. Follow the steps outlined on\nthe previous page. Start by drawing the figure. If AC is perpendicular to BC,\nthen triangle ABC is a right triangle with the right angle at point C:\nThe next step is to label what you know. Angle B = 60° can go right into the\nfigure. Because AB = x, you can plug in for x; make x = 4. Label this\ninformation in the figure:\nNext, figure out what other information you know. Because there are 180°\nin a triangle, angle A = 180 – 90 – 60 = 30°. This is a 30°-60°-90° special\nright triangle, which you are given information about in the reference sheet.\nBased on the figure given in the box, the hypotenuse is equal to 2x. (Note\nthat this is a different x from the one you plugged in for; the test-writers are\ntrying to confuse you.) So, if the hypotenuse is 4, \n ; this is the side\nopposite the 30° angle, BC. The remaining side, AC, is \n , which is \n .\nLabel this information in your figure:\n\n\nNow write down the formula you need. The question is asking for the area,\nso use the area of a triangle formula from the reference sheet: \n . Fill\nin what you know. Because this is a right triangle, you can use the two legs\nof the triangle as the base and the height. Make b = \n  and h = 2 in the\nequation and solve: \n . This is your target; circle it. Now\nplug in x = 4 (that’s the x from the question, NOT the x from the\ninformation in the reference sheet!) into each answer choice and eliminate\nwhat doesn’t equal \n . Only (A) works, so the correct answer is (A).\nNow that we’ve covered how to approach geometry questions, let’s look\nmore closely at some of the geometry concepts you’ll need for these\nquestions.\nLINES AND ANGLES\nHere are the basic rules you need to know for questions about lines and\nangles on the Digital SAT.\n1. A circle contains 360 degrees.\n\n\nEvery circle contains 360 degrees. Each degree is \n  of the total\ndistance around the outside of the circle. It doesn’t matter whether the\ncircle is large or small; it still has exactly 360 degrees.\n2. When you think about angles, remember circles.\nAn angle is formed when two line segments extend from a common\npoint. If you think of the point as the center of a circle, the measure of\nthe angle is the number of degrees enclosed by the lines when they\npass through the edge of the circle. Once again, the size of the circle\ndoesn’t matter; neither does the length of the lines. Refer to the\nfollowing figure.\n3. A line is a 180° angle.\nYou probably don’t think of a line as an angle, but it is one. Think of it\nas a flat angle. The following drawings should help:\n\n\n4. When two lines intersect, four angles are formed.\nThe following figure should make this clear. The four angles are\nindicated by letters.\n5. When two lines intersect, the angles opposite each other will have\nthe same measures.\nSuch angles are called vertical angles. In the following figure, angles\na and c are equal; so are angles b and d.\na + b + c + d = 360°\na = c, b = d\nThe measures of these four angles add up to 360°. (Remember the circle.)\n\n\na + b + c + d = 360°\nIt doesn’t matter how many lines you intersect through a single point. The\ntotal measure of all the angles formed will still be 360°.\na + b + c + d + e + f + g + h = 360°\na = e, b = f , c = g, d = h\n6. If two lines are perpendicular to each other, each of the four\nangles formed is 90°.\nA 90° angle is called a right angle.\nPerpendicular:\nMeeting at right (90°) angles\n\n\nAngles a, b, c, and d all equal 90°.\nThe little box at the intersection of the two lines is the symbol for a right\nangle. If the lines are not perpendicular to each other, then none of the\nangles will be right angles. Don’t assume that an angle is a right angle\nunless you are specifically told that it is a right angle, either in the question\nor with the right angle symbol.\nFlip and Negate\nIf two lines are perpendicular, then their slopes are\nnegative reciprocals; i.e., if l1 has a slope of 2 and\nl2 is perpendicular to l1, then l2 must have a slope\nof \n .\n7. When two parallel lines are cut by a third line, all of the small\nangles are equal, all of the big angles are equal, and the sum of\nany big angle and any small angle is 180°.\nParallel lines are two lines that never intersect, and the rules\nabout parallel lines are usually taught in school with lots of big\nwords. But we like to avoid big words whenever possible.\nSimply put, when a line cuts through two parallel lines, two\n\n\nkinds of angles are created: big angles and small angles. You\ncan tell which angles are big and which are small just by\nlooking at them. All the big angles look equal, and they are.\nThe same is true of the small angles. Lastly, any big angle plus\nany small angle always equals 180°. (The test-writers like rules\nabout angles that add up to 180° or 360°.)\nParallel Lines\nParallel lines have the same slope.\nIn any geometry question, never assume that two lines are parallel\nunless the question or figure specifically tells you so. The two lines in\nthe following figure are parallel. Angle a is a big angle, and it has the\nsame measure as angles c, e, and g, which are also big angles. Angle b\nis a small angle, and it has the same measure as angles d, f, and h,\nwhich are also small angles.\nl2 is parallel to l3\na = c = e = g\nb = d = f = h\nYou should be able to see that the degree measures of angles a, b, c,\nand d add up to 360°. So do those of angles e, f, g, and h. If you have\n\n\ntrouble seeing it, draw a circle around the angles. What is the degree\nmeasure of a circle? Also, the sum of any small angle (such as d) and\nany big angle (such as g) is 180°.\nLet’s see how these concepts might be tested on the Digital SAT.\nNote: Figure not drawn to scale.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 244,
@@ -12518,9 +13450,35 @@
       "pdf_page": 826,
       "passage": "3. In triangle ABC, angle B is a right angle, AB = 4, and \n . If the\nperimeter of the triangle can be written in the form \n , and a\nis a constant,",
       "prompt": "what is the value of a?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 826 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 826 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 826 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 826 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 826 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 826 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 826 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 826 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Medium",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12528,7 +13486,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the value of a constant given information about a\ntriangle. Use the Geometry Basic Approach. Start by drawing a right\ntriangle on your scratch paper and put the right angle symbol at B. Next,\nlabel the figure with information from the question. Label side AB as 4 and\nside AC as \n . Notice that side AC is opposite the right angle, so it is the\nhypotenuse. The drawing should look something like this:\nTo find the length of the third side, use the Pythagorean Theorem: a2 + b2 =\nc2. Plug in the known values to get \n . Square the numbers to\nget 16 + b2 = 32, then subtract 16 from both sides of the equation to get b2 =\n\n\n16. Take the square root of both sides of the equation to get b = 4. Label\nside BC as 4. This happens to be an isosceles right triangle, which is one of\nthe triangles on the reference sheet. If you catch that, you might be able to\nfind the length of the third side faster, but using the Pythagorean Theorem\nworks well, too.\nThe perimeter of a geometric shape is the sum of the lengths of the sides, so\n, or \n . Set this equal to the different form of the\nperimeter given in the question to get \n . Distribute on the\nright side of the equation to get \n . Subtract \n  from both\nsides of the equation to get 8 = 4a. Divide both sides of the equation by 4 to\nget 2 = a. The correct answer is 2.\nTRIGONOMETRY\nSOHCAHTOA\nTrigonometry will appear on the Digital SAT Math section. But fear not!\nMany trigonometry questions you will see mostly require you to know the\nbasic definitions of the three main trigonometric functions. SOHCAHTOA\nis a way to remember the three functions.\n\n\nCheck out this next example.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 246,
@@ -12598,9 +13559,35 @@
       "pdf_page": 830,
       "passage": "",
       "prompt": "5. In triangle ABC, AC is perpendicular to BC and cos(B) = \n . What is\nthe value of tan(B)?\nA  \nB  \nC  \n\n\n\nD",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 830 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 830 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 830 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 830 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 830 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 830 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 830 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 830 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Medium",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12608,7 +13595,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the value of the tangent of an angle. Use the\nGeometry Basic Approach: start by drawing triangle ABC.\nNext, label what you can. You don’t know the actual side lengths, but\nbecause cos (B) = \n , you do know the relationship between the side\nadjacent to angle B and the hypotenuse. You can plug in for this\nrelationship: make BC (the side adjacent to the angle) 12 and AB (the\nhypotenuse) 13:\nYou need to find tan (B), which means you need \n . You already\nknow the adjacent side is 12, but you still need the side opposite, AC. Use\nthe Pythagorean Theorem to find the missing side:\na2 + b2 = c2\n\n\n122 + b2 = 132\n144 + b2 = 169\n                b2 = 25\n                b = 5\nTherefore, AC = 5, and tan (B) = \n , so the correct answer is (B).\nYour Friend the Rectangle\nBe on the lookout for questions in which the\napplication of the Pythagorean Theorem is not\nobvious. For example, every rectangle contains\ntwo right triangles. That means that if you know the\nlength and width of the rectangle, you also know\nthe length of the diagonal, which is the hypotenuse\nof both triangles.\nSpecial Right Triangles\nBoth of the previous questions you worked also used special right triangles.\nWhile in the last question we used the Pythagorean Theorem to find the\nmissing side, if you memorize these special triangles, you can avoid using\nthe Pythagorean Theorem in a lot of cases.\nWhen it comes to geometry questions involving right triangles, the Digital\nSAT is often fairly predictable, as questions tend to focus on certain\nrelationships. In these questions, the triangles have particular ratios. There\nare two different types of special right triangles. The first involves the ratio\nof sides, and the second involves the ratio of angles.\nThe most common special right triangles with side ratios are known as\nPythagorean triples. Here are the test-writers’ favorites:\n\n\nIf you memorize these two sets of Pythagorean triples (3-4-5 and 5-12-13),\nyou’ll often be able to find the answer without using the Pythagorean\nTheorem. If you’re given a right triangle with a side of 3 and a hypotenuse\nof 5, you know right away that the other side has to be 4. Likewise, if you\nsee a right triangle with sides of 5 and 12, you know the hypotenuse must\nbe 13.\nRelax; It’s Just a Ratio\nA 3-4-5 triangle may be hiding, disguised as 6-8-10\nor 18-24-30. It’s all the same ratio, though, so be\non the lookout.\nThe test-writers also like to use right triangles with sides that are simply\nmultiples of the common Pythagorean triples. For example, you might see a\n6-8-10 or a 10-24-26 triangle. These sides are simply the sides of the 3-4-5\nand 5-12-13 triangles multiplied by 2.\nThere are two types of special right triangles that have a specific ratio of\nangles. They are the 30°-60°-90° triangle and the 45°-45°-90° triangle.\nThe sides of these triangles always have the same fixed ratio to each other.\nThe ratios are as follows:\n\n\n\nDon’t Forget the Reference Sheet!\nThe relationships of the sides of special right\ntriangles can be found in the reference sheet in the\ntesting app, so you don’t necessarily need to\nmemorize them. However, you should be able to\nrecognize them.\nLet’s talk about a 45°-45°-90° triangle first. Did you notice that this is also\nan isosceles right triangle? The legs will always be the same length. And the\nhypotenuse will always be the length of one leg times \n . Its ratio of side\nto side to hypotenuse is always 1:1: \n . For example, if you have a\n45°-45°-90° triangle with a leg length of 3, then the second leg length will\nalso be 3 and the hypotenuse will be \n .\nNow let’s talk about a 30°-60°-90° triangle. The ratio of shorter leg to\nlonger leg to hypotenuse is always 1: \n :2. For example, if the shorter leg\nof a 30°-60°-90° triangle is 5, then the longer leg would be \n  and the\nhypotenuse would be 10.\nSimilar and Congruent Triangles\nSimilar triangles have the same shape, but they are not necessarily the same\nsize. Having the same shape means that the angles of the triangles are\nidentical and that the corresponding sides have the same ratio. Look at the\nfollowing two similar triangles:\n\n\nThese two triangles both have the same set of angles, but they aren’t the\nsame size. Whenever this is true, the sides of one triangle are proportional\nto those of the other. Notice that sides NO and ST are both opposite the\nangle that is a°. These are called corresponding sides, because they\ncorrespond to the same angle. So the lengths of \n  and \n  are\nproportional to each other. In order to figure out the lengths of the other\nsides, set up a proportion: \n . Now fill in the information that you\nknow: \n . Cross-multiply and you find that x = 21. You could also\nfigure out the length of y: \n . Therefore, \n , and y = 27.\nWhenever you have to deal with sides of similar triangles, just set up a\nproportion.\nOnce in a while, a Digital SAT question will ask about what information is\nnecessary in determining that two triangles are similar. These questions\nusually focus on angles, but it’s important to know how both angles and\nsides can play a role. For two triangles to be similar, you need one of these\nrelationships:\n\n\nTwo triangles are similar when at least one of the following\nis true:\nAll three angles of the triangles are congruent (AAA).\nPairs of sides of the triangles are in proportion, and the\nangle in between those sides is congruent (SAS).\nAll three sides of one triangle are in proportion to the\ncorresponding three sides of the other triangle (SSS).\nIn the previous example, there was enough information about triangles\nMNO and RST to use the AAA rule but not the SAS rule or the SSS rule.\nYou might also be asked about the information needed to prove that two\ntriangles are congruent. Here are the rules for that:\nTwo triangles are congruent when at least one of the\nfollowing is true:\nAll three sides are equal (SSS).\nTwo pairs of angles and the side between them are\nequal (ASA).\nTwo pairs of sides and the angle between them are\nequal (SAS).\nTwo pairs of angles and a side that isn’t between them\nare equal (AAS).\n\n\nSimilar or Congruent?\nAll congruent triangles are similar.\nNot all similar triangles are congruent.\nAAA proves that triangles are similar but not\nnecessarily congruent.\nThat’s a lot, isn’t it? The good news is that these topics aren’t tested very\noften, so if they aren’t in your POOD, you’ll be okay. Here’s a question that\nwill help you review these concepts.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 248,
@@ -12678,9 +13668,35 @@
       "pdf_page": 838,
       "passage": "",
       "prompt": "7. In the figure above, triangle ABC is similar to triangle XYZ. What is\nthe value of cos(A)?\n\n\nA  \nB  \nC  \nD  2",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 838 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 838 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 838 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 838 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 838 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 838 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 838 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 838 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12688,7 +13704,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the value of cos (A) but gives measurements on\ntriangle XYZ. Because the two triangles are similar, the value of\ncorresponding trigonometric functions will be equal. Therefore, cos (A) =\ncos (X). The value of cos X is \n  or \n . You could use the\nPythagorean Theorem to find XY, but it’s easier to use the special right\ntriangle discussed earlier. Because the hypotenuse is twice one of the legs,\nyou know this is a 30°-60°-90° triangle. YZ is the shortest side (x), so XY is\n or \n . Therefore, cos (X) = \n , which reduces to \n . Because cos\n(X) = cos (A), cos (A) also equals \n . The correct answer is (B).\nCIRCLES\nHere are the rules you’ll need in order to tackle circle questions on the\nDigital SAT.\n\n\n1. The circumference of a circle is 2πr or πd, where r is the radius of\nthe circle and d is the diameter.\nThis information is in the reference sheet, so don’t stress over\nmemorizing these formulas. You will always be able to open the\nreference sheet in the testing app if you forget them. Just keep in mind\nthat the diameter is always twice the length of the radius (and that the\nradius is half the diameter).\ncircumference = 2 × π × 5 = 10π circumference = 10π\nA Few Formulas\nArea = πr 2\nCircumference = 2πr or πd\nDiameter = 2r\nIn math class you probably learned that π = 3.14 (or even 3.14159).\nOn the Digital SAT, π = 3+ (a little more than 3) is a good enough\napproximation. Even with a calculator, using π = 3 will give you all\nthe information you need to solve difficult Digital SAT multiple-\nchoice geometry questions.\n\n\ncircumference = about 30\nLeave That π Alone!\nMost of the time, you won’t multiply π out in circle\nquestions. Because the answer choices will usually\nbe in terms of π (6π instead of 18.849…), you can\nsave yourself some trouble by leaving your work in\nterms of π.\n2. The area of a circle is πr2, where r is the radius of the circle.\narea = π(4)2 = 16π\n3. A tangent is a line that touches a circle at exactly one point. A\nradius drawn from that tangent point forms a 90° angle with the\ntangent.\n\n\nCircles Have Names?\nIf a question refers to Circle R, it means that the\ncenter of the circle is point R.\nLet’s see how these rules can show up on the Digital SAT.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 250,
@@ -12758,9 +13777,35 @@
       "pdf_page": 845,
       "passage": "",
       "prompt": "10. Points A and B lie on circle O (not shown). AO = 3 and angle O =\n120°. What is the area of minor sector AOB?\nA  \nB  π\nC  3π\nD  9π",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 845 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 845 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 845 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 845 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 845 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 845 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 845 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 845 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12768,7 +13813,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the area of minor sector AOB in circle O. Because O\nis the name of the circle, it’s also the center of the circle, so AO is the\nradius. Angle O is the central angle of sector AOB, so you have all the\npieces you need to find the sector. Put them into a proportion:\nCross-multiply to get 360x = 1,080π (remember to not multiply out π).\nDivide both sides by 360, and you get x = 3π. The correct answer is (C).\n\n\n\nRelationship Between Arc and Angle in Radians\nSometimes you’ll be asked for an arc length, but you’ll be given the angle\nin radians instead of degrees. Fear not! Rather than making the question\nmore complicated, the test-writers have actually given you a gift! All you\nneed to do is memorize this formula:\ns = rθ\nIn this formula, s is the arc length, r is the radius, and θ is the central angle\nin radians. If you know this formula, these questions will be a snap!\nWhen an arc measure is given in degrees, it’s even simpler: the arc is the\nsame number of degrees as the angle that defines it.\nRECTANGLES AND SQUARES\nHere are some rules you’ll need to know about rectangles and squares:\n1. The perimeter of a rectangle is the sum of the lengths of its sides.\nJust add them up.\nperimeter = 10 + 4 + 10 + 4 = 28\n\n\nLittle Boxes\nHere’s a progression of quadrilaterals from least\nspecific to most specific:\nquadrilateral is any 4-sided figure\n↓\nparallelogram is a quadrilateral in which opposite\nsides are parallel\n↓\nrectangle is a parallelogram in which all angles =\n90°\n↓\nsquare is a rectangle in which all sides are equal\n2. The area of a rectangle is length × width.\nThe area of the preceding rectangle, therefore, is 10 × 4, or 40.\n3. A square is a rectangle whose four sides are all equal in length.\nThe perimeter of a square, therefore, is four times the length of any\nside. The area is the length of any side squared.\nperimeter = 4(3) = 12\narea = 32 = 9\n4. In rectangles and squares all angles are 90° angles.\nIt can’t be a square or a rectangle unless all angles are 90°.\nLet’s check out an example.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 252,
@@ -12785,9 +13833,35 @@
       "pdf_page": 848,
       "passage": "",
       "prompt": "11. If the perimeter of a square is 28, what is the length of the diagonal of\nthe square?\nA  \nB  \nC  \nD  14",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 848 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 848 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 848 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 848 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 848 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 848 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 848 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 848 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -12795,7 +13869,10 @@
       "tier2_hint": "Xem xét kỹ các giả thiết và đối chiếu với các phương án trả lời. Hãy áp dụng phương pháp loại trừ (POE) hoặc đặt ẩn/vẽ hình minh họa để thu hẹp phạm vi đáp án.",
       "tier3_hint": "Here’s How to Crack It\nThe question asks for the diagonal of a square based on its perimeter. The\nperimeter of a square is 4s. So, 28 = 4s. Divide by 4 to find s = 7. The\ndiagonal of a square divides the square into two 45°-45°-90° triangles, with\nsides in the ratio of x:x: \n . If the side is 7, the diagonal is \n . The\ncorrect answer is (B).\nVOLUME\nVolume questions on the Digital SAT can seem intimidating at times. The\ntest-writers love to give you questions featuring unusual shapes such as\npyramids and spheres. Luckily, the reference sheet in the testing app\ncontains all the formulas you will ever need for volume questions on the\nDigital SAT. Simply apply the Basic Approach for geometry using the given\nformulas and you’ll be in good shape (pun entirely intended)!\n\n\nLet’s look at an example.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Hãy luôn đối chiếu câu hỏi cuối cùng để tránh bẫy của đề thi.",
-      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian."
+      "pro_tip": "Mẹo giải nhanh Princeton Review: Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 253,
@@ -13104,9 +14181,35 @@
       "pdf_page": 809,
       "passage": "",
       "prompt": "5. In right triangle ABC, angle A is a right angle, AB = x, and BC = y.\nThe value of AC can be represented by which of the following\nexpressions?\nA  \nB  \nC  \nD  y – x",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Medium",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -13114,7 +14217,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 260,
@@ -13184,9 +14290,35 @@
       "pdf_page": 809,
       "passage": "",
       "prompt": "1. In the figure above, circle O has a radius of 8, and angle XOY\nmeasures \n  radians. What is the measure of minor arc XY?\nA  \nB  \nC  5π\nD  16π",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 809 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 809 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -13194,7 +14326,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian.",
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 262,
@@ -13211,9 +14346,35 @@
       "pdf_page": 858,
       "passage": "2.",
       "prompt": "What is the value of tan(Z)?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 858 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 858 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 858 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 858 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 858 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 858 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 858 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 858 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -13221,7 +14382,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian.",
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 263,
@@ -13238,9 +14402,35 @@
       "pdf_page": 859,
       "passage": "3.",
       "prompt": "In the figure above, sin a = x. What is the value of cos b?",
-      "options": [],
-      "options_raw": {},
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 859 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 859 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 859 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 859 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 859 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 859 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 859 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 859 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian.",
@@ -13248,7 +14438,10 @@
       "tier2_hint": "Quan sát cấu trúc câu hoặc biểu thức toán học. Áp dụng quy tắc loại trừ POE để loại bỏ các phương án nhiễu có bẫy phổ biến.",
       "tier3_hint": "Lời giải chuẩn mực từ sách The Princeton Review SAT Prep 2025: Đối chiếu chi tiết với bảng giải thích cuối chương.",
       "strategic_tip": "Tam giác đồng dạng, tam giác vuông đặc biệt, tỉ số lượng giác SOHCAHTOA, công thức bù nhau sin(x) = cos(90 - x) và radian. Ghi nhớ bài học này vào Sổ thử & được nếu em đã mất hơn 1 lần thử.",
-      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian."
+      "pro_tip": "Chiến thuật phòng tránh bẫy: Bẫy nhầm lẫn giữa bán kính và đường kính, quên đổi đơn vị đo thể tích hoặc góc độ sang radian.",
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 264,

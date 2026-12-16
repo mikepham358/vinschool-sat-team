@@ -277,6 +277,48 @@ const TESTS_MANIFEST_DEFAULT = [
       { "code": "RW_CommandEvidence", "label": "Command of Evidence (223)", "label_en": "Command of Evidence (223)" }
     ],
     "item_type": "domain"
+  },
+  {
+    "id": "eqb-craft-structure",
+    "code": "eqbcraftstructure",
+    "title": "SAT Suite Question Bank: Craft & Structure (63 Câu Easy/Med/Hard)",
+    "title_en": "SAT Suite Question Bank: Craft & Structure (63 Qs)",
+    "short_title": "Domain: Craft & Structure",
+    "short_title_en": "Domain: Craft & Structure",
+    "badge": "1 Skill • 63 Câu",
+    "badge_en": "1 Skill • 63 Qs",
+    "date": "2026-EQB",
+    "dataFile": "data/eqb_craft_structure.json",
+    "pdfDriveId": "19HnqleUIJTQXiMKdLnJr-6znsvN71PaI",
+    "pdfPreviewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/preview",
+    "pdfViewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/view",
+    "poster": "poster.png",
+    "total_questions": 63,
+    "time_minutes": 75,
+    "modules_count": 1,
+    "structure_mode": "chapters",
+    "storageKey": "bluebook_eqb_craft_structure_student_state_v1",
+    "description": "Domain Craft & Structure từ College Board Educator Question Bank khởi đầu với Skill 1: Cross-Text Connections (63 câu Easy, Medium & Hard) đồng bộ 1-1 PDF gốc, tách rõ Text 1 / Text 2 kèm highlighter từ khóa và gợi ý Socratic 4 tầng.",
+    "description_en": "College Board Educator Question Bank Domain: Craft & Structure featuring Skill 1: Cross-Text Connections (63 Easy/Med/Hard Qs) synced 1-to-1 with official PDF booklet, clean Text 1 / Text 2 view, keyword highlighter, and 4-tier Socratic hints.",
+    "category": "suite_bank",
+    "category_name": "SAT Suite Educator Question Bank",
+    "category_name_en": "SAT Suite Educator Question Bank",
+    "category_badge": "🏛️ Suite Bank",
+    "category_badge_en": "🏛️ Suite Bank",
+    "category_color": "purple",
+    "section": "Reading and Writing",
+    "section_en": "Reading & Writing",
+    "section_vi": "Đọc & Viết",
+    "domain": "Craft and Structure",
+    "domain_en": "Craft & Structure",
+    "domain_vi": "Bố cục & Ngữ nghĩa",
+    "skill": "Cross-Text Connections",
+    "skill_en": "Cross-Text Connections",
+    "skill_vi": "Liên kết hai văn bản (Cross-Text)",
+    "skills_list": [
+      { "code": "RW_CrossText", "label": "Cross-Text Connections (63)", "label_en": "Cross-Text Connections (63)" }
+    ],
+    "item_type": "domain"
   }
 ];
 
@@ -308,6 +350,10 @@ function detectInitialTestId() {
         window.__EQB_INITIAL_SUBSECTION = "RW_CommandEvidence";
         return "eqb-info-ideas";
       }
+      if (clean.includes("crosstext") || clean.includes("craftstructure") || clean.includes("craft")) {
+        window.__EQB_INITIAL_SUBSECTION = "RW_CrossText";
+        return "eqb-craft-structure";
+      }
       if (clean.includes("infoideas") || clean.includes("information") || clean.includes("eqb") || clean.includes("suite")) return "eqb-info-ideas";
       if (clean.includes("princeton2025") || clean.includes("prep2025") || clean.includes("premium2025") || clean.includes("2025")) return "princeton-prep-2025";
       if (clean.includes("princetonbook") || clean.includes("book")) return "princeton-book";
@@ -333,6 +379,10 @@ function detectInitialTestId() {
       window.__EQB_INITIAL_SUBSECTION = "RW_CommandEvidence";
       return "eqb-info-ideas";
     }
+    if (hash.includes("crosstext") || hash.includes("craft")) {
+      window.__EQB_INITIAL_SUBSECTION = "RW_CrossText";
+      return "eqb-craft-structure";
+    }
     if (hash.includes("infoideas") || hash.includes("information") || hash.includes("eqb") || hash.includes("suite")) return "eqb-info-ideas";
     if (hash.includes("princeton2025") || hash.includes("prep2025") || hash.includes("premium2025") || hash.includes("2025")) return "princeton-prep-2025";
     if (hash.includes("princetonbook") || hash.includes("book")) return "princeton-book";
@@ -357,6 +407,10 @@ function detectInitialTestId() {
       if (saved === "eqb-command-evidence" || saved === "eqbcommandevidence") {
         window.__EQB_INITIAL_SUBSECTION = "RW_CommandEvidence";
         return "eqb-info-ideas";
+      }
+      if (saved === "eqb-cross-text" || saved === "eqbcrosstext") {
+        window.__EQB_INITIAL_SUBSECTION = "RW_CrossText";
+        return "eqb-craft-structure";
       }
       return saved;
     }
@@ -432,6 +486,8 @@ const App = {
     }
   },
   badgesFilterCat: "all",
+  practiceMode: localStorage.getItem("bluebook_practice_mode") || "tutor", // "tutor" | "exam"
+  activeHighlightColor: "yellow",
 
   // Student Personal State (Loaded from localStorage)
   studentState: {
@@ -443,6 +499,9 @@ const App = {
     active_module: "RW_Module1",
     active_q_index: 0,
     attempts: {}, // [qid]: { attempts: [], status: "unanswered", efficiency: 0.0, marked: false, eliminated: [] }
+    highlights: {}, // [qid]: [{ text, color }]
+    exam_selections: {}, // [qid]: "A"|"B"|"C"|"D"|"12"
+    exam_submitted: {}, // [moduleCode]: { score, total, pct, submittedAt }
     error_logs: [],
     timer_seconds: {
       "RW_Module1": 32 * 60,
@@ -1030,6 +1089,9 @@ function loadLocalState() {
     if (testRaw) {
       const parsedTest = JSON.parse(testRaw);
       App.studentState.attempts = parsedTest.attempts || {};
+      App.studentState.highlights = parsedTest.highlights || {};
+      App.studentState.exam_selections = parsedTest.exam_selections || {};
+      App.studentState.exam_submitted = parsedTest.exam_submitted || {};
       App.studentState.active_module = parsedTest.active_module || "RW_Module1";
       App.studentState.active_q_index = parsedTest.active_q_index || 0;
       App.activeModuleCode = App.studentState.active_module;
@@ -1054,6 +1116,9 @@ function loadLocalState() {
       }
     } else {
       App.studentState.attempts = {};
+      App.studentState.highlights = {};
+      App.studentState.exam_selections = {};
+      App.studentState.exam_submitted = {};
       App.studentState.error_logs = [];
       App.studentState.timer_seconds = {
         "RW_Module1": 32 * 60,
@@ -1062,6 +1127,53 @@ function loadLocalState() {
         "Math_Module2": 35 * 60,
         "ALL": 134 * 60
       };
+    }
+
+    // Auto-migrate legacy separated EQB skill keys into unified eqb-info-ideas without overwriting newer data
+    if (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas") {
+      const legacyMappings = [
+        { key: "bluebook_eqb_central_ideas_student_state_v1", offset: 0 },
+        { key: "bluebook_eqb_inferences_student_state_v1", offset: 102 }
+      ];
+      let migratedAny = false;
+      legacyMappings.forEach(({ key, offset }) => {
+        try {
+          const rawLegacy = localStorage.getItem(key);
+          if (!rawLegacy) return;
+          const legacyData = JSON.parse(rawLegacy);
+          if (legacyData && legacyData.attempts) {
+            Object.entries(legacyData.attempts).forEach(([oldId, st]) => {
+              const numId = parseInt(oldId, 10);
+              const targetId = isNaN(numId) ? oldId : String(numId + offset);
+              if (!App.studentState.attempts[targetId] && st && st.status && st.status !== "unanswered") {
+                App.studentState.attempts[targetId] = st;
+                migratedAny = true;
+              }
+            });
+          }
+          if (legacyData && Array.isArray(legacyData.error_logs)) {
+            const existingLogIds = new Set((App.studentState.error_logs || []).map(l => l.id));
+            legacyData.error_logs.forEach(log => {
+              if (log && log.id && !existingLogIds.has(log.id)) {
+                App.studentState.error_logs.push(log);
+                migratedAny = true;
+              }
+            });
+          }
+        } catch (_) {}
+      });
+      if (migratedAny) {
+        localStorage.setItem(testKey, JSON.stringify({
+          active_module: App.activeModuleCode || "RW_CentralIdeas",
+          active_q_index: App.currentIndex || 0,
+          attempts: App.studentState.attempts,
+          highlights: App.studentState.highlights,
+          exam_selections: App.studentState.exam_selections,
+          exam_submitted: App.studentState.exam_submitted,
+          error_logs: App.studentState.error_logs,
+          timer_seconds: App.studentState.timer_seconds
+        }));
+      }
     }
   } catch (e) {
     console.warn("Could not load from localStorage:", e);
@@ -1130,6 +1242,9 @@ function saveLocalState() {
       active_module: App.activeModuleCode || "RW_Module1",
       active_q_index: App.currentIndex || 0,
       attempts: App.studentState.attempts || {},
+      highlights: App.studentState.highlights || {},
+      exam_selections: App.studentState.exam_selections || {},
+      exam_submitted: App.studentState.exam_submitted || {},
       error_logs: App.studentState.error_logs || [],
       timer_seconds: App.studentState.timer_seconds || {}
     };
@@ -1259,7 +1374,9 @@ function renderModuleCards() {
   const isPrincetonBook = App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook";
   const isPrincetonPrep2025 = App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025";
   const isEqbInfoIdeas = App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas";
-  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || isEqbInfoIdeas || (App.db && App.db.modules && App.db.modules.length !== 4);
+  const isEqbCraft = App.activeTestId === "eqb-craft-structure" || App.activeTestId === "eqbcraftstructure";
+  const isEqbAny = isEqbInfoIdeas || isEqbCraft;
+  const isChapterBased = isErica || isEricaWriting || isPanda || isPrinceton || isPrincetonBook || isPrincetonPrep2025 || isEqbAny || (App.db && App.db.modules && App.db.modules.length !== 4);
   const isEn = (App.currentLang === "en");
 
   if (isChapterBased) {
@@ -1313,6 +1430,16 @@ function renderModuleCards() {
       if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
         ? "Practice Chapters 1–12, Parts of Speech, Cumulative Reviews, or 5 Practice Sets (334 total questions: 62 examples + 272 practice items)."
         : "Em có thể chọn từng chuyên đề từ Chương 1–12, Parts of Speech, Cumulative Reviews hay 5 Practice Sets (tổng 334 câu: 62 ví dụ minh họa + 272 câu thực hành) kèm Answer Key chuẩn sách gốc.";
+    } else if (isEqbCraft) {
+      if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
+        ? "DOMAIN SUBSECTIONS (SKILLS) • SAT SUITE QUESTION BANK"
+        : "CÁC CHUYÊN ĐỀ KỸ NĂNG (SKILLS) • SAT SUITE QUESTION BANK";
+      if (DOM.modulesSectionTitle) DOM.modulesSectionTitle.textContent = isEn
+        ? "Domain: Craft & Structure — Select a Skill Subsection"
+        : "Domain: Craft & Structure — Chọn Kỹ Năng (Skill) Để Luyện Tập";
+      if (DOM.modulesSectionDesc) DOM.modulesSectionDesc.textContent = isEn
+        ? "Official College Board Craft & Structure booklet paired 1-to-1 with Cross-Text Connections (63 Easy/Med/Hard Qs • Pages 1 - 63)."
+        : "Chuyên đề Domain Craft & Structure đồng bộ 1-1 với trọn bộ tài liệu PDF gốc của College Board: Cross-Text Connections (63 câu Easy/Med/Hard • Trang 1 - 63).";
     } else if (isEqbInfoIdeas) {
       if (DOM.modulesSectionTag) DOM.modulesSectionTag.textContent = isEn
         ? "DOMAIN SUBSECTIONS (SKILLS) • SAT SUITE QUESTION BANK"
@@ -1369,7 +1496,7 @@ function renderModuleCards() {
       if (isPrinceton) {
         if (m.code === "RW_Harder") pageLabel = "2 – 12";
         else if (m.code === "Math_Harder") pageLabel = "16 – 22";
-      } else if ((isPrincetonBook || isPrincetonPrep2025 || isEqbInfoIdeas) && m.pdf_start_page && m.pdf_end_page) {
+      } else if ((isPrincetonBook || isPrincetonPrep2025 || isEqbAny) && m.pdf_start_page && m.pdf_end_page) {
         pageLabel = `${m.pdf_start_page} - ${m.pdf_end_page}`;
       }
 
@@ -1380,7 +1507,7 @@ function renderModuleCards() {
         : (exCount > 0 ? `${total} Câu (${exCount} ví dụ + ${prCount} thực hành)` : `${total} Câu`);
 
       const pillClass = (m.section === "Math" || isPanda) ? "mod-math" : "mod-rw";
-      const domainLabel = isEqbInfoIdeas
+      const domainLabel = isEqbAny
         ? (isEn ? `Skill Subsection • ${m.domain}` : `Kỹ năng (Skill) • ${m.domain}`)
         : (m.domain || (isPanda ? "Math" : (isEricaWriting ? "Writing & Grammar" : "Reading")));
       const subTitleText = isEn ? (m.sub_title_en || m.sub_title) : m.sub_title;
@@ -2037,6 +2164,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   initOnboarding();
   initHomeAarSelects();
   setupEventListeners();
+  initV2Enhancements();
   initTelemetryUI();
   renderReferenceSheetMath();
   window.addEventListener("load", renderReferenceSheetMath, { once: true });
@@ -2252,6 +2380,10 @@ function updateActiveTestUI() {
         optAll.textContent = isEn
           ? `All 3 Skills (Information & Ideas): All ${totalCount} Questions`
           : `Toàn bộ Domain Information & Ideas: Tất cả ${totalCount} câu (3 Skills)`;
+      } else if (App.activeTestId === "eqb-craft-structure" || App.activeTestId === "eqbcraftstructure") {
+        optAll.textContent = isEn
+          ? `All Skills (Craft & Structure): All ${totalCount} Questions`
+          : `Toàn bộ Domain Craft & Structure: Tất cả ${totalCount} câu (Cross-Text)`;
       } else {
         optAll.textContent = isEn
           ? `Full Test: All ${totalCount} questions`
@@ -2727,14 +2859,15 @@ function renderCurrentQuestion() {
   // Question Number & Navigation Labels
   const isEqbActive = (App.activeTestId && App.activeTestId.startsWith("eqb"));
   if (DOM.qNumberLabel) {
+    const isExactPdfPage = (App.activeTestId && (App.activeTestId.includes("princeton") || isEqbActive));
+    const bookPg = q.book_page || (q.pdf_page ? (isExactPdfPage ? q.pdf_page : q.pdf_page - 1) : null);
+    const bookStr = bookPg ? (isEn ? ` • PDF page ${bookPg}` : ` • PDF trang ${bookPg}`) : "";
     if ((App.activeTestId === "erica-reading" || App.activeTestId === "ericareading" || App.activeTestId === "erica-writing" || App.activeTestId === "ericawriting" || App.activeTestId === "panda-math" || App.activeTestId === "pandamath" || App.activeTestId === "princeton-book" || App.activeTestId === "princetonbook" || App.activeTestId === "princeton-prep-2025" || App.activeTestId === "princeton2025" || isEqbActive) && q.q_label) {
-      const bookPg = q.book_page || (q.pdf_page ? ((App.activeTestId.includes("princeton") || isEqbActive) ? q.pdf_page : q.pdf_page - 1) : null);
-      const bookStr = bookPg ? (isEn ? ` • PDF page ${bookPg}` : ` • PDF trang ${bookPg}`) : "";
       DOM.qNumberLabel.innerHTML = `<strong>${escapeHtml(q.q_label)}</strong> <span style="opacity:0.75; font-weight:normal; margin-left:8px;">(${isEn ? "Item" : "Mục"} ${App.currentIndex + 1}/${App.questions.length}${bookStr})</span>`;
     } else {
-      DOM.qNumberLabel.textContent = isEn
-        ? `Question ${App.currentIndex + 1} of ${App.questions.length}`
-        : `Câu ${App.currentIndex + 1} trên ${App.questions.length}`;
+      DOM.qNumberLabel.innerHTML = isEn
+        ? `<strong>Question ${App.currentIndex + 1} of ${App.questions.length}</strong><span style="opacity:0.75; font-weight:normal; margin-left:8px;">${escapeHtml(bookStr)}</span>`
+        : `<strong>Câu ${App.currentIndex + 1} trên ${App.questions.length}</strong><span style="opacity:0.75; font-weight:normal; margin-left:8px;">${escapeHtml(bookStr)}</span>`;
     }
   }
   if (DOM.btnNavBack) DOM.btnNavBack.textContent = isEn ? "Back" : "Câu trước";
@@ -2828,10 +2961,14 @@ function renderCurrentQuestion() {
     }
   }
 
-  // Question Stem Box (for Math problems and questions with explicit text)
+  // Interactive Reading Passage & R&W Keyword Highlighter Card
+  renderPassageCard(q);
+
+  // Question Stem Box (for Math problems when Passage Card isn't active)
   if (DOM.questionStemBox && DOM.questionStemText) {
     const qStem = q.prompt || q.question || "";
-    if (App.activeTestId === "panda-math" && qStem.trim()) {
+    const passageVisible = !document.getElementById("passage-card")?.classList.contains("hidden");
+    if (!passageVisible && App.activeTestId === "panda-math" && qStem.trim()) {
       DOM.questionStemText.innerHTML = escapeHtml(qStem);
       DOM.questionStemBox.classList.remove("hidden");
     } else {
@@ -2862,7 +2999,10 @@ function renderCurrentQuestion() {
   if (DOM.excerptPrompt) DOM.excerptPrompt.textContent = q.prompt || "";
 
   // Render Response Mode: Multiple-Choice or Grid-in
-  const isFinished = (qState.status && (qState.status.startsWith("mastered") || qState.status === "missed")) || !!qState.reviewAllHints;
+  const examActiveUnsubmitted = isExamUnsubmitted();
+  const isFinished = examActiveUnsubmitted
+    ? false
+    : ((qState.status && (qState.status.startsWith("mastered") || qState.status === "missed")) || !!qState.reviewAllHints);
 
   // Question Header Instruction & Mark for Review visibility (Hidden after trial & error is completed)
   if (DOM.questionTopBar) {
@@ -2875,7 +3015,10 @@ function renderCurrentQuestion() {
   if (q.is_grid_in) {
     DOM.mcqResponseArea.classList.add("hidden");
     DOM.gridinResponseArea.classList.remove("hidden");
-    DOM.gridinInput.value = (qState.attempts && qState.attempts.length > 0) ? qState.attempts[qState.attempts.length - 1] : "";
+    const examVal = (App.studentState.exam_selections || {})[q.id];
+    DOM.gridinInput.value = examActiveUnsubmitted
+      ? (examVal !== undefined ? examVal : "")
+      : ((qState.attempts && qState.attempts.length > 0) ? qState.attempts[qState.attempts.length - 1] : "");
     DOM.gridinInput.disabled = isFinished;
     renderGridInSolution(q, qState, isFinished);
   } else {
@@ -2892,6 +3035,10 @@ function renderCurrentQuestion() {
 
   // Visual Thinking Diagram (Mermaid) - Revealed when trial & error is finished
   renderMermaidDiagram(q, isFinished);
+
+  // Exam Simulation Mode bar + Smart Inline Quick Reflection + Key Takeaway
+  renderExamModeState(q, qState, isFinished);
+  renderQuickTakeawayAndSmartAar(q, qState, isFinished);
 
   // Math typesetting
   if (window.renderMathInElement) {
@@ -2980,8 +3127,14 @@ function renderOptions(q, qState, isFinished) {
     }
 
     const isCorrect = (opt.key === q.correct_answer);
+    const examMode = isExamUnsubmitted();
+    const examPick = examMode ? ((App.studentState.exam_selections || {})[q.id] || null) : null;
 
-    if (isFinished) {
+    if (examMode) {
+      if (examPick === opt.key) {
+        row.classList.add("exam-selected");
+      }
+    } else if (isFinished) {
       if (isCorrect) {
         row.classList.add("correct");
       } else if (qState.attempts && qState.attempts.includes(opt.key)) {
@@ -3042,6 +3195,17 @@ function renderOptions(q, qState, isFinished) {
       if (e.target.classList.contains("btn-strike-option")) return;
       if (isFinished) return;
       if (row.classList.contains("eliminated")) return;
+
+      if (isExamUnsubmitted()) {
+        document.querySelectorAll(".option-row").forEach(r => r.classList.remove("selected", "exam-selected"));
+        row.classList.add("exam-selected");
+        App.selectedChoice = opt.key;
+        if (!App.studentState.exam_selections) App.studentState.exam_selections = {};
+        App.studentState.exam_selections[q.id] = opt.key;
+        saveLocalState();
+        updateExamProgressBar();
+        return;
+      }
 
       if (qState.justChecked) {
         qState.justChecked = false;
@@ -3742,24 +3906,8 @@ function checkAnswer() {
   App.sessionPracticedIds.add(`${App.activeTestId}::${q.id}`);
   const attemptCount = qState.attempts.length;
 
-  // Evaluation: match string or float for grid-in
-  let isCorrect = false;
-  if (q.is_grid_in) {
-    const cleanUser = choice.replace(/\s+/g, '');
-    const cleanAns = q.correct_answer.replace(/\s+/g, '');
-    isCorrect = (cleanUser === cleanAns);
-    if (!isCorrect) {
-      try {
-        const uVal = evalFraction(cleanUser);
-        const aVal = evalFraction(cleanAns);
-        if (uVal !== null && aVal !== null && Math.abs(uVal - aVal) < 0.0001) {
-          isCorrect = true;
-        }
-      } catch (e) {}
-    }
-  } else {
-    isCorrect = (choice.toUpperCase() === q.correct_answer.toUpperCase());
-  }
+  // Evaluation: match string or float for grid-in via shared helper
+  const isCorrect = evaluateChoiceCorrectness(q, choice);
 
   // Scoring & Error Tracking
   if (isCorrect) {
@@ -3777,9 +3925,18 @@ function checkAnswer() {
     }
 
     // Did the student make any mistake prior to getting it right?
+    // Smart Friction: Light 1-mistake self-correction on non-Hard questions uses 1-tap inline quick tag
+    // instead of a blocking popup modal; 3-attempt rescues / Hard misses still open full reflection.
     if (qState.had_mistake || attemptCount > 1) {
       if (!qState.error_logged) {
-        qState.needs_error_log = true;
+        const isHardQ = String(q.difficulty || "").toLowerCase().includes("hard");
+        if (attemptCount === 2 && !isHardQ) {
+          qState.needs_quick_log = true;
+          qState.needs_error_log = false;
+        } else {
+          qState.needs_error_log = true;
+          qState.needs_quick_log = false;
+        }
       }
     }
     evaluateBadges(true);
@@ -3892,7 +4049,8 @@ function navigatePdf(page, zoom = null) {
   const isPrinceton = (App.activeTestId === "princeton-advanced" || App.activeTestId === "princetonadvanced");
   const isNov = (App.activeTestId === "nov-2026" || App.activeTestId === "nov2026");
   const isEqbInfoIdeas = (App.activeTestId === "eqb-info-ideas" || App.activeTestId === "eqbinfoideas");
-  let eqbMax = 236;
+  const isEqbCraft = (App.activeTestId === "eqb-craft-structure" || App.activeTestId === "eqbcraftstructure");
+  let eqbMax = isEqbCraft ? 63 : 236;
   if (isEqbInfoIdeas) {
     const q = App.currentQuestion;
     const activeMod = (q && q.module_code) || App.activeModuleCode || "";
@@ -3900,7 +4058,7 @@ function navigatePdf(page, zoom = null) {
     else if (activeMod === "RW_CommandEvidence") eqbMax = 236;
     else eqbMax = 132;
   }
-  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : (isEqbInfoIdeas ? eqbMax : (isPrinceton ? 22 : (isNov ? 46 : 44)))))));
+  const maxPage = isPrincetonPrep2025 ? 1094 : (isPrincetonBook ? 599 : (App.activeTestId === "panda-math" ? 317 : (App.activeTestId === "erica-writing" ? 218 : (App.activeTestId === "erica-reading" ? 175 : ((isEqbInfoIdeas || isEqbCraft) ? eqbMax : (isPrinceton ? 22 : (isNov ? 46 : 44)))))));
   const p = Math.max(1, Math.min(maxPage, parseInt(page) || 1));
   if (DOM.pdfSyncPageNum) DOM.pdfSyncPageNum.textContent = p;
 }
@@ -4812,8 +4970,11 @@ function handleHomeClick() {
 }
 
 function handleResetConfirm() {
-  // 1. Reset answers & attempts
+  // 1. Reset answers, exam selections & highlights
   App.studentState.attempts = {};
+  App.studentState.exam_selections = {};
+  App.studentState.exam_submitted = {};
+  App.studentState.highlights = {};
 
   // 2. Reset timer if checked
   if (DOM.chkResetTimer && DOM.chkResetTimer.checked) {
@@ -4905,12 +5066,11 @@ function calculateTestSummary() {
 
 // ================= MANDATORY ERROR REFLECTION =================
 function checkCanNavigate() {
+  if (isExamUnsubmitted()) return true;
   const currentQ = App.currentQuestion;
   if (!currentQ) return true;
   const qState = App.studentState.attempts[currentQ.id];
-  const isEn = (App.currentLang === "en");
   if (qState && qState.needs_error_log && !qState.error_logged) {
-    alert(isEn ? "⚠️ Please complete the error log for this question before moving to the next!" : "⚠️ Em cần hoàn thành ghi chép sổ thử & được cho câu này trước khi chuyển sang câu tiếp theo!");
     openMandatoryReflectionModal(currentQ, qState);
     return false;
   }
@@ -4972,52 +5132,7 @@ function saveMandatoryReflection(advanceToNext = true) {
     return;
   }
 
-  const newLog = {
-    id: `err_${q.id}_${Date.now()}`,
-    question_id: q.id,
-    q_label: q.q_label,
-    module: q.module_title,
-    skill: q.topic,
-    date: new Date().toLocaleDateString("vi-VN"),
-    wrong_attempts: (qState.attempts || []).filter(a => a.toUpperCase() !== q.correct_answer.toUpperCase()),
-    correct_answer: q.correct_answer,
-    root_cause: trap,
-    trap_detail: detail,
-    student_notes: notes,
-    vocabulary: vocab,
-    socratic_analysis: q.tier1_hint || q.level1_tip || "",
-    status: "Đang theo dõi"
-  };
-
-  if (!App.studentState.error_logs) App.studentState.error_logs = [];
-  App.studentState.error_logs.unshift(newLog);
-
-  qState.error_logged = true;
-  qState.needs_error_log = false;
-  qState.reviewAllHints = true;
-  App.studentState.attempts[q.id] = qState;
-
-  saveLocalState();
-  updateErrorBadge();
-  renderErrorLogs();
-
-  const reflDuration = Math.max(1, Math.round((Date.now() - (App.reflectionStartTime || Date.now())) / 1000));
-
-  if (window.SATTracker) {
-    window.SATTracker.track("AAR_ERROR_LOGGED", {
-      trap: trap,
-      detail: detail,
-      notes: notes,
-      vocab: vocab,
-      wrong_attempts: newLog.wrong_attempts,
-      correct_answer: newLog.correct_answer,
-      reflection_duration_seconds: reflDuration
-    }, {
-      question: q,
-      result: `LỖI: ${trap}`,
-      duration: reflDuration
-    });
-  }
+  const reflDuration = buildAndStoreErrorLog(q, qState, trap, detail, notes, vocab, true);
 
   DOM.modalMandatoryReflection.classList.add("hidden");
 
@@ -8098,9 +8213,18 @@ function setupEventListeners() {
 
   // Grid-in input change
   DOM.gridinInput.addEventListener("input", () => {
-    DOM.btnCheckAnswer.disabled = (DOM.gridinInput.value.trim() === "");
+    const val = DOM.gridinInput.value.trim();
+    DOM.btnCheckAnswer.disabled = (val === "");
     const q = App.currentQuestion;
     if (q) {
+      if (isExamUnsubmitted()) {
+        if (!App.studentState.exam_selections) App.studentState.exam_selections = {};
+        if (val) App.studentState.exam_selections[q.id] = val;
+        else delete App.studentState.exam_selections[q.id];
+        saveLocalState();
+        updateExamProgressBar();
+        return;
+      }
       const qState = App.studentState.attempts[q.id];
       if (qState && qState.justChecked) {
         qState.justChecked = false;
@@ -9993,7 +10117,7 @@ function detectDefaultAarModule() {
     return "Writing: Standard English";
   }
   if (testId.includes("erica") || testId.includes("eqb") || modCode.startsWith("rw_") || modCode.startsWith("ci_") || modCode.startsWith("inf_") || modTitle.includes("reading")) {
-    if (modTitle.includes("vocabulary") || modTitle.includes("words in context") || modTitle.includes("purpose") || modTitle.includes("structure") || modTitle.includes("rhetoric") || modTitle.includes("tone")) {
+    if (testId.includes("craft") || modCode.includes("crosstext") || modTitle.includes("cross-text") || modTitle.includes("vocabulary") || modTitle.includes("words in context") || modTitle.includes("purpose") || modTitle.includes("structure") || modTitle.includes("rhetoric") || modTitle.includes("tone")) {
       return "Reading: Craft & Structure";
     }
     return "Reading: Information & Ideas";
@@ -11169,4 +11293,619 @@ function renderAARHistoryList() {
       </div>
     </div>
   `).join("");
+}
+
+
+// ============================================================================
+// V2 UX UPGRADES: INTERACTIVE PASSAGE + HIGHLIGHTER, EXAM MODE, SMART AAR & BACKUP
+// ============================================================================
+
+/** Evaluate whether a student's MCQ or Grid-in response matches correct_answer. */
+function evaluateChoiceCorrectness(q, choice) {
+  if (!q || !choice) return false;
+  if (q.is_grid_in) {
+    const cleanUser = String(choice).replace(/\s+/g, "");
+    const cleanAns = String(q.correct_answer || "").replace(/\s+/g, "");
+    if (cleanUser === cleanAns) return true;
+    try {
+      const uVal = evalFraction(cleanUser);
+      const aVal = evalFraction(cleanAns);
+      return uVal !== null && aVal !== null && Math.abs(uVal - aVal) < 0.0001;
+    } catch (_) {
+      return false;
+    }
+  }
+  return String(choice).trim().toUpperCase() === String(q.correct_answer || "").trim().toUpperCase();
+}
+
+/** Shared helper to create, persist, and optionally track an AAR error log entry. */
+function buildAndStoreErrorLog(q, qState, trap, detail, notes = "", vocab = "", trackDuration = false) {
+  const wrongAttempts = (qState.attempts || []).filter(
+    a => String(a).toUpperCase() !== String(q.correct_answer || "").toUpperCase()
+  );
+  const newLog = {
+    id: `err_${q.id}_${Date.now()}`,
+    question_id: q.id,
+    q_label: q.q_label || `Câu ${q.id}`,
+    module: q.module_title || App.activeModuleCode || "",
+    skill: q.topic || q.skill || "",
+    date: new Date().toLocaleDateString("vi-VN"),
+    wrong_attempts: wrongAttempts,
+    correct_answer: q.correct_answer,
+    root_cause: trap,
+    trap_detail: detail,
+    student_notes: notes,
+    vocabulary: vocab,
+    socratic_analysis: q.tier1_hint || q.level1_tip || "",
+    status: "Đang theo dõi"
+  };
+
+  if (!App.studentState.error_logs) App.studentState.error_logs = [];
+  App.studentState.error_logs.unshift(newLog);
+
+  qState.error_logged = true;
+  qState.needs_error_log = false;
+  qState.needs_quick_log = false;
+  qState.reviewAllHints = true;
+  App.studentState.attempts[q.id] = qState;
+
+  saveLocalState();
+  updateErrorBadge();
+  renderErrorLogs();
+
+  const reflDuration = trackDuration
+    ? Math.max(1, Math.round((Date.now() - (App.reflectionStartTime || Date.now())) / 1000))
+    : 5;
+
+  if (window.SATTracker) {
+    window.SATTracker.track("AAR_ERROR_LOGGED", {
+      trap: trap,
+      detail: detail,
+      notes: notes,
+      vocab: vocab,
+      wrong_attempts: newLog.wrong_attempts,
+      correct_answer: newLog.correct_answer,
+      reflection_duration_seconds: reflDuration
+    }, {
+      question: q,
+      result: `LỖI: ${trap}`,
+      duration: reflDuration
+    });
+  }
+  return reflDuration;
+}
+
+/** True when user is actively taking the current module in Timed Exam Mode (not yet graded). */
+function isExamUnsubmitted() {
+  if (App.practiceMode !== "exam") return false;
+  const modKey = App.activeModuleCode || "ALL";
+  return !(App.studentState.exam_submitted && App.studentState.exam_submitted[modKey]);
+}
+
+/** Safely highlight saved text substrings inside a DOM container without raw HTML injection. */
+function applyHighlightsToContainer(containerEl, highlightList) {
+  if (!containerEl || !Array.isArray(highlightList) || highlightList.length === 0) return;
+  const sorted = [...highlightList]
+    .filter(h => h && h.text && h.text.trim().length >= 2)
+    .sort((a, b) => b.text.length - a.text.length);
+
+  sorted.forEach(item => {
+    const target = item.text;
+    const colorCls = item.color === "cyan" ? "rw-hl-cyan" : "rw-hl-yellow";
+    const walker = document.createTreeWalker(containerEl, NodeFilter.SHOW_TEXT, null);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.parentElement && node.parentElement.closest("mark.rw-hl")) continue;
+      const idx = node.nodeValue.indexOf(target);
+      if (idx !== -1) {
+        const before = document.createTextNode(node.nodeValue.slice(0, idx));
+        const mark = document.createElement("mark");
+        mark.className = `rw-hl ${colorCls}`;
+        mark.dataset.hlText = target;
+        mark.title = App.currentLang === "en" ? "Click to remove highlight" : "Bấm để xóa highlight này";
+        mark.textContent = target;
+        const after = document.createTextNode(node.nodeValue.slice(idx + target.length));
+        const frag = document.createDocumentFragment();
+        frag.appendChild(before);
+        frag.appendChild(mark);
+        frag.appendChild(after);
+        node.parentNode.replaceChild(frag, node);
+        break;
+      }
+    }
+  });
+}
+
+/** Render interactive Passage & Prompt card (with Text 1 / Text 2 blocks and saved highlights). */
+function renderPassageCard(q) {
+  const card = document.getElementById("passage-card");
+  const bodyEl = document.getElementById("passage-body-text");
+  const promptEl = document.getElementById("passage-prompt-text");
+  const visualEl = document.getElementById("passage-visual-note");
+  const pageChip = document.getElementById("passage-pdf-page-chip");
+  if (!card || !bodyEl || !promptEl) return;
+
+  const isEn = (App.currentLang === "en");
+  const isEqbActive = (App.activeTestId && App.activeTestId.startsWith("eqb"));
+  const isExactPdfPage = (App.activeTestId && (App.activeTestId.includes("princeton") || isEqbActive));
+  const displayPg = q.book_page || (q.pdf_page ? (isExactPdfPage ? q.pdf_page : q.pdf_page - 1) : 1);
+  if (pageChip) {
+    pageChip.textContent = isEn ? `PDF p.${displayPg}` : `Trang ${displayPg}`;
+  }
+
+  let rawPassage = (q.passage || "").trim();
+  const rawPrompt = (q.prompt || q.question || "").trim();
+  const isGenericPlaceholder = /^Xem văn bản trên trang đề thi PDF bên trái/i.test(rawPassage);
+  if (isGenericPlaceholder) rawPassage = "";
+
+  if (!rawPassage && !rawPrompt) {
+    card.classList.add("hidden");
+    return;
+  }
+  card.classList.remove("hidden");
+
+  // Detect Quant graph/table visual cue prefix saved by parser
+  let visualNote = "";
+  const visualMatch = rawPassage.match(/^\[Dữ liệu Biểu đồ \/ Bảng biểu:[^\]]*\]\s*/i);
+  if (visualMatch) {
+    visualNote = isEn
+      ? `📊 This question references a graph or table on PDF page ${displayPg} (left viewer).`
+      : `📊 Câu này dùng biểu đồ/bảng số liệu tại trang PDF ${displayPg} (khung bên trái).`;
+    rawPassage = rawPassage.slice(visualMatch[0].length).trim();
+  }
+
+  if (visualEl) {
+    if (visualNote) {
+      visualEl.textContent = visualNote;
+      visualEl.classList.remove("hidden");
+    } else {
+      visualEl.classList.add("hidden");
+      visualEl.textContent = "";
+    }
+  }
+
+  bodyEl.innerHTML = "";
+  if (rawPassage) {
+    bodyEl.classList.remove("hidden");
+    const crossTextMatch = rawPassage.match(/^Text 1\s*\n([\s\S]*?)\n\nText 2\s*\n([\s\S]*)$/);
+    if (crossTextMatch) {
+      const makeTextBlock = (lbl, txt) => {
+        const blk = document.createElement("div");
+        blk.className = "passage-text-block";
+        const tag = document.createElement("span");
+        tag.className = "passage-text-tag";
+        tag.textContent = lbl;
+        const content = document.createElement("div");
+        content.textContent = txt.trim();
+        blk.appendChild(tag);
+        blk.appendChild(content);
+        return blk;
+      };
+      bodyEl.appendChild(makeTextBlock("Text 1", crossTextMatch[1]));
+      bodyEl.appendChild(makeTextBlock("Text 2", crossTextMatch[2]));
+    } else {
+      bodyEl.textContent = rawPassage;
+    }
+    const savedHighlights = (App.studentState.highlights && App.studentState.highlights[q.id]) || [];
+    applyHighlightsToContainer(bodyEl, savedHighlights);
+  } else {
+    bodyEl.classList.add("hidden");
+  }
+
+  if (rawPrompt) {
+    promptEl.textContent = rawPrompt;
+    promptEl.classList.remove("hidden");
+  } else {
+    promptEl.textContent = "";
+    promptEl.classList.add("hidden");
+  }
+}
+
+/** Save highlighted text snippet from current DOM selection inside #passage-body-text. */
+function applyTextHighlightFromSelection(forcedColor = null) {
+  const q = App.currentQuestion;
+  const bodyEl = document.getElementById("passage-body-text");
+  if (!q || !bodyEl) return;
+
+  const sel = window.getSelection ? window.getSelection() : null;
+  if (!sel || sel.isCollapsed || sel.rangeCount === 0) return;
+
+  const range = sel.getRangeAt(0);
+  if (!bodyEl.contains(range.commonAncestorContainer)) return;
+
+  const selectedText = sel.toString().replace(/\s+/g, " ").trim();
+  if (selectedText.length < 2 || selectedText.length > 400) return;
+
+  const color = forcedColor || App.activeHighlightColor || "yellow";
+  if (!App.studentState.highlights) App.studentState.highlights = {};
+  const list = (App.studentState.highlights[q.id] || []).filter(h => h && h.text !== selectedText);
+  list.push({ text: selectedText, color: color });
+  App.studentState.highlights[q.id] = list;
+
+  try { sel.removeAllRanges(); } catch (_) {}
+  saveLocalState();
+  renderPassageCard(q);
+}
+
+/** Switch between Socratic Tutor Mode ("tutor") and Timed Bluebook Exam Mode ("exam"). */
+function setPracticeMode(mode) {
+  const cleanMode = mode === "exam" ? "exam" : "tutor";
+  App.practiceMode = cleanMode;
+  localStorage.setItem("bluebook_practice_mode", cleanMode);
+
+  document.querySelectorAll(".mode-seg-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.mode === cleanMode);
+  });
+  document.querySelectorAll(".hdr-mode-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.mode === cleanMode);
+  });
+
+  if (document.body.classList.contains("in-practice") && App.currentQuestion) {
+    renderCurrentQuestion();
+  }
+}
+
+function updateExamProgressBar() {
+  const progressText = document.getElementById("exam-mode-progress-text");
+  if (!progressText || !App.questions) return;
+  const selections = App.studentState.exam_selections || {};
+  const answered = App.questions.filter(item => {
+    const v = selections[item.id];
+    return v !== undefined && v !== null && String(v).trim() !== "";
+  }).length;
+  const isEn = (App.currentLang === "en");
+  progressText.textContent = isEn
+    ? `Bluebook Exam Mode • Answered ${answered}/${App.questions.length}`
+    : `Chế độ Thi thử Bluebook • Đã chọn ${answered}/${App.questions.length} câu`;
+}
+
+/** Manage Attempt Bar vs Exam Mode Bar, Exam Result Banner, and Hint Hiding during Exam Mode. */
+function renderExamModeState(q, qState, isFinished) {
+  const attemptBar = document.getElementById("attempt-bar");
+  const examBar = document.getElementById("exam-mode-bar");
+  const resultBanner = document.getElementById("exam-result-banner");
+  const resultScore = document.getElementById("exam-result-score");
+  const resultDetail = document.getElementById("exam-result-detail");
+  const hintsAccordion = document.querySelector(".hints-accordion");
+  const modKey = App.activeModuleCode || "ALL";
+  const submittedInfo = App.practiceMode === "exam" && App.studentState.exam_submitted
+    ? App.studentState.exam_submitted[modKey]
+    : null;
+  const unsubmittedExam = isExamUnsubmitted();
+  const isEn = (App.currentLang === "en");
+
+  if (attemptBar) attemptBar.classList.toggle("hidden", App.practiceMode === "exam");
+  if (examBar) examBar.classList.toggle("hidden", !unsubmittedExam);
+  if (hintsAccordion) hintsAccordion.classList.toggle("hidden", unsubmittedExam);
+  if (DOM.statusAlert && unsubmittedExam) {
+    DOM.statusAlert.className = "status-alert hidden";
+  }
+
+  if (unsubmittedExam) {
+    updateExamProgressBar();
+  }
+
+  if (resultBanner) {
+    if (submittedInfo) {
+      resultBanner.classList.remove("hidden");
+      if (resultScore) {
+        resultScore.textContent = isEn
+          ? `Bluebook Mock Score: ${submittedInfo.score}/${submittedInfo.total} (${submittedInfo.pct}%)`
+          : `Kết quả Thi thử Module: ${submittedInfo.score}/${submittedInfo.total} câu đúng (${submittedInfo.pct}%)`;
+      }
+      if (resultDetail) {
+        resultDetail.textContent = isEn
+          ? "Scroll down to review Tier 3 solutions, logic mindmaps, or tag missed items for AAR."
+          : "Em xem ngay lời giải chi tiết, sơ đồ tư duy bên dưới hoặc gắn nhãn câu sai vào Sổ Thử & Được.";
+      }
+    } else {
+      resultBanner.classList.add("hidden");
+    }
+  }
+}
+
+/** Grade all questions in current module during Timed Bluebook Exam Mode and unlock Review. */
+function submitExamModule() {
+  if (!App.questions || App.questions.length === 0) return;
+  const isEn = (App.currentLang === "en");
+  const selections = App.studentState.exam_selections || {};
+  const unansweredCount = App.questions.filter(q => !selections[q.id]).length;
+
+  if (unansweredCount > 0) {
+    const ok = confirm(isEn
+      ? `You still have ${unansweredCount} unanswered question(s). Submit and grade this module now?`
+      : `Vẫn còn ${unansweredCount} câu chưa chọn đáp án. Em chắc chắn muốn nộp bài và chấm điểm luôn không?`);
+    if (!ok) return;
+  }
+
+  let correctCount = 0;
+  App.questions.forEach(q => {
+    const pick = selections[q.id] || "";
+    const isCorrect = pick ? evaluateChoiceCorrectness(q, pick) : false;
+    if (isCorrect) correctCount++;
+
+    const prev = App.studentState.attempts[q.id] || {};
+    const nextState = {
+      ...prev,
+      attempts: pick ? [pick] : [],
+      status: isCorrect ? "mastered_l1" : "missed",
+      efficiency: isCorrect ? 1.0 : 0.0,
+      had_mistake: !isCorrect,
+      needs_error_log: false,
+      needs_quick_log: !isCorrect && !prev.error_logged,
+      error_logged: !!prev.error_logged,
+      reviewAllHints: true
+    };
+    App.studentState.attempts[q.id] = nextState;
+    recordQuestionInGlobalSession(q, nextState);
+  });
+
+  const total = App.questions.length;
+  const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+  const modKey = App.activeModuleCode || "ALL";
+  if (!App.studentState.exam_submitted) App.studentState.exam_submitted = {};
+  App.studentState.exam_submitted[modKey] = {
+    score: correctCount,
+    total: total,
+    pct: pct,
+    submittedAt: new Date().toISOString()
+  };
+
+  if (window.SATTracker) {
+    window.SATTracker.track("EXAM_MODULE_SUBMIT", {
+      module: modKey,
+      score: correctCount,
+      total: total,
+      pct: pct
+    });
+  }
+
+  pauseTimer();
+  evaluateBadges(true);
+  saveLocalState();
+  renderCurrentQuestion();
+}
+
+/** Reset Exam Simulation state for the current module to allow another timed attempt. */
+function retakeExamModule() {
+  const modKey = App.activeModuleCode || "ALL";
+  if (App.studentState.exam_submitted) {
+    delete App.studentState.exam_submitted[modKey];
+  }
+  App.questions.forEach(q => {
+    if (App.studentState.exam_selections) delete App.studentState.exam_selections[q.id];
+    delete App.studentState.attempts[q.id];
+  });
+  saveLocalState();
+  renderCurrentQuestion();
+}
+
+/** Log a quick 1-tap root cause tag without forcing a blocking modal popup. */
+function logQuickErrorTag(trapLabel) {
+  const q = App.currentQuestion;
+  if (!q) return;
+  const qState = App.studentState.attempts[q.id];
+  if (!qState) return;
+  const isEn = (App.currentLang === "en");
+  const defaultDetail = isEn
+    ? `Quick tagged (${trapLabel}) after self-correction on ${q.q_label || `Q${q.id}`}.`
+    : `Ghi nhận nhanh (${trapLabel}) sau khi tự sửa câu ${q.q_label || `#${q.id}`}.`;
+
+  buildAndStoreErrorLog(q, qState, trapLabel, defaultDetail, "", "", false);
+
+  const savedBadge = document.getElementById("sqr-saved-badge");
+  if (savedBadge) savedBadge.classList.remove("hidden");
+  document.querySelectorAll("#sqr-pills .sqr-pill").forEach(p => {
+    p.classList.toggle("selected", p.dataset.trap === trapLabel);
+  });
+}
+
+/** Render inline 1-tap Quick Error Reflection and Key Strategy Takeaway strip when applicable. */
+function renderQuickTakeawayAndSmartAar(q, qState, isFinished) {
+  const sqrEl = document.getElementById("smart-quick-reflection");
+  const savedBadge = document.getElementById("sqr-saved-badge");
+  const qtEl = document.getElementById("quick-takeaway-card");
+  const qtText = document.getElementById("qt-text");
+
+  if (sqrEl) {
+    const showQuick = isFinished && qState && qState.needs_quick_log && !qState.error_logged;
+    sqrEl.classList.toggle("hidden", !showQuick);
+    if (savedBadge) savedBadge.classList.add("hidden");
+    document.querySelectorAll("#sqr-pills .sqr-pill").forEach(p => p.classList.remove("selected"));
+  }
+
+  if (qtEl && qtText) {
+    const rawTip = (q.pro_tip || q.strategic_tip || "").trim();
+    if (isFinished && rawTip) {
+      qtText.textContent = rawTip;
+      qtEl.classList.remove("hidden");
+    } else {
+      qtEl.classList.add("hidden");
+      qtText.textContent = "";
+    }
+  }
+}
+
+/** Download all localStorage SAT progress & AAR logs as a portable JSON file. */
+function exportProgressBackup() {
+  const payload = {
+    app: "vinschool-sat-team",
+    exported_at: new Date().toISOString(),
+    storage: {}
+  };
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith("bluebook_")) {
+      payload.storage[k] = localStorage.getItem(k);
+    }
+  }
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const dateTag = new Date().toISOString().slice(0, 10);
+  a.href = url;
+  a.download = `vinschool_sat_progress_backup_${dateTag}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+/** Restore progress backup from a previously exported .json file cleanly. */
+function importProgressBackup(file) {
+  if (!file) return;
+  const isEn = (App.currentLang === "en");
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    try {
+      const parsed = JSON.parse(String(ev.target.result || ""));
+      if (!parsed || !parsed.storage || typeof parsed.storage !== "object") {
+        alert(isEn ? "Invalid backup file format." : "Tệp sao lưu không đúng định dạng hợp lệ.");
+        return;
+      }
+      let restoredKeys = 0;
+      Object.entries(parsed.storage).forEach(([k, v]) => {
+        if (k.startsWith("bluebook_") && typeof v === "string") {
+          localStorage.setItem(k, v);
+          restoredKeys++;
+        }
+      });
+      loadLocalState();
+      updateModuleCardStats();
+      renderExamSelectors();
+      if (document.body.classList.contains("in-practice") && App.currentQuestion) {
+        renderCurrentQuestion();
+      }
+      alert(isEn
+        ? `✅ Restored progress backup (${restoredKeys} data records).`
+        : `✅ Đã khôi phục thành công tiến độ từ tệp sao lưu (${restoredKeys} mục dữ liệu).`);
+    } catch (err) {
+      alert(isEn ? "Could not parse backup JSON file." : "Không thể đọc tệp JSON sao lưu.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+/** Wire up V2 event listeners once at startup. */
+function initV2Enhancements() {
+  // Sync initial Practice Mode UI
+  setPracticeMode(App.practiceMode);
+
+  document.querySelectorAll(".mode-seg-btn, .hdr-mode-btn").forEach(btn => {
+    btn.addEventListener("click", () => setPracticeMode(btn.dataset.mode));
+  });
+
+  // Passage Card Highlighter & Collapse Controls
+  const passageBody = document.getElementById("passage-body-text");
+  const hlYellow = document.getElementById("btn-hl-yellow");
+  const hlCyan = document.getElementById("btn-hl-cyan");
+  const hlClear = document.getElementById("btn-hl-clear");
+  const btnTogglePassage = document.getElementById("btn-toggle-passage");
+  const btnPdfJump = document.getElementById("btn-passage-pdf-jump");
+
+  const activateHlColor = (color) => {
+    App.activeHighlightColor = color;
+    if (hlYellow) hlYellow.classList.toggle("active", color === "yellow");
+    if (hlCyan) hlCyan.classList.toggle("active", color === "cyan");
+    applyTextHighlightFromSelection(color);
+  };
+
+  if (hlYellow) hlYellow.addEventListener("click", () => activateHlColor("yellow"));
+  if (hlCyan) hlCyan.addEventListener("click", () => activateHlColor("cyan"));
+  if (hlClear) {
+    hlClear.addEventListener("click", () => {
+      const q = App.currentQuestion;
+      if (!q) return;
+      if (App.studentState.highlights) delete App.studentState.highlights[q.id];
+      saveLocalState();
+      renderPassageCard(q);
+    });
+  }
+  if (btnTogglePassage) {
+    btnTogglePassage.addEventListener("click", () => {
+      const bodyWrap = document.getElementById("passage-card-body");
+      if (!bodyWrap) return;
+      const collapsed = bodyWrap.classList.toggle("collapsed");
+      btnTogglePassage.textContent = collapsed ? "▸" : "▾";
+    });
+  }
+  if (btnPdfJump) {
+    btnPdfJump.addEventListener("click", () => {
+      const q = App.currentQuestion;
+      if (window.innerWidth <= 900 || (window.innerWidth <= 1024 && window.innerHeight > window.innerWidth)) {
+        setTabletPane("pdf");
+      } else if (DOM.btnPdfExternal && q && q.pdf_page) {
+        const msg = App.currentLang === "en"
+          ? `PDF booklet is on the left pane (Page ${q.pdf_page}). Tip: Use "Open in New Tab" in the top bar for native browser #page search.`
+          : `Đề PDF gốc nằm ở khung bên trái (Trang ${q.pdf_page}). Mẹo: Có thể bấm mở tab PDF mới ở thanh trên cùng nếu muốn cuộn nhanh theo số trang.`;
+        if (DOM.pdfPageBadge) {
+          DOM.pdfPageBadge.title = msg;
+          DOM.pdfPageBadge.classList.add("input-error");
+          setTimeout(() => DOM.pdfPageBadge.classList.remove("input-error"), 1200);
+        }
+      }
+    });
+  }
+  if (passageBody) {
+    passageBody.addEventListener("mouseup", () => applyTextHighlightFromSelection());
+    passageBody.addEventListener("touchend", () => setTimeout(() => applyTextHighlightFromSelection(), 60));
+    passageBody.addEventListener("click", (e) => {
+      const mark = e.target.closest("mark.rw-hl");
+      if (!mark || !App.currentQuestion) return;
+      const sel = window.getSelection ? window.getSelection() : null;
+      if (sel && !sel.isCollapsed) return;
+      const txt = mark.dataset.hlText;
+      const qid = App.currentQuestion.id;
+      if (txt && App.studentState.highlights && Array.isArray(App.studentState.highlights[qid])) {
+        App.studentState.highlights[qid] = App.studentState.highlights[qid].filter(h => h.text !== txt);
+        saveLocalState();
+        renderPassageCard(App.currentQuestion);
+      }
+    });
+  }
+
+  // Exam Mode Actions
+  const btnSubmitExam = document.getElementById("btn-submit-exam-mode");
+  const btnRetakeExam = document.getElementById("btn-exam-retake");
+  if (btnSubmitExam) btnSubmitExam.addEventListener("click", submitExamModule);
+  if (btnRetakeExam) btnRetakeExam.addEventListener("click", retakeExamModule);
+
+  // Smart Inline 1-Tap Quick Error Tag Actions
+  document.querySelectorAll("#sqr-pills .sqr-pill[data-trap]").forEach(btn => {
+    btn.addEventListener("click", () => logQuickErrorTag(btn.dataset.trap));
+  });
+  const btnSqrModal = document.getElementById("btn-sqr-open-modal");
+  if (btnSqrModal) {
+    btnSqrModal.addEventListener("click", () => {
+      if (App.currentQuestion) {
+        const qState = App.studentState.attempts[App.currentQuestion.id];
+        if (qState) openMandatoryReflectionModal(App.currentQuestion, qState);
+      }
+    });
+  }
+
+  // Backup / Restore JSON Progress
+  const btnExportBackup = document.getElementById("btn-export-progress");
+  const btnImportBackup = document.getElementById("btn-import-progress");
+  const inputImportBackup = document.getElementById("input-import-progress");
+  if (btnExportBackup) btnExportBackup.addEventListener("click", exportProgressBackup);
+  if (btnImportBackup && inputImportBackup) {
+    btnImportBackup.addEventListener("click", () => inputImportBackup.click());
+    inputImportBackup.addEventListener("change", (e) => {
+      if (e.target.files && e.target.files[0]) {
+        importProgressBackup(e.target.files[0]);
+        e.target.value = "";
+      }
+    });
+  }
+
+  // Desmos 5 Quick Tricks Drawer Toggle
+  const btnDesmosGuide = document.getElementById("btn-desmos-guide-toggle");
+  const desmosSheet = document.getElementById("desmos-cheatsheet");
+  if (btnDesmosGuide && desmosSheet) {
+    btnDesmosGuide.addEventListener("click", (e) => {
+      e.stopPropagation();
+      desmosSheet.classList.toggle("hidden");
+    });
+  }
 }

@@ -238,5 +238,47 @@ window.TESTS_MANIFEST = [
       { "code": "RW_CommandEvidence", "label": "Command of Evidence (223)", "label_en": "Command of Evidence (223)" }
     ],
     "item_type": "domain"
+  },
+  {
+    "id": "eqb-craft-structure",
+    "code": "eqbcraftstructure",
+    "title": "SAT Suite Question Bank: Craft & Structure (63 Câu Easy/Med/Hard)",
+    "title_en": "SAT Suite Question Bank: Craft & Structure (63 Qs)",
+    "short_title": "Domain: Craft & Structure",
+    "short_title_en": "Domain: Craft & Structure",
+    "badge": "1 Skill • 63 Câu",
+    "badge_en": "1 Skill • 63 Qs",
+    "date": "2026-EQB",
+    "dataFile": "data/eqb_craft_structure.json",
+    "poster": "poster.png",
+    "total_questions": 63,
+    "time_minutes": 75,
+    "modules_count": 1,
+    "structure_mode": "chapters",
+    "storageKey": "bluebook_eqb_craft_structure_student_state_v1",
+    "description": "Domain Craft & Structure từ College Board Educator Question Bank khởi đầu với Skill 1: Cross-Text Connections (63 câu Easy, Medium & Hard) đồng bộ 1-1 PDF gốc, tách rõ Text 1 / Text 2 kèm highlighter từ khóa và gợi ý Socratic 4 tầng.",
+    "description_en": "College Board Educator Question Bank Domain: Craft & Structure featuring Skill 1: Cross-Text Connections (63 Easy/Med/Hard Qs) synced 1-to-1 with the official PDF booklet, clean Text 1 / Text 2 view, keyword highlighter, and 4-tier Socratic hints.",
+    "category": "suite_bank",
+    "category_name": "SAT Suite Educator Question Bank",
+    "category_name_en": "SAT Suite Educator Question Bank",
+    "category_badge": "🏛️ Suite Bank",
+    "category_badge_en": "🏛️ Suite Bank",
+    "category_color": "purple",
+    "pdfDriveId": "19HnqleUIJTQXiMKdLnJr-6znsvN71PaI",
+    "pdfPreviewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/preview",
+    "pdfViewUrl": "https://drive.google.com/file/d/19HnqleUIJTQXiMKdLnJr-6znsvN71PaI/view",
+    "section": "Reading and Writing",
+    "section_en": "Reading & Writing",
+    "section_vi": "Đọc & Viết",
+    "domain": "Craft and Structure",
+    "domain_en": "Craft & Structure",
+    "domain_vi": "Bố cục & Ngữ nghĩa",
+    "skill": "Cross-Text Connections",
+    "skill_en": "Cross-Text Connections",
+    "skill_vi": "Liên kết hai văn bản (Cross-Text)",
+    "skills_list": [
+      { "code": "RW_CrossText", "label": "Cross-Text Connections (63)", "label_en": "Cross-Text Connections (63)" }
+    ],
+    "item_type": "domain"
   }
 ];

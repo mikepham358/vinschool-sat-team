@@ -166,6 +166,19 @@
                   </button>
                 </div>
 
+                <div class="progress-backup-bar" id="home-backup-bar">
+                  <span class="backup-bar-label" data-i18n="label_progress_backup">Local Progress Backup:</span>
+                  <div class="backup-bar-actions">
+                    <button type="button" class="btn-backup-action" id="btn-export-progress" title="Download all test progress & error logs as .json">
+                      <span>💾</span> <span data-i18n="btn_export_backup">Backup (.json)</span>
+                    </button>
+                    <button type="button" class="btn-backup-action" id="btn-import-progress" title="Restore progress from a saved .json backup">
+                      <span>📥</span> <span data-i18n="btn_import_backup">Restore</span>
+                    </button>
+                    <input type="file" id="input-import-progress" accept=".json,application/json" class="hidden">
+                  </div>
+                </div>
+
                 <div class="m3-target-selector">
                   <label class="target-label" data-i18n="label_target_score">Expected Target Score Level *</label>
                   <div class="target-chips" id="target-chips-container">
@@ -234,6 +247,14 @@
                   </div>
                 </div>
 
+                <div class="m3-mode-selector" id="home-mode-selector">
+                  <label class="target-label" data-i18n="label_practice_mode">Practice Mode</label>
+                  <div class="mode-segmented-control" id="home-mode-toggle">
+                    <button type="button" class="mode-seg-btn active" data-mode="tutor" data-i18n="mode_tutor_full">🎓 Socratic Tutor (3-Attempt Hints)</button>
+                    <button type="button" class="mode-seg-btn" data-mode="exam" data-i18n="mode_exam_full">⏱️ Bluebook Exam (Timed Mock)</button>
+                  </div>
+                </div>
+
                 <div class="hero-actions">
                   <button type="button" class="btn-google-primary btn-large" id="btn-home-start-practice">
                     <span data-i18n="btn_start_practice">Start SAT Practice Now 🚀</span>
@@ -297,10 +318,10 @@
           <!-- Category Filter Bar (All / Books / Tests) -->
           <div class="exams-filter-bar" id="exams-filter-bar">
             <button type="button" class="btn-filter-tag active" data-filter="all">
-              <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">10</span>)
+              <span class="filter-icon">🌟</span> <span data-i18n="filter_all">All Sources</span> (<span id="filter-count-all">11</span>)
             </button>
             <button type="button" class="btn-filter-tag" data-filter="suite">
-              <span class="filter-icon">🏛️</span> <span data-i18n="filter_suite">Question Bank (Suite)</span> (<span id="filter-count-suite">1</span>)
+              <span class="filter-icon">🏛️</span> <span data-i18n="filter_suite">Question Bank (Suite)</span> (<span id="filter-count-suite">2</span>)
             </button>
             <button type="button" class="btn-filter-tag" data-filter="books">
               <span class="filter-icon">📚</span> <span data-i18n="filter_books">Prep Books & Guides</span> (<span id="filter-count-books">5</span>)
@@ -538,6 +559,10 @@
           <span class="sc-val" id="header-session-count-val">0</span>
           <span class="sc-lbl" data-i18n="session_counter_label">questions</span>
         </button>
+        <div class="header-mode-switch" id="header-mode-switch" title="Switch Practice Mode: Socratic Tutor vs Timed Bluebook Exam">
+          <button type="button" class="hdr-mode-btn active" data-mode="tutor" id="btn-hdr-mode-tutor" data-i18n="mode_tutor_short">🎓 Tutor</button>
+          <button type="button" class="hdr-mode-btn" data-mode="exam" id="btn-hdr-mode-exam" data-i18n="mode_exam_short">⏱️ Exam</button>
+        </div>
         <button class="tool-btn btn-reset-test header-cluster-reset" id="btn-reset-test" title="Reset Test Progress">
           <span class="tool-icon">🔄</span>
           <span class="tool-text" data-i18n="btn_reset">Reset</span>
@@ -673,6 +698,29 @@
           </label>
         </div>
 
+        <!-- Interactive Reading Passage & R&W Keyword Highlighter Card -->
+        <div class="passage-card hidden" id="passage-card">
+          <div class="passage-card-header">
+            <div class="passage-header-left">
+              <span class="passage-card-title" id="passage-card-title" data-i18n="passage_card_title">📄 Passage &amp; Prompt</span>
+              <button type="button" class="btn-passage-pdf-jump" id="btn-passage-pdf-jump" title="Jump to left PDF viewer">
+                📄 <span id="passage-pdf-page-chip">PDF p.1</span>
+              </button>
+            </div>
+            <div class="passage-hl-toolbar" id="passage-hl-toolbar" title="Select text to highlight keywords (tap mark to remove)">
+              <button type="button" class="hl-tool-btn active" id="btn-hl-yellow" data-color="yellow" title="Highlight Yellow (Keywords)">🟡 <span class="hl-lbl" data-i18n="hl_yellow">Highlight</span></button>
+              <button type="button" class="hl-tool-btn" id="btn-hl-cyan" data-color="cyan" title="Highlight Blue (Claims/Evidence)">🔵</button>
+              <button type="button" class="hl-tool-btn" id="btn-hl-clear" title="Clear all highlights on this question" data-i18n-title="hl_clear_title">🧹</button>
+              <button type="button" class="hl-tool-btn" id="btn-toggle-passage" title="Collapse/Expand Passage">▾</button>
+            </div>
+          </div>
+          <div class="passage-card-body" id="passage-card-body">
+            <div class="passage-visual-note hidden" id="passage-visual-note"></div>
+            <div class="passage-body-text" id="passage-body-text"></div>
+            <div class="passage-prompt-text" id="passage-prompt-text"></div>
+          </div>
+        </div>
+
         <!-- ================= RESPONSE INPUT AREA ================= -->
         <!-- 1. Multiple-Choice Response Area (A, B, C, D) -->
         <div class="response-area" id="mcq-response-area">
@@ -731,10 +779,51 @@
           </div>
         </div>
 
+        <!-- Exam Mode Bar (Visible only in Timed Bluebook Exam Simulation Mode) -->
+        <div class="exam-mode-bar hidden" id="exam-mode-bar">
+          <div class="exam-mode-info">
+            <span class="exam-mode-dot"></span>
+            <span id="exam-mode-progress-text">Bluebook Exam Mode • Answered 0/27</span>
+          </div>
+          <button type="button" class="btn-submit btn-exam-submit" id="btn-submit-exam-mode" data-i18n="btn_submit_exam">Finish &amp; Grade Module ➔</button>
+        </div>
+
+        <!-- Exam Result Summary Banner (Visible after grading Exam Mode) -->
+        <div class="exam-result-banner hidden" id="exam-result-banner">
+          <div class="exam-result-main">
+            <strong id="exam-result-score">Module Score: 0/0 (0%)</strong>
+            <span id="exam-result-detail"></span>
+          </div>
+          <div class="exam-result-actions">
+            <button type="button" class="btn-exam-action" id="btn-exam-retake" data-i18n="btn_exam_retake">🔄 Retake Module</button>
+          </div>
+        </div>
+
         <!-- Alert Status Banner -->
         <div class="status-alert hidden" id="status-alert">
           <span class="alert-icon" id="alert-icon">✅</span>
           <span class="alert-text" id="alert-text" data-i18n="alert_text_default">Verification Result</span>
+        </div>
+
+        <!-- Smart Inline 1-Tap Quick Reflection (Low-Friction AAR for Self-Corrected Mistakes) -->
+        <div class="smart-quick-reflection hidden" id="smart-quick-reflection">
+          <div class="sqr-header">
+            <span class="sqr-title" id="sqr-title" data-i18n="sqr_title">⚡ 1-Tap Quick Error Tag (No popup needed — keep your flow):</span>
+            <span class="sqr-saved hidden" id="sqr-saved-badge" data-i18n="sqr_saved">✓ Saved to Error Log</span>
+          </div>
+          <div class="sqr-pills" id="sqr-pills">
+            <button type="button" class="sqr-pill" data-trap="Careless / Keyword Oversight" data-i18n="sqr_careless">🎯 Careless / Keyword Miss</button>
+            <button type="button" class="sqr-pill" data-trap="Conceptual Gap" data-i18n="sqr_concept">🧠 Concept Gap</button>
+            <button type="button" class="sqr-pill" data-trap="Trap / Distractor Confusion" data-i18n="sqr_trap">🪤 SAT Trap</button>
+            <button type="button" class="sqr-pill" data-trap="Time / Pacing Pressure" data-i18n="sqr_pacing">⏱️ Time Pressure</button>
+            <button type="button" class="sqr-pill sqr-pill-detail" id="btn-sqr-open-modal" data-i18n="sqr_detail">📝 Detailed Note</button>
+          </div>
+        </div>
+
+        <!-- Concise 1-2 Line Strategy Takeaway Card (Unlocked when question finished) -->
+        <div class="quick-takeaway-card hidden" id="quick-takeaway-card">
+          <div class="qt-badge" id="qt-badge">⚡ KEY TAKEAWAY</div>
+          <div class="qt-text" id="qt-text"></div>
         </div>
 
 
@@ -857,7 +946,19 @@
         <span class="calc-drag-handle" title="Drag to move">⠿</span>
         <span>🧮 Desmos | Graphing Calculator (Digital SAT Standard)</span>
       </div>
-      <button class="btn-close-modal" id="btn-close-calculator" title="Close Desmos Calculator">✕</button>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button type="button" class="btn-desmos-guide-toggle" id="btn-desmos-guide-toggle" data-i18n="btn_desmos_guide">💡 5 SAT Tricks</button>
+        <button class="btn-close-modal" id="btn-close-calculator" title="Close Desmos Calculator">✕</button>
+      </div>
+    </div>
+    <div class="desmos-cheatsheet hidden" id="desmos-cheatsheet">
+      <div class="desmos-cheat-grid">
+        <div class="cheat-item"><strong>1. Linear / Quadratic Regression</strong><code>+ Table → y1 ~ mx1 + b</code> hoặc <code>y1 ~ ax1^2 + bx1 + c</code></div>
+        <div class="cheat-item"><strong>2. Solve System / Equation</strong>Nhập cả 2 vế <code>y = ...</code> → Chạm giao điểm lấy <code>(x, y)</code></div>
+        <div class="cheat-item"><strong>3. Count Solutions (No/Inf)</strong>Thêm tham số <code>a</code> làm slider → Kéo kiểm tra cắt tại 0, 1 hay nhiều điểm</div>
+        <div class="cheat-item"><strong>4. Circle / Vertex Max-Min</strong>Nhập thẳng <code>x^2+4x+y^2+12y=24</code> → Chạm tâm/đỉnh xem tọa độ</div>
+        <div class="cheat-item"><strong>5. Fraction Toggle &amp; Mean</strong>Bấm nút <code>[a/b]</code> bên trái kết quả để đổi phân số; gõ <code>mean(1,2,3)</code> / <code>median(...)</code></div>
+      </div>
     </div>
     <div class="calc-modal-body">
       <iframe src="https://www.desmos.com/calculator" frameborder="0"></iframe>

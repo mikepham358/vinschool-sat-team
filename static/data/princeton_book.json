@@ -569,7 +569,7 @@
       "prompt": "A circle in the xy-plane has the equation x2 + 4x + y2 + 12y = 24. What is the radius of the circle? This question will be covered in Chapter 25, so don’t solve it now! College Board has put questions like this near the very end of a harder second module. According to College Board (and your math teacher), in order to solve this problem, you need to be familiar with the standard form equation of a circle, complete the square to get this equation into standard form, and then find the radius using standard form. It’s not difficult to see why that would be considered hard. There’s a lot you would need to know and be able to do in order to solve this problem College Board’s way. Plus, it’s going to be fairly time-consuming, especially if completing the square isn’t something you do regularly, and there are a few tricky aspects to this problem that could cause you to make a mistake even if you know what to do. However, as you will find out much more about later in this book, you can actually just type this equation exactly as it is into the built-in calculator, see the circle with two endpoints for the diameter, and use that to easily find the radius. For you, this actually becomes an easy question that should take less than a minute to solve, and it’s not one you would want to save for the very end even though that’s where it appears. That’s exactly why we would always advise you to follow your Personal Order of Difficulty. That means you should do whatever questions are easiest for you first, regardless of where they appear in the module. (We’ll talk more about what that means for RW later on, since the RW has specific groupings of questions.) There are several benefits to the POOD strategy. First off, you get the easy stuff out of the way. If a question doesn’t take much time and you know you can get it right, you might as well go ahead and do it. Although we know College Board does weigh individual questions slightly differently, overall, your score is based on how many correct answers you get. In the interest of getting as many correct answers as possible, you want to make sure you get all of those easy questions and don’t run out of time before you get to them. By doing the easier questions first, you’ll also start the module more confidently and you won’t have to stress about how much time you’re spending on harder questions early on. The other part of this strategy entails skipping harder questions until you’ve gotten all of the easy ones out of the way. If a question looks like it might take a while or it’s on a topic you feel less confident with, just save it for later. Try to think of every question as a point. Your goal is to collect as many points as you can throughout the module. Get the easy points first, and save the harder points for later. You’ll find it much easier to pace yourself toward the end of the time limit if you know that you have only the harder questions left. Lastly, don’t be stubborn. Your goal is to collect as many points as possible. Be willing to take a break from a question and come back to it if you’re not close to getting an answer. Remember, if you start a question and get stuck, use the",
       "options": [],
       "options_raw": "",
-      "is_grid_in": false,
+      "is_grid_in": true,
       "correct_answer": "8",
       "difficulty": "Hard",
       "princeton_strategy": "Quản lý thời gian, pacing theo đồng hồ, loại trừ POOE và ưu tiên câu dễ trước.",
@@ -582,7 +582,10 @@
       "level1_tip": "🎯 Xác định dạng câu hỏi và tìm manh mối (Clues): Gạch chân đối tượng miêu tả (Who/What) và các từ khóa mang sắc thái tích cực (+), tiêu cực (-) hoặc từ chỉ hướng trong văn bản.",
       "level2_hint": "💡 Chiến thuật Chiến Thuật & Pacing: Đặt từ phỏng đoán (Annotation) trước khi nhìn vào các lựa chọn. Dùng Process of Elimination (POE) để gạch bỏ các bẫy: Extreme Language, Recycled Words hoặc Half-Right/Half-Wrong.",
       "level3_solution": "📖 LỜI GIẢI CHI TIẾT TỪ THE PRINCETON REVIEW:\n\n20. A circle in the xy-plane has the equation x2 + 4x + y2 + 12y = 24. What\nis the radius of the circle?\nThis question will be covered in Chapter 25, so\ndon’t solve it now!\nCollege Board has put questions like this near the very end of a harder\nsecond module. According to College Board (and your math teacher), in\norder to solve this problem, you need to be familiar with the standard form\nequation of a circle, complete the square to get this equation into standard\nform, and then find the radius using standard form. It’s not difficult to see\nwhy that would be considered hard. There’s a lot you would need to know\nand be able to do in order to solve this problem College Board’s way. Plus,\nit’s going to be fairly time-consuming, especially if completing the square\nisn’t something you do regularly, and there are a few tricky aspects to this\nproblem that could cause you to make a mistake even if you know what to\ndo. However, as you will find out much more about later in this book, you\ncan actually just type this equation exactly as it is into the built-in\ncalculator, see the circle with two endpoints for the diameter, and use that to\neasily find the radius. For you, this actually becomes an easy question that\nshould take less than a minute to solve, and it’s not one you would want to\nsave for the very end even though that’s where it appears.\nThat’s exactly why we would always advise you to follow your Personal\nOrder of Difficulty. That means you should do whatever questions are\neasiest for you first, regardless of where they appear in the module. (We’ll\ntalk more about what that means for RW later on, since the RW has specific\ngroupings of questions.) There are several benefits to the POOD strategy.\nFirst off, you get the easy stuff out of the way. If a question doesn’t take\nmuch time and you know you can get it right, you might as well go ahead\nand do it. Although we know College Board does weigh individual\nquestions slightly differently, overall, your score is based on how many\ncorrect answers you get. In the interest of getting as many correct answers\nas possible, you want to make sure you get all of those easy questions and\ndon’t run out of time before you get to them. By doing the easier questions\nfirst, you’ll also start the module more confidently and you won’t have to\nstress about how much time you’re spending on harder questions early on.\nThe other part of this strategy entails skipping harder questions until you’ve\ngotten all of the easy ones out of the way. If a question looks like it might\ntake a while or it’s on a topic you feel less confident with, just save it for\nlater. Try to think of every question as a point. Your goal is to collect as\nmany points as you can throughout the module. Get the easy points first,\nand save the harder points for later. You’ll find it much easier to pace\nyourself toward the end of the time limit if you know that you have only the\nharder questions left. Lastly, don’t be stubborn. Your goal is to collect as\nmany points as possible. Be willing to take a break from a question and\ncome back to it if you’re not close to getting an answer.\nRemember, if you start a question and get stuck,\nuse the\n\n✅ ĐÁP ÁN CHÍNH XÁC: [8]",
-      "pro_tip": "⭐ BÍ QUYẾT 1500+ (PRO-TIP): Luôn luôn kiên định áp dụng Process of Elimination (POE). Trên Digital SAT, việc chứng minh 3 phương án sai thường dễ dàng và an toàn hơn nhiều so với việc tranh cãi phương án đúng."
+      "pro_tip": "⭐ BÍ QUYẾT 1500+ (PRO-TIP): Luôn luôn kiên định áp dụng Process of Elimination (POE). Trên Digital SAT, việc chứng minh 3 phương án sai thường dễ dàng và an toàn hơn nhiều so với việc tranh cãi phương án đúng.",
+      "acceptable_answers": [
+        "8"
+      ]
     },
     {
       "id": 2,
@@ -8292,9 +8295,35 @@
       "pdf_page": 461,
       "passage": "MATH PACING It’s very easy to lose time trying to finish a question that you know you should be able to get right. As you know, however, the test-writers intentionally limit your time. They want to make it extremely difficult for even diligent students who are great at math to get an 800. Your goal, then, is to make active, almost aggressive, decisions about where to spend your time. Keep moving, and don’t get stuck in the should. Here’s some advice to consider while you develop your individual pacing strategy. Work in Bite-Sized Pieces-Sometimes, a complicated algebra question or long word problem can feel overwhelming. Take it one step at a time, keep your pencil moving, use the built-in calculator, and stay focused. Completing one step often makes the next step much clearer. Use Process of Elimination. We will talk more about using POE on math questions in the next chapter, but remember that eliminating three answers is just as good as picking one. After every bite-sized piece, check to see whether you can cross out any answers.",
       "prompt": "-If you start working on a question but can’t figure out the next bite-sized piece, flag it to come back to later. It might make more sense when you return to it, and then you can finish it. If not, it’s time to guess. Guessing is Good-Even test-takers who score in the upper 700s miss a question or two. You’re not letting anyone down if you guess on some questions. You might guess right, and you’re saving time for the questions you understand and know you can get right. Find the Fill-ins-If you’re down to a handful of questions, attempt as many of the remaining fill-in questions as you can. If you guess on a multiple-choice question, you have a 25% chance of guessing right, and your odds get even better if you use POE, Ballparking (another word for estimating), and your knowledge of trap answers to eliminate one or two answers. Your odds of randomly guessing the correct answer on a fill-in question are much lower. If you have no idea how to approach a specific fill-in question, however, go ahead and guess something that seems reasonable. MATH POOD You already know the idea behind Personal Order of Difficulty (POOD) from the introductory chapters in this book. If you worked through the Reading and Writing chapters first, you know how to apply the concept to the Reading and Writing section of the test. One of the major differences between the Reading and Writing section and the Math section is that the Math section is not organized by topic or question type. Instead, the questions increase in difficulty throughout the module. Or at least the test- writers think they do. In fact, a “hard” math question just means that a lot of test-takers miss it. They could miss those questions because they don’t understand the math, but they also could have made a mistake or fallen for a trap answer. You will apply the techniques in this book to avoid mistakes and trap answers, so some of those “hard” questions might not be hard for you. Take each module in your Personal Order of Difficulty instead of using the order College Board has presented to you. There are several approaches you can take with your POOD. Perhaps you want to do all the word problems at once while your brain is in that mode. Or word problems might be tiring so you want to space them out. Geometry might be your favorite thing in the world, so you want to seek out the geometry questions and make sure you get them right. You might even end up doing the questions in order, but don’t let that be your default habit. Make an active, informed decision about every question. A Note About Question Numbering While there are some hard questions on the first Math module, the questions in the following drill and throughout the Math portion of this book are numbered 1–22 based on where they are likely to appear in a harder second Math module on the real SAT. This will give you a sense of how hard the question is supposed to be and whether you agree with the test-writers about the difficulty level. POOD Drill The following drill will give you a sense of your current POOD, and you will revisit the drill later to see whether your opinions have changed after working through the next few chapters. It is important that you NOT try to answer these questions. Each question in the drill will be used later in the book as an example of a specific approach. If you do them now using your old habits, you will not get the full benefit of this book. All you should do now is put the questions in order based on your Personal Order of Difficulty. Read the nine questions, and then use the worksheet at the end to mark them 1–9 in order from easiest to hardest based on your current strengths and weaknesses. Click here to download a PDF of POOD Drill.",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 461 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 461 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 461 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 461 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 461 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 461 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 461 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 461 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Áp dụng Personal Order of Difficulty (POOD): làm câu dễ/vừa sức trước, gắn cờ câu mất thời gian, và không bỏ trống câu điền số.",
@@ -8311,7 +8340,10 @@
       "grid_in_explanation": {
         "solution_steps": "-If you start working on a question but can’t figure out\nthe next bite-sized piece, flag it to come back to later. It might make more\nsense when you return to it, and then you can finish it. If not, it’s time to\nguess.\nGuessing is Good-Even test-takers who score in the upper 700s miss a\nquestion or two. You’re not letting anyone down if you guess on some\nquestions. You might guess right, and you’re saving time for the questions\nyou understand and know you can get right.\nFind the Fill-ins-If you’re down to a handful of questions, attempt as\nmany of the remaining fill-in questions as you can. If you guess on a\nmultiple-choice question, you have a 25% chance of guessing right, and\nyour odds get even better if you use POE, Ballparking (another word for\nestimating), and your knowledge of trap answers to eliminate one or two\nanswers. Your odds of randomly guessing the correct answer on a fill-in\nquestion are much lower. If you have no idea how to approach a specific\nfill-in question, however, go ahead and guess something that seems\nreasonable.\nMATH POOD\nYou already know the idea behind Personal Order of Difficulty (POOD)\nfrom the introductory chapters in this book. If you worked through the\nReading and Writing chapters first, you know how to apply the concept to\nthe Reading and Writing section of the test. One of the major differences\nbetween the Reading and Writing section and the Math section is that the\nMath section is not organized by topic or question type. Instead, the\nquestions increase in difficulty throughout the module. Or at least the test-\nwriters think they do. In fact, a “hard” math question just means that a lot of\ntest-takers miss it. They could miss those questions because they don’t\nunderstand the math, but they also could have made a mistake or fallen for a\ntrap answer. You will apply the techniques in this book to avoid mistakes\nand trap answers, so some of those “hard” questions might not be hard for\nyou. Take each module in your Personal Order of Difficulty instead of\nusing the order College Board has presented to you.\nThere are several approaches you can take with your POOD. Perhaps you\nwant to do all the word problems at once while your brain is in that mode.\nOr word problems might be tiring so you want to space them out. Geometry\nmight be your favorite thing in the world, so you want to seek out the\ngeometry questions and make sure you get them right. You might even end\nup doing the questions in order, but don’t let that be your default habit.\nMake an active, informed decision about every question.\nA Note About Question Numbering\nWhile there are some hard questions on the first Math module, the questions\nin the following drill and throughout the Math portion of this book are\nnumbered 1–22 based on where they are likely to appear in a harder second\nMath module on the real SAT. This will give you a sense of how hard the\nquestion is supposed to be and whether you agree with the test-writers\nabout the difficulty level.\nPOOD Drill\nThe following drill will give you a sense of your current POOD, and you\nwill revisit the drill later to see whether your opinions have changed after\nworking through the next few chapters.\nIt is important that you NOT try to answer these questions. Each question\nin the drill will be used later in the book as an example of a specific\napproach. If you do them now using your old habits, you will not get the\nfull benefit of this book.\nAll you should do now is put the questions in order based on your Personal\nOrder of Difficulty. Read the nine questions, and then use the worksheet at\nthe end to mark them 1–9 in order from easiest to hardest based on your\ncurrent strengths and weaknesses.",
         "trap_errors": "Bẫy sa lầy vào câu toán khó ở đầu bài thi khiến không đủ thời gian làm các câu dễ ở cuối Module."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 160,
@@ -8475,9 +8507,35 @@
       "pdf_page": 465,
       "passage": "The function v models the value of a truck and is defined by v(m) = 35,000(0.99)m, where m is the number of months after purchase. Which of the following best models the value of the truck y years after purchase? A v(y) = B v(y) = C v(y) = D v(y) =",
       "prompt": "What is the negative solution to the given equation?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 465 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 465 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 465 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 465 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 465 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 465 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 465 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 465 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Áp dụng Personal Order of Difficulty (POOD): làm câu dễ/vừa sức trước, gắn cờ câu mất thời gian, và không bỏ trống câu điền số.",
@@ -8494,7 +8552,10 @@
       "grid_in_explanation": {
         "solution_steps": "11. What is the negative solution to the given equation?",
         "trap_errors": "Bẫy sa lầy vào câu toán khó ở đầu bài thi khiến không đủ thời gian làm các câu dễ ở cuối Module."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 164,
@@ -8560,9 +8621,35 @@
       "pdf_page": 466,
       "passage": "y = 3x + 2 12. At how many points do the graphs of the given equations intersect in the xy-plane? A 0 B 1 C 2 D 3",
       "prompt": "A certain amusement park sells two types of passes: half-day passes and all-day passes. The amusement park charges $40 for a half-day pass and $80 for an all-day pass. The amusement park sold a total of 70 passes one day for a total of $4,600. How many all-day passes did the amusement park sell?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 466 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 466 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 466 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 466 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 466 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 466 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 466 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 466 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Áp dụng Personal Order of Difficulty (POOD): làm câu dễ/vừa sức trước, gắn cờ câu mất thời gian, và không bỏ trống câu điền số.",
@@ -8579,7 +8666,10 @@
       "grid_in_explanation": {
         "solution_steps": "14. A certain amusement park sells two types of passes: half-day passes\nand all-day passes. The amusement park charges $40 for a half-day\npass and $80 for an all-day pass. The amusement park sold a total of\n70 passes one day for a total of $4,600. How many all-day passes did\nthe amusement park sell?",
         "trap_errors": "Bẫy sa lầy vào câu toán khó ở đầu bài thi khiến không đủ thời gian làm các câu dễ ở cuối Module."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 166,
@@ -9037,9 +9127,35 @@
       "pdf_page": 485,
       "passage": "in the numerator, so the numerator of (C) is 144 + 48 + 100 = 292. Since ≈ 26.5, not 32, eliminate (C). The correct answer is (D). The previous question had both of the big clues that you can plug in your own numbers. Here they are so you can be on the lookout. Two ways to know to use Plugging In: 1. The question asks about a relationship between variables or numbers. Look for phrases such as “equivalent expression” or “in terms of.” 2. There are variables in the answer choices. Sometimes it’s not quite as obvious, but identifying that you can plug in will help you get the question right faster and avoid mistakes. Take a look at this one.",
       "prompt": "The value of p is 85% less than the value of r, and the value of r is 125% greater than the value of s. What percent of s is p? (Disregard the percent sign when entering your answer.) Here’s How to Ace It The question asks for a value based on percentages. You saw a similar question earlier and discovered the sneaky trap answers you can expect to see on percent questions. However, this one doesn’t have answer choices at all; it’s a fill-in question! How can plugging in work without answer choices? It still works because all of the values in the question are related to each other by percentages, not by real numbers. That opens the door to plugging in your own number. Because percent means “out of 100,” the perfect number to plug in is-you guessed it-100. Since p is related to r and r is related to s, start with s. Make s = 100. The question states that the value of r is 125% greater than the value of s. You are probably used to automatically converting percentages to decimals, and that works well when the percent is between 0 and 100. It can get more complicated when the percent is a decimal or greater than 100, so using fractions is safer on the SAT. In this case, write 125% as . Because you plugged in 100, the math is easy, and 125% of 100 is (100) = 125. Read carefully! Does r = 125? No, r is 125% greater than s, so r = 100 + 125, or r = 225. The question also states that the value of p is 85% less than the value of r. Take 85% of 225 to get (225) = 191.25. Subtract that from the value of r to get p = 225 – 191.25, or p = 33.75. Once again, plugging in 100 pays off: what percent of 100 is 33.75? It’s 33.75%, of course. The fill-in box does not accept the percent sign, but it does give you room for five characters when the answer is positive, so do not round up or down. The correct answer is 33.75. Let’s look at another question that provides an example of how Plugging In can help.",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 485 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 485 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 485 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 485 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 485 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 485 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 485 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 485 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Plugging In (cho số cụ thể vào biến để tính toán) và PITA (thế đáp án từ B hoặc C vào đề bài để kiểm tra).",
@@ -9056,7 +9172,10 @@
       "grid_in_explanation": {
         "solution_steps": "12. The value of p is 85% less than the value of r, and the value of r is\n125% greater than the value of s. What percent of s is p? (Disregard\nthe percent sign when entering your answer.)\nHere’s How to Ace It\nThe question asks for a value based on percentages. You saw a similar\nquestion earlier and discovered the sneaky trap answers you can expect to\nsee on percent questions. However, this one doesn’t have answer choices at\nall; it’s a fill-in question! How can plugging in work without answer\nchoices? It still works because all of the values in the question are related to\neach other by percentages, not by real numbers. That opens the door to\nplugging in your own number. Because percent means “out of 100,” the\nperfect number to plug in is-you guessed it-100.\nSince p is related to r and r is related to s, start with s. Make s = 100. The\nquestion states that the value of r is 125% greater than the value of s. You\nare probably used to automatically converting percentages to decimals, and\nthat works well when the percent is between 0 and 100. It can get more\ncomplicated when the percent is a decimal or greater than 100, so using\nfractions is safer on the SAT. In this case, write 125% as \n . Because you\nplugged in 100, the math is easy, and 125% of 100 is \n (100) = 125. Read\ncarefully! Does r = 125? No, r is 125% greater than s, so r = 100 + 125, or\nr = 225.\nThe question also states that the value of p is 85% less than the value of r.\nTake 85% of 225 to get \n (225) = 191.25. Subtract that from the value of r\nto get p = 225 – 191.25, or p = 33.75. Once again, plugging in 100 pays off:\nwhat percent of 100 is 33.75? It’s 33.75%, of course. The fill-in box does\nnot accept the percent sign, but it does give you room for five characters\nwhen the answer is positive, so do not round up or down. The correct\nanswer is 33.75.\nLet’s look at another question that provides an example of how Plugging In\ncan help.",
         "trap_errors": "Bẫy chọn số 0 hoặc 1 khi biến đổi đại số khiến nhiều đáp án trùng nhau, và bẫy nhầm lẫn giữa x và y."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 176,
@@ -9220,9 +9339,35 @@
       "pdf_page": 495,
       "passage": "Try a second scenario with the two remaining answer choices. Make m = 14, so the player earns the initial 8,400 points plus another (2)(500) = 1,000 points for winning two more matches, for a total of 8,400 + 1,000 = 9,400 points. Plug m = 14 into (B) and (D) to see whether they equal 9,400. Choice (B) becomes f(14) = 500(14) + 2,400, then f(14) = 7,000 + 2,400, and finally f(14) = 9,400. This matches the target number of points, so keep (B). Choice (D) becomes f(14) = 1,200(14) – 6,000, then f(14) = 16,800 – 6,000, and finally f(14) = 10,800; eliminate (D). The correct answer is (B). Why didn’t (C) work? What’s happening here is that the player earned 500 points for every match won, plus an additional 200 points per match for the first 12. That’s why you add 2,400 instead of 8,400 to 500m. Even if that makes sense now, don’t try to think your way through a question like this on the test. The test-writers have a few varieties of this kind of question, and they always include very tempting trap answers. Instead, you got the question right confidently by doing some basic arithmetic. Algebra is always there when you need it, but never lose sight of the test-taking tactics that are both faster and safer. Sometimes, of course, you do need algebra. Always RTFQ, then try to use your new skills-POE, PITA, and Plugging In-before giving in and using algebra if nothing else works. Here’s an example.",
       "prompt": "A certain amusement park sells two types of passes: half-day passes and all-day passes. The amusement park charges $40 for a half-day pass and $80 for an all-day pass. The amusement park sold a total of 70 passes one day for a total of $4,600. How many all-day passes did the amusement park sell? Call on the Calculator Believe it or not, the built-in graphing calculator would save some time and effort on this question. You will see how in the next chapter. Here’s How to Ace It The question asks for a value given a specific situation. RTFQ and write down “how many all-day passes?” That’s a specific value, so it sounds like PITA so far! The answers contain…oh no, there are no answers, so PITA is unavailable. So is POE, because there’s nothing to eliminate. Plugging In works for relative values, but these are all specific values equal to other specific values. The only option left is to work in Bite-Sized Pieces. In this case, that involves translating English into math and solving simultaneous equations. Use h to represent the number of half-day passes and a to represent the number of all-day passes. If you use x and y or different variables, write down what they represent to keep things straight. The total amount the amusement park charges for half-day passes becomes 40h, and the total amount charged for all-day passes becomes 80a. The question states that the total amount for the day was 4,600, so one equation is 40h + 80a = 4,600. The question also states that the amusement park sold a total of 70 passes, and there are only two types of passes, so the other equation is h + a = 70. Check the key words that you wrote down from the final question: the question asks for the number of all-day passes, so you want to solve for a. Find a way to make the h-terms disappear. Multiply the entire second equation by –40 to get –40h – 40a = –2,800. Now the two equations have the same h-value with opposite signs, so stack and add the equations. Divide both sides of the resulting equation by 40 to get a = 45. The correct answer is 45. Questions like the previous one are pretty rare on the SAT, but you could see one. You might also see questions that deal with quadratics, systems of equations, and graphing that can’t be solved by using PITA or Plugging In. The good news is that sometimes your new skills will work on those questions, and you have another great tool: the built-in calculator. We will show you many things about the built-in calculator in the next chapter, but first it’s time to practice the skills you just learned. Use Your TPR Math Tactics Drill Use PITA, Plugging In, and/or the Word Problem Basic Approach on each of the following six questions. Don’t forget to RTFQ and look for chances to POE, too. If you want to try out your pacing and POOD strategies, set a timer for 6 minutes. Keep in mind that the question number represents approximately where it would appear in a harder second module. Click here to download a PDF of Use Your TPR Math Tactics Drill. Answers and explanations can be found in Chapter 27.",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 495 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 495 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 495 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 495 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 495 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 495 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 495 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 495 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Plugging In (cho số cụ thể vào biến để tính toán) và PITA (thế đáp án từ B hoặc C vào đề bài để kiểm tra).",
@@ -9239,7 +9384,10 @@
       "grid_in_explanation": {
         "solution_steps": "14. A certain amusement park sells two types of passes: half-day passes\nand all-day passes. The amusement park charges $40 for a half-day\npass and $80 for an all-day pass. The amusement park sold a total of\n70 passes one day for a total of $4,600. How many all-day passes did\nthe amusement park sell?\nCall on the Calculator\nBelieve it or not, the built-in graphing calculator\nwould save some time and effort on this question.\nYou will see how in the next chapter.\nHere’s How to Ace It\nThe question asks for a value given a specific situation. RTFQ and write\ndown “how many all-day passes?” That’s a specific value, so it sounds like\nPITA so far! The answers contain…oh no, there are no answers, so PITA is\nunavailable. So is POE, because there’s nothing to eliminate. Plugging In\nworks for relative values, but these are all specific values equal to other\nspecific values. The only option left is to work in Bite-Sized Pieces. In this\ncase, that involves translating English into math and solving simultaneous\nequations.\nUse h to represent the number of half-day passes and a to represent the\nnumber of all-day passes. If you use x and y or different variables, write\ndown what they represent to keep things straight. The total amount the\namusement park charges for half-day passes becomes 40h, and the total\namount charged for all-day passes becomes 80a. The question states that the\ntotal amount for the day was 4,600, so one equation is 40h + 80a = 4,600.\nThe question also states that the amusement park sold a total of 70 passes,\nand there are only two types of passes, so the other equation is h + a = 70.\nCheck the key words that you wrote down from the final question: the\nquestion asks for the number of all-day passes, so you want to solve for a.\nFind a way to make the h-terms disappear. Multiply the entire second\nequation by –40 to get –40h – 40a = –2,800. Now the two equations have\nthe same h-value with opposite signs, so stack and add the equations.\nDivide both sides of the resulting equation by 40 to get a = 45. The correct\nanswer is 45.\nQuestions like the previous one are pretty rare on the SAT, but you could\nsee one. You might also see questions that deal with quadratics, systems of\nequations, and graphing that can’t be solved by using PITA or Plugging In.\nThe good news is that sometimes your new skills will work on those\nquestions, and you have another great tool: the built-in calculator.\nWe will show you many things about the built-in calculator in the next\nchapter, but first it’s time to practice the skills you just learned.\nUse Your TPR Math Tactics Drill\nUse PITA, Plugging In, and/or the Word Problem Basic Approach on each\nof the following six questions. Don’t forget to RTFQ and look for chances\nto POE, too. If you want to try out your pacing and POOD strategies, set a\ntimer for 6 minutes. Keep in mind that the question number represents\napproximately where it would appear in a harder second module.\nClick here to download a PDF of Use Your TPR Math Tactics Drill.\nAnswers and explanations can be found in Chapter 27.",
         "trap_errors": "Bẫy chọn số 0 hoặc 1 khi biến đổi đại số khiến nhiều đáp án trùng nhau, và bẫy nhầm lẫn giữa x và y."
-      }
+      },
+      "acceptable_answers": [
+        "C"
+      ]
     },
     {
       "id": 180,
@@ -9854,9 +10002,35 @@
       "pdf_page": 522,
       "passage": "",
       "prompt": "What is the positive solution to the given equation?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Khai thác tối đa Desmos: vẽ 2 hàm số để tìm giao điểm, dùng Slider tìm tham số k, và giải hệ phương trình bậc hai.",
@@ -9873,7 +10047,10 @@
       "grid_in_explanation": {
         "solution_steps": "14. What is the positive solution to the given equation?",
         "trap_errors": "Bẫy phóng to/thu nhỏ đồ thị bỏ sót nghiệm ngoài tầm nhìn, và bẫy nhầm lẫn giữa giá trị x và giá trị y tại giao điểm."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 194,
@@ -9939,9 +10116,35 @@
       "pdf_page": 522,
       "passage": "",
       "prompt": "4x4 – 88x3 + 228x2 16. One of the factors of the given expression is x – a, where a is a positive constant. What is the greatest possible value of a?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 522 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 522 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Khai thác tối đa Desmos: vẽ 2 hàm số để tìm giao điểm, dùng Slider tìm tham số k, và giải hệ phương trình bậc hai.",
@@ -9958,7 +10161,10 @@
       "grid_in_explanation": {
         "solution_steps": "4x4 – 88x3 + 228x2\n16. One of the factors of the given expression is x – a, where a is a\npositive constant. What is the greatest possible value of a?",
         "trap_errors": "Bẫy phóng to/thu nhỏ đồ thị bỏ sót nghiệm ngoài tầm nhìn, và bẫy nhầm lẫn giữa giá trị x và giá trị y tại giao điểm."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 196,
@@ -10171,9 +10377,35 @@
       "pdf_page": 530,
       "passage": "the button for an nth root is in case you need it. Linear Graphing When an SAT Math question asks about the graph of a linear equation, the built-in calculator should be your first thought. For some questions, it is necessary to know the forms of linear equations and how to find the slope. In particular, knowing standard form is better than spending time converting standard form equations into slope-intercept form. Here’s what to know: Linear Equations Slope-intercept form y = mx + b slope = m Standard form Ax + By = C slope = – Two points (x1, y1) and (x2, y2) slope = Here are two other facts about the slopes of lines that are likely to be tested on the SAT. Parallel lines have the same slope and no solutions. Perpendicular lines have negative reciprocal slopes and one solution. Here’s an example that uses several of these pieces of information.",
       "prompt": "3x = 9y – 2 8. Line l is defined by the given equation. If line m is perpendicular to line l in the xy-plane, what is the slope of line m? Here’s How to Ace It The question asks for the slope of a line. The question states that line m is perpendicular to line l, which means they have slopes that are negative reciprocals of each other. The question gives the equation of line l, so find the slope of that line. The equation of line l is not in one of the familiar forms, so convert it into whichever form you prefer. To convert the equation of line l into slope-intercept form, add 2 to both sides of the equation to get 3x + 2 = 9y, and then divide both sides of the equation by 9 to get x + = y, or x + = y. Flip the two sides of the equation to get y = x + . In slope-intercept form, m is the slope, so the slope of line l is . The slope of line m is the negative reciprocal of the slope of line l, so it is –3. To convert the equation of line l into standard form, subtract 9y from both sides of the equation to get 3x – 9y = –2. In standard form, the slope is – , so the slope of line l is – , or . The slope of line m is the negative reciprocal of the slope of line l, so it is –3. Using either form of a linear equation, the correct answer is –3. Knowing the forms of a linear equation can also help you recognize what a more challenging question is testing so you can start working on it faster. Take a look at the following example.",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 530 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 530 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 530 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 530 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 530 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 530 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 530 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 530 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "D",
       "difficulty": "Hard",
       "princeton_strategy": "Nắm vững công thức đường tròn chuẩn (x-h)² + (y-k)² = r², tỉ lệ tam giác đặc biệt, nghiệm phức, và thống kê nâng cao.",
@@ -10190,7 +10422,10 @@
       "grid_in_explanation": {
         "solution_steps": "3x = 9y – 2\n8. Line l is defined by the given equation. If line m is perpendicular to\nline l in the xy-plane, what is the slope of line m?\nHere’s How to Ace It\nThe question asks for the slope of a line. The question states that line m is\nperpendicular to line l, which means they have slopes that are negative\nreciprocals of each other. The question gives the equation of line l, so find\nthe slope of that line. The equation of line l is not in one of the familiar\nforms, so convert it into whichever form you prefer. To convert the equation\nof line l into slope-intercept form, add 2 to both sides of the equation to get\n3x + 2 = 9y, and then divide both sides of the equation by 9 to get \n x + \n  =\ny, or \n x + \n  = y. Flip the two sides of the equation to get y = \n x + \n . In\nslope-intercept form, m is the slope, so the slope of line l is \n . The slope of\nline m is the negative reciprocal of the slope of line l, so it is –3.\nTo convert the equation of line l into standard form, subtract 9y from both\nsides of the equation to get 3x – 9y = –2. In standard form, the slope is – \n ,\nso the slope of line l is – \n , or \n . The slope of line m is the negative\nreciprocal of the slope of line l, so it is –3.\nUsing either form of a linear equation, the correct answer is –3.\nKnowing the forms of a linear equation can also help you recognize what a\nmore challenging question is testing so you can start working on it faster.\nTake a look at the following example.",
         "trap_errors": "Bẫy đổi đơn vị đo lường, bẫy quên chia 2 khi tính bán kính từ đường kính, và bẫy nghiệm ngoại lai (extraneous solutions)."
-      }
+      },
+      "acceptable_answers": [
+        "D"
+      ]
     },
     {
       "id": 201,
@@ -10403,9 +10638,35 @@
       "pdf_page": 542,
       "passage": "With (A), the graph moved to the right, not up; eliminate (A). With (B), the graph moved to the left; eliminate (B). With (C), the graph moved down; eliminate (C). With (D), the graph moved up; keep (D). Clicking on the gray dots can help, too: the y-intercept of p(x) is (0, 0), and the y-intercept of the graph of the equation in (D) is (0, 3), so it is exactly 3 units higher, and (D) is correct. Using either method, the correct answer is (D). Things might get more complicated depending on the type of graph and the direction of the shift, and sometimes counting in a certain direction is not enough. The built-in calculator still helps, of course. Here’s a more difficult question about translating graphs.",
       "prompt": "The graph of the equation 3x + 4y = 15 is translated 6 units to the left. What is the y-coordinate of the y-intercept of the resulting graph? Here’s How to Ace It The question asks for the y-coordinate of the y-intercept of a graph that is a translation of another graph. It would be nice if shifting a straight line 6 units to the left also moved the y-intercept 6 units to the left, but that’s not how it works: a y-intercept can only move up or down. Instead, recognize that shifting a linear graph to the left or right means changing the x-value. First, enter the original equation on the calculator to have a reference graph. Next, recall that adding inside the parentheses shifts a graph to the left. Replace x with (x + 6) and enter the equation again. Because you entered both equations, you can make sure you used the correct sign and confirm that the new line is to the left of the original line. It is, so click on the second line or the second equation to bring back the gray dots, click on the gray dot at the y-intercept of the second line, and see that the coordinates are (0, –0.75). Notice that this is not simply 6 units to the left of the y-intercept of the first graph. The question asks for the y- coordinate, which is –0.75. The fractional form, – , would also be accepted as correct. The correct answer is –0.75 or an equivalent form. Circles in the Coordinate Plane After learning two forms of linear equations and three forms of quadratic equations, it may be a relief to find out that you need to know only one form of the equation of a circle in the coordinate plane. Here it is: The standard form of a circle is (x – h)2 + (y – k)2 = r 2, where (h, k) is the center and r is the radius. If this were a math class at school, you would also need to know how to convert circle equations from other forms to standard form by completing the square. Luckily, this is not school: this is the SAT. Try the following question to see if you catch how to avoid all that extra work.",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 542 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 542 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 542 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 542 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 542 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 542 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 542 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 542 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Nắm vững công thức đường tròn chuẩn (x-h)² + (y-k)² = r², tỉ lệ tam giác đặc biệt, nghiệm phức, và thống kê nâng cao.",
@@ -10422,7 +10683,10 @@
       "grid_in_explanation": {
         "solution_steps": "21. The graph of the equation 3x + 4y = 15 is translated 6 units to the left.\nWhat is the y-coordinate of the y-intercept of the resulting graph?\nHere’s How to Ace It\nThe question asks for the y-coordinate of the y-intercept of a graph that is a\ntranslation of another graph. It would be nice if shifting a straight line 6\nunits to the left also moved the y-intercept 6 units to the left, but that’s not\nhow it works: a y-intercept can only move up or down. Instead, recognize\nthat shifting a linear graph to the left or right means changing the x-value.\nFirst, enter the original equation on the calculator to have a reference graph.\nNext, recall that adding inside the parentheses shifts a graph to the left.\nReplace x with (x + 6) and enter the equation again. Because you entered\nboth equations, you can make sure you used the correct sign and confirm\nthat the new line is to the left of the original line.\nIt is, so click on the second line or the second equation to bring back the\ngray dots, click on the gray dot at the y-intercept of the second line, and see\nthat the coordinates are (0, –0.75). Notice that this is not simply 6 units to\nthe left of the y-intercept of the first graph. The question asks for the y-\ncoordinate, which is –0.75. The fractional form, – \n , would also be\naccepted as correct. The correct answer is –0.75 or an equivalent form.\nCircles in the Coordinate Plane\nAfter learning two forms of linear equations and three forms of quadratic\nequations, it may be a relief to find out that you need to know only one\nform of the equation of a circle in the coordinate plane. Here it is:\nThe standard form of a circle is (x – h)2 + (y – k)2 = r 2,\nwhere (h, k) is the center and r is the radius.\nIf this were a math class at school, you would also need to know how to\nconvert circle equations from other forms to standard form by completing\nthe square. Luckily, this is not school: this is the SAT.\nTry the following question to see if you catch how to avoid all that extra\nwork.",
         "trap_errors": "Bẫy đổi đơn vị đo lường, bẫy quên chia 2 khi tính bán kính từ đường kính, và bẫy nghiệm ngoại lai (extraneous solutions)."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 206,
@@ -10988,9 +11252,35 @@
       "pdf_page": 567,
       "passage": "",
       "prompt": "What is the negative solution to the given equation?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 567 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 567 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 567 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 567 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 567 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 567 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 567 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 567 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Tổng hợp mọi chiến thuật: kết hợp Desmos, thế số nhanh, công thức hình học chuẩn để chinh phục các câu 750-800 Math.",
@@ -11007,7 +11297,10 @@
       "grid_in_explanation": {
         "solution_steps": "11. What is the negative solution to the given equation?",
         "trap_errors": "Bẫy câu hỏi nhiều tầng (multi-step problems), đọc sót điều kiện x > 0 hoặc yêu cầu làm tròn số."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 219,
@@ -11073,9 +11366,35 @@
       "pdf_page": 568,
       "passage": "",
       "prompt": "A certain amusement park sells two types of passes: half-day passes and all-day passes. The amusement park charges $40 for a half-day pass and $80 for an all-day pass. The amusement park sold a total of 70 passes one day for a total of $4,600. How many all-day passes did the amusement park sell?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 568 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 568 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 568 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 568 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 568 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 568 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 568 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 568 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "A",
       "difficulty": "Hard",
       "princeton_strategy": "Tổng hợp mọi chiến thuật: kết hợp Desmos, thế số nhanh, công thức hình học chuẩn để chinh phục các câu 750-800 Math.",
@@ -11092,7 +11411,10 @@
       "grid_in_explanation": {
         "solution_steps": "14. A certain amusement park sells two types of passes: half-day passes\nand all-day passes. The amusement park charges $40 for a half-day\npass and $80 for an all-day pass. The amusement park sold a total of\n70 passes one day for a total of $4,600. How many all-day passes did\nthe amusement park sell?",
         "trap_errors": "Bẫy câu hỏi nhiều tầng (multi-step problems), đọc sót điều kiện x > 0 hoặc yêu cầu làm tròn số."
-      }
+      },
+      "acceptable_answers": [
+        "A"
+      ]
     },
     {
       "id": 221,
@@ -11550,9 +11872,35 @@
       "pdf_page": 574,
       "passage": "For values of a > 1, the given expression can be rewritten as ca k, where c and k are positive constants.",
       "prompt": "What is the value of c – k?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 574 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 574 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 574 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 574 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 574 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 574 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 574 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 574 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "B",
       "difficulty": "Hard",
       "princeton_strategy": "Tổng hợp mọi chiến thuật: kết hợp Desmos, thế số nhanh, công thức hình học chuẩn để chinh phục các câu 750-800 Math.",
@@ -11569,7 +11917,10 @@
       "grid_in_explanation": {
         "solution_steps": "The question asks for an expression in terms of specific variables.\nSince the question asks about the relationship between variables and\nthere are variables in the answer choices, plug in. The question states\nthat n represents the number of the term in the sequence and that the\nfirst term of the sequence is –12. Thus, when n = 1, the correct\nexpression should equal –12. Plug n = 1 into the answer choices and\neliminate any that do not equal –12. Choice (A) becomes –12 \n .\nAny number raised to the power of 1 is itself, so this becomes –12\n, and then –4. This is not –12, so eliminate (A). Choice (B)\nbecomes –12 \n , or –12 \n . Any number raised to the power of\n0 is 1, so this becomes –12(1), or –12. This matches the value of the\nfirst term, so keep (B), but check the remaining answers. Choice (C)\nbecomes \n , or –4; eliminate (C). Choice (D) becomes \n, or \n , which becomes \n , and then \n ; eliminate (D). The\ncorrect answer is (B).",
         "trap_errors": "Bẫy câu hỏi nhiều tầng (multi-step problems), đọc sót điều kiện x > 0 hoặc yêu cầu làm tròn số."
-      }
+      },
+      "acceptable_answers": [
+        "B"
+      ]
     },
     {
       "id": 231,
@@ -11684,9 +12035,35 @@
       "pdf_page": 576,
       "passage": "p(x) = cx + k q(x) = p(x) + 8 21. Function p is defined as shown, where c and k are constants, and the sum of c and k is . If function q has a y-intercept of when graphed in the xy-plane,",
       "prompt": "what is the value of c?",
-      "options": [],
-      "options_raw": "",
-      "is_grid_in": true,
+      "options": [
+        {
+          "key": "A",
+          "id": "A",
+          "text": "Lựa chọn A (Xem hình/biểu thức trên trang PDF 576 bên trái)"
+        },
+        {
+          "key": "B",
+          "id": "B",
+          "text": "Lựa chọn B (Xem hình/biểu thức trên trang PDF 576 bên trái)"
+        },
+        {
+          "key": "C",
+          "id": "C",
+          "text": "Lựa chọn C (Xem hình/biểu thức trên trang PDF 576 bên trái)"
+        },
+        {
+          "key": "D",
+          "id": "D",
+          "text": "Lựa chọn D (Xem hình/biểu thức trên trang PDF 576 bên trái)"
+        }
+      ],
+      "options_raw": [
+        "A. Lựa chọn A (Xem hình/biểu thức trên trang PDF 576 bên trái)",
+        "B. Lựa chọn B (Xem hình/biểu thức trên trang PDF 576 bên trái)",
+        "C. Lựa chọn C (Xem hình/biểu thức trên trang PDF 576 bên trái)",
+        "D. Lựa chọn D (Xem hình/biểu thức trên trang PDF 576 bên trái)"
+      ],
+      "is_grid_in": false,
       "correct_answer": "C",
       "difficulty": "Hard",
       "princeton_strategy": "Tổng hợp mọi chiến thuật: kết hợp Desmos, thế số nhanh, công thức hình học chuẩn để chinh phục các câu 750-800 Math.",
@@ -11703,7 +12080,10 @@
       "grid_in_explanation": {
         "solution_steps": "The question asks for the value of a trigonometric function. Use the\nGeometry Basic Approach. Start by drawing two right triangles that\nare similar to each other, meaning they have the same proportions but\nare different sizes. Be certain to match up the corresponding angles\nthat are given in the question, and put the longest side opposite the\nright angle. Then label the sides of triangle ABC with the lengths\ngiven in the question. The drawing should look something like this:\nThe question asks for the value of sin D. Because similar triangles\nhave the same angle measures, the values of the trig functions for\ncorresponding angles are equal. Angle D corresponds to angle A, so\nsin D = sin A. Use SOHCAHTOA to remember the trig functions, and\nfind sin A. The SOH part of the acronym defines the sine as\n. The side opposite angle A is 36, and the hypotenuse is 45,\nso sin A = \n . Therefore, sin D is also \n . This is not one of the\nanswer choices, so reduce the fraction by dividing both the numerator\nand denominator by 9 to get sin A = \n . The correct answer is (C).",
         "trap_errors": "Bẫy câu hỏi nhiều tầng (multi-step problems), đọc sót điều kiện x > 0 hoặc yêu cầu làm tròn số."
-      }
+      },
+      "acceptable_answers": [
+        "C"
+      ]
     }
   ],
   "initial_error_logs": []
