@@ -104,95 +104,149 @@
     <main class="home-main">
       <div class="home-container">
         
-        <!-- Hero Section: Left Student Form & Right Titles + Poster -->
-        <section class="hero-grid">
-          
-          <!-- Left: Material 3 Student Profile Card -->
-          <div class="hero-form-column">
-            <div class="material-card hero-form-card">
-              <div class="card-header-clean">
-                <h3 data-i18n="student_form_title">Student Information</h3>
+        <!-- Compact Hero Intro Banner (Poster removed for instant Student Workspace & Library access) -->
+        <section class="hero-intro-banner">
+          <div class="hero-intro-left">
+            <div class="hero-eyebrow">
+              <span class="pill-sparkle" data-i18n="hero_eyebrow">✨ DESIGNED FOR VINSCHOOL SAT TEAM</span>
+            </div>
+            <h1 class="hero-title" id="hero-main-title">
+              Digital SAT Practice<br>
+              <span class="text-gradient" id="hero-title-gradient">Real Test October 2026</span>
+            </h1>
+            <p class="hero-desc" id="hero-main-desc" data-i18n="hero_desc">
+              Master every question with authentic test booklets, synchronized Google Drive PDF viewer, Desmos graphing calculator, Socratic 4-tier feedback, and reflective error logging.
+            </p>
+          </div>
+          <div class="hero-intro-right">
+            <!-- Badges Showcase Compact Card -->
+            <div class="home-badges-banner" id="home-badges-banner" title="Click to view your Micro-Credentials &amp; Honor Showcase">
+              <div class="home-badges-info">
+                <span class="home-badges-icon">🏆</span>
+                <div class="home-badges-text">
+                  <div class="home-badges-title-row">
+                    <span class="home-badges-title" data-i18n="badges_title">Micro-Credentials Showcase</span>
+                    <span class="home-badges-rank-pill" id="home-badges-rank-pill">Novice Scholar</span>
+                  </div>
+                  <span class="home-badges-sub" id="home-badges-summary">Unlocked 0/12 micro-credentials</span>
+                </div>
+              </div>
+              <button type="button" class="btn-home-badges-view" id="btn-home-badges-view">
+                <span data-i18n="btn_explore">Explore</span>
+                <span class="arrow">➔</span>
+              </button>
+            </div>
+            <div class="hero-quick-links">
+              <a id="btn-hero-drive-pdf" href="https://drive.google.com/file/d/1Qiu34_dltehpEVmfHvOivjAvf8Zkd77b/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-open-drive-pill" title="Open Test Booklet PDF (Google Drive)" data-i18n="btn_hero_drive_pdf">
+                📖 Open Test Booklet PDF (Google Drive)
+              </a>
+              <a href="https://edudirectory.withgoogle.com/profiles/5087615831769088" target="_blank" rel="noopener noreferrer" class="btn-open-profile-pill" title="Official Profile on Google Directory">
+                🎓 Google Innovator • Mike Pham ↗
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Unified Smart 2-Column Student Information & Pre-Session Setup Workspace -->
+        <section class="hero-form-column student-workspace-section">
+          <div class="material-card hero-form-card student-workspace-card">
+            <div class="card-header-clean student-workspace-header">
+              <div class="student-identity-heading">
+                <div class="student-avatar-initials" id="home-avatar-initials" aria-hidden="true">🎓</div>
+                <div class="student-heading-text">
+                  <h3 data-i18n="student_form_title">Student Information</h3>
+                  <span class="student-greeting-sub" id="home-profile-greeting" data-i18n="student_greeting_empty">Enter your info once — saved locally on this device</span>
+                </div>
+              </div>
+              <div class="student-header-status">
+                <button type="button" class="readiness-pill is-incomplete" id="btn-home-readiness" title="Click to jump to the next required field">
+                  <span id="home-readiness-text">⚡ Complete setup</span>
+                </button>
                 <button type="button" class="secure-badge consent-status-pill" id="btn-home-consent-status" title="Review personal data protection &amp; telemetry consent (Law 91/2025/QH15)">
                   <span id="home-consent-pill-text" data-i18n="secure_badge">🛡️ Local Profile • Opt-in Telemetry</span>
                 </button>
               </div>
+            </div>
 
-              <!-- Badges Showcase Trigger Banner -->
-              <div class="home-badges-banner" id="home-badges-banner" title="Click to view your Micro-Credentials &amp; Honor Showcase">
-                <div class="home-badges-info">
-                  <span class="home-badges-icon">🏆</span>
-                  <div class="home-badges-text">
-                    <div class="home-badges-title-row">
-                      <span class="home-badges-title" data-i18n="badges_title">Micro-Credentials Showcase</span>
-                      <span class="home-badges-rank-pill" id="home-badges-rank-pill">Novice Scholar</span>
+            <div class="home-inline-feedback hidden" id="home-inline-feedback" role="status" aria-live="polite"></div>
+
+            <form class="hero-form student-workspace-form" id="form-home-profile" onsubmit="return false;">
+              <div class="student-workspace-grid">
+                
+                <!-- Left Column: Student Identity, Study Preferences & Privacy Dock -->
+                <div class="workspace-col-identity">
+                  <div class="ws-section-kicker" data-i18n="ws_section_identity">1️⃣ Student Profile &amp; Settings</div>
+
+                  <div class="form-row">
+                    <div class="m3-input-field">
+                      <label for="home-input-name" data-i18n="label_student_name">Student Full Name *</label>
+                      <input type="text" id="home-input-name" placeholder="e.g. Mike Pham" autocomplete="name" data-i18n-placeholder="placeholder_student_name" required>
                     </div>
-                    <span class="home-badges-sub" id="home-badges-summary">Unlocked 0/12 micro-credentials</span>
+                    <div class="m3-input-field">
+                      <label for="home-input-email" data-i18n="label_student_email">Student Email Address *</label>
+                      <input type="email" id="home-input-email" placeholder="e.g. mikepham358@gmail.com" autocomplete="email" data-i18n-placeholder="placeholder_student_email" required>
+                    </div>
                   </div>
-                </div>
-                <button type="button" class="btn-home-badges-view" id="btn-home-badges-view">
-                  <span data-i18n="btn_explore">Explore</span>
-                  <span class="arrow">➔</span>
-                </button>
-              </div>
 
-              <form class="hero-form" id="form-home-profile" onsubmit="return false;">
-                <div class="form-row">
-                  <div class="m3-input-field">
-                    <label for="home-input-name" data-i18n="label_student_name">Student Full Name *</label>
-                    <input type="text" id="home-input-name" placeholder="e.g. Mike Pham" autocomplete="name" data-i18n-placeholder="placeholder_student_name" required>
-                  </div>
-                  <div class="m3-input-field">
-                    <label for="home-input-email" data-i18n="label_student_email">Student Email Address *</label>
-                    <input type="email" id="home-input-email" placeholder="e.g. mikepham358@gmail.com" autocomplete="email" data-i18n-placeholder="placeholder_student_email" required>
-                  </div>
-                </div>
+                  <div class="ws-selectors-stack">
+                    <div class="m3-campus-selector">
+                      <label class="target-label" data-i18n="label_campus">Vinschool Campus *</label>
+                      <div class="campus-chips" id="campus-chips-container">
+                        <button type="button" class="target-chip campus-chip" data-campus="Grand Park">🏫 Grand Park</button>
+                        <button type="button" class="target-chip campus-chip" data-campus="Star City">🏫 Star City</button>
+                      </div>
+                    </div>
 
-                <div class="m3-campus-selector">
-                  <label class="target-label" data-i18n="label_campus">Vinschool Campus *</label>
-                  <div class="campus-chips" id="campus-chips-container">
-                    <button type="button" class="target-chip campus-chip" data-campus="Grand Park">🏫 Grand Park</button>
-                    <button type="button" class="target-chip campus-chip" data-campus="Star City">🏫 Star City</button>
-                  </div>
-                </div>
+                    <div class="m3-target-selector">
+                      <label class="target-label" data-i18n="label_target_score">Expected Target Score Level *</label>
+                      <div class="target-chips" id="target-chips-container">
+                        <button type="button" class="target-chip" data-val="1300+">🎯 1300+</button>
+                        <button type="button" class="target-chip" data-val="1400+">🎯 1400+ Top 50</button>
+                        <button type="button" class="target-chip" data-val="1500+">🎯 1500+ Ivy League</button>
+                      </div>
+                    </div>
 
-                <div class="pseudonym-privacy-bar" id="home-pseudonym-bar">
-                  <div class="pseudonym-info-group">
-                    <span class="pseudonym-label" data-i18n="label_student_pseudonym">Telemetry ID:</span>
-                    <code class="pseudonym-code" id="home-pseudonym-value">VS-STU-......</code>
-                    <button type="button" class="btn-pseudonym-rotate" id="btn-rotate-pseudonym" title="Rotate de-identified student_pseudonym" data-i18n-title="btn_rotate_pseudonym_title">🔄</button>
+                    <div class="m3-mode-selector" id="home-mode-selector">
+                      <label class="target-label" data-i18n="label_practice_mode">Practice Mode</label>
+                      <div class="mode-segmented-control" id="home-mode-toggle">
+                        <button type="button" class="mode-seg-btn active" data-mode="tutor" data-i18n="mode_tutor_full">🎓 Socratic Tutor (3-Attempt Hints)</button>
+                        <button type="button" class="mode-seg-btn" data-mode="exam" data-i18n="mode_exam_full">⏱️ Bluebook Exam (Timed Mock)</button>
+                      </div>
+                    </div>
                   </div>
-                  <button type="button" class="btn-consent-gate-trigger" id="btn-open-consent-gate">
-                    <span id="btn-consent-gate-label" data-i18n="btn_consent_settings">⚖️ Consent Gate (91/2025/QH15)</span>
-                  </button>
-                </div>
 
-                <div class="progress-backup-bar" id="home-backup-bar">
-                  <span class="backup-bar-label" data-i18n="label_progress_backup">Local Progress Backup:</span>
-                  <div class="backup-bar-actions">
-                    <button type="button" class="btn-backup-action" id="btn-export-progress" title="Download all test progress & error logs as .json">
-                      <span>💾</span> <span data-i18n="btn_export_backup">Backup (.json)</span>
-                    </button>
-                    <button type="button" class="btn-backup-action" id="btn-import-progress" title="Restore progress from a saved .json backup">
-                      <span>📥</span> <span data-i18n="btn_import_backup">Restore</span>
-                    </button>
-                    <input type="file" id="input-import-progress" accept=".json,application/json" class="hidden">
-                  </div>
-                </div>
-
-                <div class="m3-target-selector">
-                  <label class="target-label" data-i18n="label_target_score">Expected Target Score Level *</label>
-                  <div class="target-chips" id="target-chips-container">
-                    <button type="button" class="target-chip" data-val="1300+">🎯 1300+</button>
-                    <button type="button" class="target-chip" data-val="1400+">🎯 1400+ Top 50</button>
-                    <button type="button" class="target-chip" data-val="1500+">🎯 1500+ Ivy League</button>
+                  <!-- Quiet Unified Privacy & Backup Utility Dock -->
+                  <div class="student-utility-dock" id="home-utility-dock">
+                    <div class="utility-dock-id" id="home-pseudonym-bar">
+                      <span class="pseudonym-label" data-i18n="label_student_pseudonym">Telemetry ID:</span>
+                      <code class="pseudonym-code" id="home-pseudonym-value">VS-STU-......</code>
+                      <button type="button" class="btn-pseudonym-rotate" id="btn-rotate-pseudonym" title="Rotate de-identified student_pseudonym" data-i18n-title="btn_rotate_pseudonym_title">🔄</button>
+                      <button type="button" class="btn-consent-gate-trigger" id="btn-open-consent-gate" title="Personal Data Protection &amp; Telemetry Settings (Law 91/2025/QH15)">
+                        <span id="btn-consent-gate-label" data-i18n="btn_consent_settings">⚖️ Consent Gate</span>
+                      </button>
+                    </div>
+                    <div class="utility-dock-backup" id="home-backup-bar">
+                      <button type="button" class="btn-backup-action" id="btn-export-progress" title="Download all test progress & error logs as .json">
+                        <span>💾</span> <span data-i18n="btn_export_backup">Backup (.json)</span>
+                      </button>
+                      <button type="button" class="btn-backup-action" id="btn-import-progress" title="Restore progress from a saved .json backup">
+                        <span>📥</span> <span data-i18n="btn_import_backup">Restore</span>
+                      </button>
+                      <input type="file" id="input-import-progress" accept=".json,application/json" class="hidden">
+                    </div>
                   </div>
                 </div>
 
-                <!-- Integrated AAR Stage 1: Anticipation (Pre-Session Self-Regulation) -->
-                <div class="home-anticipation-box" id="home-anticipation-box">
+                <!-- Right Column: Pre-Session Anticipation (AAR) & Quick Launch -->
+                <div class="workspace-col-session home-anticipation-box" id="home-anticipation-box">
                   <div class="home-anticipation-header">
-                    <span class="home-anticipation-title" data-i18n="hero_aar_anticipation_title">1️⃣ Pre-Session Anticipation (AAR Cycle)</span>
-                    <span class="home-aar-sync-badge" id="home-aar-sync-badge" data-i18n="home_aar_sync_badge">💾 Auto-saved to AAR Report</span>
+                    <span class="home-anticipation-title" data-i18n="hero_aar_anticipation_title">2️⃣ Pre-Session Plan (AAR Cycle)</span>
+                    <div class="home-aar-header-pills">
+                      <button type="button" class="btn-smart-fill" id="btn-smart-fill-aar" title="Auto-fill empty plan fields based on your target score &amp; active exam">
+                        <span data-i18n="btn_smart_fill_aar">⚡ Smart Fill</span>
+                      </button>
+                      <span class="home-aar-sync-badge" id="home-aar-sync-badge" data-i18n="home_aar_sync_badge">💾 Auto-saved</span>
+                    </div>
                   </div>
 
                   <div class="form-row home-anticipation-meta-row">
@@ -245,66 +299,20 @@
                       <textarea id="home-aar-challenge" rows="2" placeholder="e.g. Long inference questions, pacing pressure, or complex Desmos graphing." data-i18n-placeholder="challenge_placeholder" required></textarea>
                     </div>
                   </div>
-                </div>
 
-                <div class="m3-mode-selector" id="home-mode-selector">
-                  <label class="target-label" data-i18n="label_practice_mode">Practice Mode</label>
-                  <div class="mode-segmented-control" id="home-mode-toggle">
-                    <button type="button" class="mode-seg-btn active" data-mode="tutor" data-i18n="mode_tutor_full">🎓 Socratic Tutor (3-Attempt Hints)</button>
-                    <button type="button" class="mode-seg-btn" data-mode="exam" data-i18n="mode_exam_full">⏱️ Bluebook Exam (Timed Mock)</button>
+                  <div class="hero-actions">
+                    <button type="button" class="btn-google-primary btn-large" id="btn-home-start-practice">
+                      <span data-i18n="btn_start_practice">Start SAT Practice Now 🚀</span>
+                    </button>
+                    <button type="button" class="btn-google-tonal btn-large" id="btn-home-view-guide">
+                      <span data-i18n="btn_view_guide">📖 Rules &amp; Guide</span>
+                    </button>
                   </div>
                 </div>
 
-                <div class="hero-actions">
-                  <button type="button" class="btn-google-primary btn-large" id="btn-home-start-practice">
-                    <span data-i18n="btn_start_practice">Start SAT Practice Now 🚀</span>
-                  </button>
-                  <button type="button" class="btn-google-tonal btn-large" id="btn-home-view-guide">
-                    <span data-i18n="btn_view_guide">📖 Rules &amp; Guide</span>
-                  </button>
-                </div>
-              </form>
-            </div>
-          </div>
-
-          <!-- Right: Hero Headline & Poster Showcase -->
-          <div class="hero-poster-wrapper">
-            <div class="hero-eyebrow">
-              <span class="pill-sparkle" data-i18n="hero_eyebrow">✨ DESIGNED FOR VINSCHOOL SAT TEAM</span>
-            </div>
-            
-            <h1 class="hero-title" id="hero-main-title">
-              Digital SAT Practice<br>
-              <span class="text-gradient" id="hero-title-gradient">Real Test October 2026</span>
-            </h1>
-            
-            <p class="hero-desc" id="hero-main-desc" data-i18n="hero_desc">
-              Master every question with authentic test booklets, synchronized Google Drive PDF viewer, Desmos graphing calculator, Socratic 4-tier feedback, and reflective error logging.
-            </p>
-
-            <div class="poster-card">
-              <div class="poster-img-container">
-                <img id="hero-poster-img" src="poster.png" alt="Digital Competency & Critical Thinking Framework - Digital SAT Poster" class="hero-poster-img" onerror="this.src='poster_sep.png'">
               </div>
-              <div class="poster-caption">
-                <div class="caption-info">
-                  <a href="https://edudirectory.withgoogle.com/profiles/5087615831769088" target="_blank" rel="noopener noreferrer" class="hero-author-link">
-                    <span>Designed by Mike Pham Bá Hong Son • Google for Education Innovator</span>
-                    <span class="author-arrow">↗</span>
-                  </a>
-                </div>
-                <div class="poster-actions-pills">
-                  <a id="btn-hero-drive-pdf" href="https://drive.google.com/file/d/1Qiu34_dltehpEVmfHvOivjAvf8Zkd77b/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-open-drive-pill" title="Open Test Booklet PDF (Google Drive)" data-i18n="btn_hero_drive_pdf">
-                    📖 Open Test Booklet PDF (Google Drive)
-                  </a>
-                  <a href="https://edudirectory.withgoogle.com/profiles/5087615831769088" target="_blank" rel="noopener noreferrer" class="btn-open-profile-pill" title="Official Profile on Google Directory">
-                    🎓 Google Profile ↗
-                  </a>
-                </div>
-              </div>
-            </div>
+            </form>
           </div>
-
         </section>
 
         <!-- Section: Available Real Tests & Textbooks Hub -->

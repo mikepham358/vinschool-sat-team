@@ -538,8 +538,13 @@ const DOM = {
   heroMainTitle: document.getElementById("hero-main-title"),
   heroTitleGradient: document.getElementById("hero-title-gradient"),
   heroMainDesc: document.getElementById("hero-main-desc"),
-  heroPosterImg: document.getElementById("hero-poster-img"),
   btnHeroDrivePdf: document.getElementById("btn-hero-drive-pdf"),
+  homeAvatarInitials: document.getElementById("home-avatar-initials"),
+  homeProfileGreeting: document.getElementById("home-profile-greeting"),
+  btnHomeReadiness: document.getElementById("btn-home-readiness"),
+  homeReadinessText: document.getElementById("home-readiness-text"),
+  homeInlineFeedback: document.getElementById("home-inline-feedback"),
+  btnSmartFillAar: document.getElementById("btn-smart-fill-aar"),
   examsGrid: document.getElementById("exams-grid"),
   practiceTestBadge: document.getElementById("practice-test-badge"),
   modulesSectionTag: document.getElementById("modules-section-tag"),
@@ -1357,6 +1362,9 @@ function syncHomeProfile() {
   if (typeof syncAarAnticipationUI === "function") {
     syncAarAnticipationUI();
   }
+  if (typeof updateHomeSetupReadiness === "function") {
+    updateHomeSetupReadiness();
+  }
 }
 window.syncHomeProfile = syncHomeProfile;
 
@@ -1653,17 +1661,21 @@ window.renderModuleCards = renderModuleCards;
 
 function flagHomeFieldError(el, message) {
   if (el) {
-    el.focus();
+    if (typeof el.focus === "function") el.focus();
     const wrap = el.parentElement;
     if (wrap) {
       wrap.classList.add("input-error");
-      setTimeout(() => wrap.classList.remove("input-error"), 2000);
+      setTimeout(() => wrap.classList.remove("input-error"), 2200);
     }
     if (typeof el.scrollIntoView === "function") {
       el.scrollIntoView({ behavior: "smooth", block: "center" });
     }
   }
-  alert(message);
+  if (typeof showHomeInlineFeedback === "function") {
+    showHomeInlineFeedback(message, "error", 5200);
+  } else {
+    alert(message);
+  }
 }
 
 function startPracticeFromHome(targetModule) {
@@ -1683,73 +1695,21 @@ function startPracticeFromHome(targetModule) {
     }
   }
 
-  // 1. Validate Họ và tên học sinh *
-  if (!name) {
-    flagHomeFieldError(DOM.homeInputName, isEn ? "Please enter student name!" : "Vui lòng điền Họ và tên học sinh!");
+  const missing = getMissingHomeSetupItems();
+  if (missing.length > 0) {
+    flagHomeFieldError(missing[0].el, missing[0].message);
     return;
   }
 
-  // 2. Validate Địa chỉ Email *
-  if (!email || !email.includes("@")) {
-    flagHomeFieldError(DOM.homeInputEmail, isEn ? "Please enter a valid student email address!" : "Vui lòng điền chính xác Địa chỉ Email học sinh!");
-    return;
-  }
-
-  // 2b. Validate Cơ sở Vinschool (Grand Park / Star City) *
-  if (!campus) {
-    flagHomeFieldError(DOM.campusChipsContainer, isEn ? "Please select your Vinschool Campus (Grand Park or Star City)!" : "Vui lòng chọn Cơ sở Vinschool (Grand Park hoặc Star City)!");
-    return;
-  }
-
-  // 3. Validate Mục tiêu điểm số kỳ vọng *
   const activeChip = DOM.targetChipsContainer ? DOM.targetChipsContainer.querySelector(".target-chip.active") : null;
-  if (!activeChip) {
-    flagHomeFieldError(DOM.targetChipsContainer, isEn ? "Please select a target score (1300+, 1400+ or 1500+)!" : "Vui lòng chọn Mục tiêu điểm số kỳ vọng (1300+, 1400+ hoặc 1500+)!");
-    return;
-  }
-
-  // 4. Validate Buổi # / Ngày thực tập *
-  const homeSessionRaw = DOM.homeAarSession ? DOM.homeAarSession.value.trim() : "";
-  const homeSessionIso = normalizeToIsoDate(homeSessionRaw);
-  if (!homeSessionIso) {
-    flagHomeFieldError(DOM.homeAarSession, isEn ? "Please select practice date in Session # before starting!" : "Vui lòng chọn ngày thực tập ở mục Buổi # trước khi bắt đầu làm bài!");
-    return;
-  }
-
-  // 5. Validate Mô-đun SAT dự kiến *
+  const homeSessionIso = normalizeToIsoDate(DOM.homeAarSession ? DOM.homeAarSession.value.trim() : "");
   const draftMod = DOM.homeAarSatModule ? DOM.homeAarSatModule.value : "";
   const draftModCustom = DOM.homeAarSatModuleCustom ? DOM.homeAarSatModuleCustom.value.trim() : "";
-  if (!draftMod || draftMod.startsWith("--")) {
-    flagHomeFieldError(DOM.homeAarSatModule, isEn ? "Please select the planned SAT module!" : "Vui lòng chọn Mô-đun SAT dự kiến luyện tập!");
-    return;
-  }
-  if ((draftMod === "Khác (Tự nhập...)" || draftMod === "Other (Custom...)") && !draftModCustom) {
-    flagHomeFieldError(DOM.homeAarSatModuleCustom, isEn ? "Please enter your custom SAT module/topic!" : "Vui lòng nhập tên Mô-đun SAT / chủ đề em dự kiến luyện tập!");
-    return;
-  }
-
-  // 6. Validate Tiêu chuẩn ISTE áp dụng *
   const draftIste = DOM.homeAarIste ? DOM.homeAarIste.value : "";
-  if (!draftIste || draftIste.startsWith("--")) {
-    flagHomeFieldError(DOM.homeAarIste, isEn ? "Please select the applicable ISTE standard for this session!" : "Vui lòng chọn Tiêu chuẩn ISTE áp dụng cho buổi học!");
-    return;
-  }
-
-  // 7. Validate Mục tiêu bài học & Điểm kỳ vọng *
   const draftGoal = DOM.homeAarGoal ? DOM.homeAarGoal.value.trim() : "";
-  if (!draftGoal) {
-    flagHomeFieldError(DOM.homeAarGoal, isEn ? "Please enter Lesson Goal & Target Score (Stage 1 Anticipation) before starting!" : "Vui lòng điền Mục tiêu bài học & Điểm kỳ vọng (phần Dự đoán trước buổi học - AAR) trước khi bắt đầu làm bài!");
-    return;
-  }
-
-  // 8. Validate Thách thức dự kiến *
   const draftChallenge = DOM.homeAarChallenge ? DOM.homeAarChallenge.value.trim() : "";
-  if (!draftChallenge) {
-    flagHomeFieldError(DOM.homeAarChallenge, isEn ? "Please enter Anticipated Challenges (Stage 1 Anticipation) before starting!" : "Vui lòng điền Thách thức dự kiến (phần Dự đoán trước buổi học - AAR) trước khi bắt đầu làm bài!");
-    return;
-  }
 
-  const chosenTarget = activeChip.getAttribute("data-val") || "1400+";
+  const chosenTarget = (activeChip && activeChip.getAttribute("data-val")) || App.studentState.student_target || "1400+";
   const pseudonym = getCurrentStudentPseudonym(campus);
   App.studentState.student_name = name;
   App.studentState.student_email = email;
@@ -2191,6 +2151,10 @@ async function fetchDatabase(targetTestId = null) {
       App.activeTestId = targetTestId;
     }
     App.activeTest = getActiveTestMeta();
+    if (App.activeTest && App.activeTest.id && App.activeTestId !== App.activeTest.id) {
+      App.activeTestId = App.activeTest.id;
+      try { localStorage.setItem("bluebook_selected_test_id", App.activeTestId); } catch (e) {}
+    }
 
     let data = null;
     const targetFile = App.activeTest.dataFile || "database.json";
@@ -2276,10 +2240,7 @@ function updateActiveTestUI() {
     DOM.heroMainDesc.textContent = descText;
   }
 
-  // Hero poster & Drive buttons
-  if (DOM.heroPosterImg && test.poster) {
-    DOM.heroPosterImg.src = test.poster;
-  }
+  // Hero Drive booklet link
   if (DOM.btnHeroDrivePdf && test.pdfViewUrl) {
     DOM.btnHeroDrivePdf.href = test.pdfViewUrl;
   }
@@ -2491,6 +2452,12 @@ function renderExamSelectors() {
         ogBooks.appendChild(opt);
       });
       selectEl.appendChild(ogBooks);
+    }
+
+    const resolvedMeta = App.activeTest || getActiveTestMeta();
+    const resolvedId = (resolvedMeta && resolvedMeta.id) || App.activeTestId;
+    if (resolvedId) {
+      selectEl.value = resolvedId;
     }
   };
 
@@ -9174,9 +9141,9 @@ function setupEventListeners() {
         App.studentState.student_pseudonym = nextPseudo;
         saveLocalState();
         syncHomeProfile();
-        if (typeof showLibraryToast === "function") {
-          showLibraryToast(isEn ? `🔄 Rotated Telemetry ID: ${nextPseudo}` : `🔄 Đã tạo mã giả danh mới: ${nextPseudo}`);
-        }
+        const msg = isEn ? `🔄 Rotated Telemetry ID: ${nextPseudo}` : `🔄 Đã tạo mã giả danh mới: ${nextPseudo}`;
+        if (typeof showHomeInlineFeedback === "function") showHomeInlineFeedback(msg, "info", 3200);
+        if (typeof showLibraryToast === "function") showLibraryToast(msg);
       }
     });
   }
@@ -9240,6 +9207,7 @@ function setupEventListeners() {
       App.studentState.student_target = chip.getAttribute("data-val");
       saveLocalState();
       syncAarTargetPills();
+      if (typeof updateHomeSetupReadiness === "function") updateHomeSetupReadiness();
     });
   }
 
@@ -9258,6 +9226,7 @@ function setupEventListeners() {
         DOM.aarInputStudentName.value = val;
       }
       saveLocalState();
+      if (typeof updateHomeSetupReadiness === "function") updateHomeSetupReadiness();
     });
   }
   if (DOM.homeInputEmail) {
@@ -9267,6 +9236,7 @@ function setupEventListeners() {
       if (DOM.aarInputStudentEmail) DOM.aarInputStudentEmail.value = val;
       if (DOM.aarPreviewCcEmail) DOM.aarPreviewCcEmail.textContent = val || "Chưa nhập email học sinh";
       saveLocalState();
+      if (typeof updateHomeSetupReadiness === "function") updateHomeSetupReadiness();
     });
   }
 
@@ -9757,9 +9727,9 @@ function updateHomeAarSyncBadge() {
   const isEn = (App.currentLang === "en");
   DOM.homeAarSyncBadge.classList.toggle("ready", isReady);
   if (isReady) {
-    DOM.homeAarSyncBadge.textContent = isEn ? "✓ Synced with AAR Report" : "✓ Đã đồng bộ sẵn vào AAR";
+    DOM.homeAarSyncBadge.textContent = isEn ? "✓ AAR Ready" : "✓ Đã lưu AAR";
   } else {
-    DOM.homeAarSyncBadge.textContent = isEn ? "💾 Auto-saved to AAR Report" : "💾 Tự lưu vào Báo cáo AAR";
+    DOM.homeAarSyncBadge.textContent = isEn ? "💾 Auto-saved" : "💾 Tự lưu AAR";
   }
 }
 
@@ -9862,6 +9832,9 @@ function syncAarAnticipationUI() {
   ]);
   syncAarTargetPills();
   updateHomeAarSyncBadge();
+  if (typeof updateHomeSetupReadiness === "function") {
+    updateHomeSetupReadiness();
+  }
 }
 window.syncAarAnticipationUI = syncAarAnticipationUI;
 
@@ -11908,4 +11881,187 @@ function initV2Enhancements() {
       desmosSheet.classList.toggle("hidden");
     });
   }
+
+  // V2.1 Smart Readiness Pill & Smart AAR Plan Auto-Fill
+  if (DOM.btnHomeReadiness) {
+    DOM.btnHomeReadiness.addEventListener("click", () => {
+      const missing = getMissingHomeSetupItems();
+      if (missing.length > 0) {
+        flagHomeFieldError(missing[0].el, missing[0].message);
+      }
+    });
+  }
+  if (DOM.btnSmartFillAar) {
+    DOM.btnSmartFillAar.addEventListener("click", smartFillHomeAarPlan);
+  }
+  updateHomeSetupReadiness();
+}
+
+/** Extract clean 1-2 letter student initials for workspace avatar monogram. */
+function getStudentInitials(name) {
+  const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "🎓";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+/** Display non-blocking inline status or validation alert inside Student Workspace. */
+function showHomeInlineFeedback(message, type = "info", durationMs = 4200) {
+  const box = DOM.homeInlineFeedback;
+  if (!box) return;
+  box.textContent = message;
+  box.classList.remove("hidden", "is-error", "is-info");
+  box.classList.add(type === "error" ? "is-error" : "is-info");
+  if (window._homeInlineFeedbackTimer) clearTimeout(window._homeInlineFeedbackTimer);
+  if (durationMs > 0) {
+    window._homeInlineFeedbackTimer = setTimeout(() => {
+      box.classList.add("hidden");
+    }, durationMs);
+  }
+}
+
+/** Inspect required home setup fields once to power both readiness pill & jump-to-missing focus. */
+function getMissingHomeSetupItems() {
+  const isEn = (App.currentLang === "en");
+  const missing = [];
+  const name = (DOM.homeInputName ? DOM.homeInputName.value.trim() : "") || App.studentState.student_name || "";
+  const email = (DOM.homeInputEmail ? DOM.homeInputEmail.value.trim() : "") || App.studentState.student_email || "";
+  const campus = normalizeCampusChoice(App.studentState.campus || "");
+  const activeTarget = DOM.targetChipsContainer ? DOM.targetChipsContainer.querySelector(".target-chip.active") : null;
+  const sessionIso = normalizeToIsoDate(DOM.homeAarSession ? DOM.homeAarSession.value.trim() : "");
+  const draftMod = DOM.homeAarSatModule ? DOM.homeAarSatModule.value : "";
+  const draftModCustom = DOM.homeAarSatModuleCustom ? DOM.homeAarSatModuleCustom.value.trim() : "";
+  const draftIste = DOM.homeAarIste ? DOM.homeAarIste.value : "";
+  const draftGoal = DOM.homeAarGoal ? DOM.homeAarGoal.value.trim() : "";
+  const draftChallenge = DOM.homeAarChallenge ? DOM.homeAarChallenge.value.trim() : "";
+
+  if (!name) {
+    missing.push({ el: DOM.homeInputName, message: isEn ? "Please enter student name!" : "Vui lòng điền Họ và tên học sinh!" });
+  }
+  if (!email || !email.includes("@")) {
+    missing.push({ el: DOM.homeInputEmail, message: isEn ? "Please enter a valid student email address!" : "Vui lòng điền chính xác Địa chỉ Email học sinh!" });
+  }
+  if (!campus) {
+    missing.push({ el: DOM.campusChipsContainer, message: isEn ? "Please select your Vinschool Campus (Grand Park or Star City)!" : "Vui lòng chọn Cơ sở Vinschool (Grand Park hoặc Star City)!" });
+  }
+  if (!activeTarget) {
+    missing.push({ el: DOM.targetChipsContainer, message: isEn ? "Please select a target score (1300+, 1400+ or 1500+)!" : "Vui lòng chọn Mục tiêu điểm số kỳ vọng (1300+, 1400+ hoặc 1500+)!" });
+  }
+  if (!sessionIso) {
+    missing.push({ el: DOM.homeAarSession, message: isEn ? "Please select practice date in Session # before starting!" : "Vui lòng chọn ngày thực tập ở mục Buổi #!" });
+  }
+  if (!draftMod || draftMod.startsWith("--")) {
+    missing.push({ el: DOM.homeAarSatModule, message: isEn ? "Please select the planned SAT module!" : "Vui lòng chọn Mô-đun SAT dự kiến luyện tập!" });
+  } else if ((draftMod === "Khác (Tự nhập...)" || draftMod === "Other (Custom...)") && !draftModCustom) {
+    missing.push({ el: DOM.homeAarSatModuleCustom, message: isEn ? "Please enter your custom SAT module/topic!" : "Vui lòng nhập tên Mô-đun SAT / chủ đề em dự kiến luyện tập!" });
+  }
+  if (!draftIste || draftIste.startsWith("--")) {
+    missing.push({ el: DOM.homeAarIste, message: isEn ? "Please select the applicable ISTE standard for this session!" : "Vui lòng chọn Tiêu chuẩn ISTE áp dụng!" });
+  }
+  if (!draftGoal) {
+    missing.push({ el: DOM.homeAarGoal, message: isEn ? "Please enter Lesson Goal & Target Score before starting!" : "Vui lòng điền Mục tiêu bài học & Điểm kỳ vọng!" });
+  }
+  if (!draftChallenge) {
+    missing.push({ el: DOM.homeAarChallenge, message: isEn ? "Please enter Anticipated Challenges before starting!" : "Vui lòng điền Thách thức dự kiến!" });
+  }
+  return missing;
+}
+
+/** Keep Student Workspace header monogram, personalized greeting, and readiness badge synced live. */
+function updateHomeSetupReadiness() {
+  const isEn = (App.currentLang === "en");
+  const name = (DOM.homeInputName ? DOM.homeInputName.value.trim() : "") || (App.studentState && App.studentState.student_name) || "";
+  const campus = normalizeCampusChoice((App.studentState && App.studentState.campus) || "");
+  const target = (App.studentState && App.studentState.student_target) || "";
+
+  if (DOM.homeAvatarInitials) {
+    DOM.homeAvatarInitials.textContent = getStudentInitials(name);
+    DOM.homeAvatarInitials.classList.toggle("has-name", Boolean(name));
+  }
+  if (DOM.homeProfileGreeting) {
+    if (name) {
+      const summaryParts = [name];
+      if (campus) summaryParts.push(campus);
+      if (target) summaryParts.push(`🎯 ${target}`);
+      DOM.homeProfileGreeting.textContent = summaryParts.join(" • ");
+    } else {
+      DOM.homeProfileGreeting.textContent = window.t ? window.t("student_greeting_empty") : (isEn ? "Enter your info once — saved locally on this device" : "Nhập 1 lần — tự động lưu cục bộ trên máy");
+    }
+  }
+
+  const missing = getMissingHomeSetupItems();
+  if (DOM.btnHomeReadiness && DOM.homeReadinessText) {
+    const isReady = (missing.length === 0);
+    DOM.btnHomeReadiness.classList.toggle("is-ready", isReady);
+    DOM.btnHomeReadiness.classList.toggle("is-incomplete", !isReady);
+    DOM.homeReadinessText.textContent = isReady
+      ? (isEn ? "✓ Ready to Start" : "✓ Sẵn sàng vào bài")
+      : (isEn ? `⚡ ${missing.length} step${missing.length > 1 ? "s" : ""} left` : `⚡ Còn ${missing.length} mục`);
+  }
+  if (missing.length === 0 && DOM.homeInlineFeedback && DOM.homeInlineFeedback.classList.contains("is-error")) {
+    DOM.homeInlineFeedback.classList.add("hidden");
+  }
+}
+window.updateHomeSetupReadiness = updateHomeSetupReadiness;
+
+/** Fill only blank Pre-Session AAR fields tailored to the active exam, target score, and Error Log. */
+function smartFillHomeAarPlan() {
+  const isEn = (App.currentLang === "en");
+  const target = (App.studentState && App.studentState.student_target) || "1400+";
+  const testTitle = (App.activeTest && (isEn ? (App.activeTest.short_title_en || App.activeTest.short_title) : App.activeTest.short_title)) || "Digital SAT";
+  const errCount = Array.isArray(App.studentState && App.studentState.errorLogs) ? App.studentState.errorLogs.length : 0;
+
+  let filledCount = 0;
+
+  if (DOM.homeAarSession && !normalizeToIsoDate(DOM.homeAarSession.value)) {
+    DOM.homeAarSession.value = getTodayIsoLocal();
+    filledCount++;
+  }
+
+  if (DOM.homeAarSatModule && (!DOM.homeAarSatModule.value || DOM.homeAarSatModule.value.startsWith("--"))) {
+    const candidate = typeof detectDefaultAarModule === "function" ? detectDefaultAarModule() : "";
+    const hasCandidate = candidate && Array.from(DOM.homeAarSatModule.options).some(o => o.value === candidate);
+    if (hasCandidate) {
+      DOM.homeAarSatModule.value = candidate;
+    } else {
+      const firstValid = Array.from(DOM.homeAarSatModule.options).find(o => !o.disabled && o.value);
+      if (firstValid) DOM.homeAarSatModule.value = firstValid.value;
+    }
+    toggleCustomModuleField(DOM.homeAarSatModule, DOM.homeAarSatModuleCustom, false);
+    filledCount++;
+  }
+
+  if (DOM.homeAarIste && (!DOM.homeAarIste.value || DOM.homeAarIste.value.startsWith("--"))) {
+    const modChoice = DOM.homeAarSatModule ? DOM.homeAarSatModule.value : "";
+    const autoIste = typeof getDefaultIsteForModule === "function" ? getDefaultIsteForModule(modChoice) : "";
+    if (autoIste) {
+      DOM.homeAarIste.value = autoIste;
+      filledCount++;
+    }
+  }
+
+  if (DOM.homeAarGoal && !DOM.homeAarGoal.value.trim()) {
+    const pct = target === "1500+" ? "≥ 90%" : (target === "1300+" ? "≥ 75%" : "≥ 85%");
+    DOM.homeAarGoal.value = isEn
+      ? `Achieve ${pct} accuracy on ${testTitle} (${target} track); apply POOE elimination and highlight key evidence before choosing.`
+      : `Đạt độ chính xác ${pct} ở ${testTitle} (mục tiêu ${target}); loại đáp án nhiễu (POOE) và highlight bằng chứng trước khi chọn.`;
+    filledCount++;
+  }
+
+  if (DOM.homeAarChallenge && !DOM.homeAarChallenge.value.trim()) {
+    const errPartEn = errCount > 0 ? `Revisit ${errCount} logged trap pattern(s) and ` : "";
+    const errPartVi = errCount > 0 ? `Tránh lặp lại ${errCount} lỗi đã ghi trong Sổ Thử & Được và ` : "";
+    DOM.homeAarChallenge.value = isEn
+      ? `${errPartEn}manage pacing on dense paired/evidence items without rushing distractor wording.`
+      : `${errPartVi}kiểm soát tốc độ ở các câu suy luận dài, đọc kỹ bẫy đối lập trước khi chốt đáp án.`;
+    filledCount++;
+  }
+
+  captureHomeAarDraftFromInputs({ markDateUserSet: true, markModuleUserSet: true, markIsteUserSet: true });
+  updateHomeSetupReadiness();
+
+  const msg = filledCount > 0
+    ? (isEn ? `✨ Smart-filled ${filledCount} empty session field(s) — customize anytime before starting!` : `✨ Đã gợi ý nhanh ${filledCount} mục còn trống — em có thể chỉnh sửa lại trước khi vào bài!`)
+    : (isEn ? "✓ Pre-session plan fields are already filled." : "✓ Các mục kế hoạch trước buổi học đã được điền đủ.");
+  showHomeInlineFeedback(msg, "info", 4000);
 }
